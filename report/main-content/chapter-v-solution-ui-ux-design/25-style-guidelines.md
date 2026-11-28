@@ -299,8 +299,8 @@ previos.
 
 Estos lineamientos aplican a los componentes de la capa Embedded:
 
-- **Monitor de Ambiente** (*Dispositivo Ambiental*, ESP32): uno por ambiente. Mide calidad de aire (ppm) y movimiento, y
-  señaliza con LED y buzzer.
+- **Monitor de Ambiente** (*Dispositivo Ambiental*, ESP32): uno por ambiente. Mide calidad de aire (ppm) y movimiento,
+  señaliza con LED y buzzer, y hace sonar una sirena si detecta movimiento con la sala a oscuras.
 - **Monitor de Contenedor** (*Container Monitor*, ESP32): varios por ambiente. Mide temperatura, humedad y luz, lee
   etiquetas RFID, muestra la información en una pantalla y ejecuta acciones automáticas (ventilación, enfriamiento y
   servo de cierre).
@@ -334,7 +334,7 @@ Estos lineamientos aplican a los componentes de la capa Embedded:
 | Ubicación         | Uno por ambiente del laboratorio o almacén                                                     |
 | Función principal | Medir calidad de aire (ppm) y detectar movimiento                                              |
 | Modo de operación | Pasivo y continuo; envía lecturas al Edge Device                                               |
-| Evento disparador | Calidad de aire fuera del rango normal (`WARNING`) o crítico (`CRITICAL`) del perfil ambiental |
+| Evento disparador | Calidad de aire fuera del rango normal (`WARNING`) o crítico (`CRITICAL`) del perfil ambiental, o movimiento con la sala a oscuras (intrusión) |
 
 **Diseño Físico**
 
@@ -359,10 +359,13 @@ Estos lineamientos aplican a los componentes de la capa Embedded:
 | **Advertencia**      | Amarillo  | Fijo   | Calidad de aire fuera del rango normal.                                                          |
 | **Alerta crítica**   | Rojo      | Fijo   | Calidad de aire fuera del rango crítico.                                                         |
 | **Falla del sensor** | Morado    | Fijo   | El sensor de calidad de aire no responde. Revisar su conexión.                                   |
+| **Intrusión**        | Rojo      | Parpadeo cada 0,5 s | Movimiento con la sala a oscuras (menos de 50 lux). Dura hasta que el sensor de movimiento deja de detectar; después vuelve el color de la calidad de aire. |
 
-> El color se mantiene fijo mientras dura el estado y no depende de la red: sin conexión con el Edge, el nodo sigue
-> evaluando la calidad de aire. El movimiento no cambia el color, se registra como lectura. *Requiere revisión* lo
-> calcula la nube cuando no llegan lecturas en 5 minutos y se muestra en las aplicaciones web y móvil.
+> El color de la calidad de aire se mantiene fijo mientras dura el estado y no depende de la red: sin conexión con el
+> Edge, el nodo sigue evaluando la calidad de aire. Con la luz encendida el movimiento no cambia el color, porque se
+> espera personal en el ambiente; con la sala a oscuras activa la alerta de intrusión, que tiene prioridad sobre el
+> color de la calidad de aire. Cada movimiento se registra como lectura. *Requiere revisión* lo calcula la nube cuando
+> no llegan lecturas en 5 minutos y se muestra en las aplicaciones web y móvil.
 
 **Buzzer**
 
@@ -372,8 +375,11 @@ Estos lineamientos aplican a los componentes de la capa Embedded:
 | Advertencia (`WARNING`)        | Un pitido de 200 ms al entrar en el estado         |
 | Alerta crítica (`CRITICAL`)    | Un tono de 500 ms cada 2 s mientras dura el estado |
 | Calibración y falla del sensor | Silencio; el LED indica el estado                  |
+| Intrusión (movimiento a oscuras) | Sirena continua tipo bomberos: el tono sube de 600 a 1500 Hz en 1 s y baja en el siguiente, hasta que deja de detectarse movimiento |
 
-> El sonido debe ser audible en el ambiente sin interferir con la operación del laboratorio.
+> Los avisos de calidad de aire deben ser audibles en el ambiente sin interferir con la operación del laboratorio. La
+> sirena de intrusión es fuerte a propósito, para que los responsables se den cuenta de que alguien entró: solo suena
+> con la sala a oscuras, fuera de la operación, y mientras suena calla los pitidos de calidad de aire.
 
 **Interacción**
 
