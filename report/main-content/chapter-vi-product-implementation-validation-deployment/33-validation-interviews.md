@@ -187,70 +187,12 @@ Finalmente, el entrevistado destacó como lo más gustado el carácter visual, g
     </tbody>
 </table>
 
-<table>
-    <colgroup></colgroup>
-    <thead>
-        <tr>
-            <th colspan="2">Entrevista #2<br></th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Nombre</td>
-            <td>Melsy</td>
-        </tr>
-        <tr>
-            <td>Apellidos</td>
-            <td>Medina Saravia</td>
-        </tr>
-        <tr>
-            <td>Edad</td>
-            <td>25 años</td>
-        </tr>
-        <tr>
-            <td>Distrito</td>
-            <td>Ate</td>
-        </tr>
-        <tr>
-            <td>Evidencia</td>
-            <td style="text-align: left;">
-                <div ><img src="../../assets/img/main-content/chapter-ii/interviews/mesly-medina-saravia.png" width="100%"></div>
-            </td>
-        </tr>
-        <tr>
-            <td>Link</td>
-            <td>
-            <a href="https://shorturl.at/9TYgY" target="_blank">
-                https://shorturl.at/9TYgY
-            </a>
-        </td>
-        </tr>
-        <tr>
-            <td>Timing donde inicia la entrevista<br></td>
-            <td>00:00 min</td>
-        </tr>
-        <tr>
-            <td>Duración de la entrevista<br></td>
-            <td>5:00 min</td>
-        </tr>
-        <tr>
-            <td>Resumen</td>
-            <td>
-          Missli Medina Sarabia es supervisora de calidad de productos farmacéuticos en Hyc Pharma. Su principal responsabilidad es asegurar que los procesos de manufactura cumplan con los estándares de calidad, especialmente respecto a las condiciones ambientales de las diferentes áreas y salas. La empresa controla principalmente temperatura, humedad y presión diferencial, cuyos rangos dependen del medicamento y de los procedimientos establecidos. Actualmente, el monitoreo se realiza mediante registros manuales y formatos específicos para cada área. Durante la manufactura, las mediciones se realizan aproximadamente cada tres horas, mientras que las áreas que no están en uso cuentan con horarios específicos. También utilizan una guía de producción física y una guía virtual para gestionar la información. Uno de los principales problemas identificados es el registro manual, ya que los operarios pueden completar las mediciones posteriormente, generando dudas sobre la exactitud de los datos. Cuando se presenta una condición fuera de rango, se considera una desviación ambiental y se comunica a la supervisora de calidad, quien puede detener el proceso mientras se verifica la causa y, si es necesario, interviene mantenimiento. Una vez corregida la situación, la supervisora determina si el proceso puede continuar. Finalmente, destaca la importancia de conservar registros históricos para auditorías y de que el personal conozca los horarios de registro, los parámetros establecidos y el factor de corrección de los termohigrómetros.
-                Características adicionales:
-                - Utiliza PDAs (tablet de trabajo) y celulares de trabajo
-                - Navegador preferido: Google Chrome
-                - Canales de comunicación: Whatsapp, sms y email 
-            </td>
-        </tr>
-    </tbody>
-</table>
 
 <table>
     <colgroup></colgroup>
     <thead>
         <tr>
-            <th colspan="2">Entrevista #3<br></th>
+            <th colspan="2">Entrevista #2<br></th>
         </tr>
     </thead>
     <tbody>
@@ -294,11 +236,17 @@ Finalmente, el entrevistado destacó como lo más gustado el carácter visual, g
         <tr>
             <td>Resumen</td>
             <td>
-Mario Baca trabaja como supervisor de productos farmacéuticos en CDB – Diagnostics Center Brazil, São Paulo, Brasil. Sus principales responsabilidades están relacionadas con la supervisión de las condiciones ambientales y el cumplimiento de los parámetros establecidos en las diferentes áreas del laboratorio. Las áreas que requieren mayor control son almacenamiento, producción, acondicionamiento y espacios donde se mantienen productos pendientes de evaluación. Se monitorean principalmente temperatura y humedad, y en determinadas áreas también presión diferencial, utilizando termohigrómetros y equipos de medición. Los valores aceptables dependen de las características del producto y de los procedimientos definidos para cada área. Actualmente, las mediciones se registran mediante formatos de control y archivos Excel, lo que genera una importante carga de trabajo manual y dificulta consultar la información al encontrarse distribuida en diferentes registros. Cuando se detecta una condición fuera de rango, primero se confirma la medición y luego se evalúa su impacto; dependiendo de la situación, se puede detener temporalmente la actividad, investigar la causa y aplicar las medidas correspondientes antes de continuar. Estas situaciones se consideran desviaciones y su prioridad depende del impacto y duración. El responsable de calidad verifica que la condición haya sido corregida y que se conserve información sobre el valor encontrado, rango permitido, fecha, hora, área afectada y acciones realizadas. Para auditorías se consultan principalmente los registros históricos de las áreas y las desviaciones ocurridas. El principal problema identificado es la revisión manual de registros y archivos Excel, además del riesgo de que algunas mediciones sean registradas posteriormente, generando dudas sobre la exactitud de los datos.
-                Características adicionales:
-                - Utiliza CPU con windows 10, celular android
-                - Navegador preferido: Google Chrome
-                - Canales de comunicación: Whatsapp, llamadas telefónicas y email  
+                Durante la sesión, se presentaron los componentes principales de la solución IoTech a Mario Baca, supervisor de productos farmacéuticos en CDB – Diagnostics Center Brazil (São Paulo, Brasil), para evaluar su percepción sobre los dispositivos de monitoreo (Monitor de Ambiente y Monitor de Contenedor) y sus plataformas web y móvil. En su trabajo supervisa las condiciones ambientales y el cumplimiento de los parámetros establecidos en áreas como almacenamiento, producción, acondicionamiento y espacios donde se mantienen productos pendientes de evaluación, monitoreando principalmente temperatura y humedad y, en algunas áreas, presión diferencial. Hoy registra las mediciones en formatos de control y archivos Excel. La entrevista, dirigida por [nombre del entrevistador], tuvo como objetivo validar la experiencia de usuario, la percepción de valor de las funcionalidades y la facilidad de uso de la plataforma.
+
+En la evaluación de los dispositivos, el entrevistado entendió el Monitor de Ambiente como un equipo que se instala uno por ambiente, vigila la calidad del aire, detecta si hay personas y avisa en el lugar con una luz y una alarma sonora. Entendió el Monitor de Contenedor como un equipo que protege el producto y puede actuar (ventilar, enfriar) para corregir. Instalaría el primero en almacenamiento, producción, acondicionamiento y áreas con producto pendiente de evaluación, y usaría el contenedor para materias primas termosensibles, producto pendiente de liberación y muestras de retención. Sus principales inquietudes fueron la calibración con certificado trazable, el mantenimiento, la conexión en áreas con paredes gruesas y cómo se cubrirían la temperatura, la humedad y la presión diferencial que él controla. Aceptaría que el contenedor actúe solo en desviaciones leves, pero querría aprobar antes cuando el valor ya salió de rango o la acción pueda afectar al producto (como abrir la compuerta), dejando siempre registro de fecha y hora; no se sentiría cómodo con el cierre automático de alertas sin verificación de Calidad. Consideró adecuado el tamaño de 110 × 110 mm, aunque habría que verificarlo en las áreas de producción, y se sentiría cómodo trabajando cerca del dispositivo, cuidando que el pitido repetido no moleste al personal.
+
+Respecto a la plataforma web, el entrevistado identificó en el dashboard las alertas abiertas y el gráfico como lo que le permite saber en pocos segundos si el laboratorio está bien. Comprendió los cuatro cuadros de resumen, aunque sugirió aclarar si "equipos" cuenta los instalados o solo los que están en línea. Como mejoras, propuso filtrar por área, diferenciar por colores (amarillo o rojo) el gráfico cuando el valor se acerca al límite o sale de especificación, y mostrar la presión diferencial. Prefirió las tarjetas del Resumen Ambiental para la revisión rápida del turno y la tabla para investigar desviaciones o preparar auditorías, y el gráfico de picos frente al promedio de 31 días, para identificar la fecha en que salió de especificación. El gráfico de desviaciones se entendió sin explicación (sugirió una leyenda pequeña) y le generó mucha seguridad para tomar decisiones, aunque agregaría la duración de cada desviación. Se sintió seguro configurando por sí mismo los perfiles ambientales, siempre que cada cambio de rango quede registrado.
+
+En el generador de reportes, indicó que usaría el reporte de desviaciones por área y el reporte ambiental por rango de fechas en formato PDF, con periodicidad semanal para la revisión interna y mensual para auditorías. Para reemplazar sus formatos físicos y archivos Excel, sugirió incluir la acción correctiva, el responsable que la verificó, la causa de la desviación y la aprobación de Calidad. Consideró que la plataforma ahorraría mucho tiempo al centralizar la información y descargar los reportes en segundos, y que el mayor trabajo sería inicial: la capacitación y la migración del historial. El historial de alertas le pareció completo, aunque agregaría quién tomó la acción y quién cerró la alerta, y valoró que algunos equipos corrijan el problema de forma autónoma siempre que quede registrado y Calidad lo revise. Ante una auditoría de tres meses, se sentiría seguro mostrando la pantalla filtrada por área y entregando el reporte PDF como sustento.
+
+La respuesta hacia la versión móvil fue favorable. Destacó que el inicio le brinda información sobre alertas y dispositivos en línea, lo que le permite decidir a qué área ir primero o si debe avisar al responsable de turno. Ante una alerta crítica estando fuera del laboratorio, revisaría el área, el valor y la duración, confirmaría con el responsable del área por WhatsApp o llamada y cerraría la alerta registrando la acción. Indicó que la app reemplazaría su método actual (llamadas y mensajes del personal de turno), aunque le faltaría que la alerta escale automáticamente si nadie la atiende. Para marcar una alerta como resuelta necesitaría ver el gráfico, la acción realizada y la confirmación del responsable en el lugar. Ante un lote ya liberado o una auditoría, entregaría la evidencia en reportes PDF y le faltaría ver en una sola vista el lote con sus desviaciones asociadas. Para liberar o rechazar un lote, revisaría que no haya desviaciones durante todo el almacenamiento, pero prefiere hacerlo desde la computadora. En cuanto al uso, empleará la computadora en horario laboral y el celular fuera de él, para monitorear cada cierto tiempo.
+
+Finalmente, el entrevistado destacó como lo más gustado que la solución reúne todo en un solo lugar y es fácil de leer. Se sentiría seguro usándola todos los días con una capacitación corta, y su principal motivo de desconfianza sería la pérdida de datos si se cae la conexión o que se cambien rangos o se cierren alertas sin registro. Señaló que los dispositivos y las aplicaciones resolverían la revisión manual de formatos y Excel, el registro tardío de mediciones y la información dispersa, pero no la investigación de la causa de una desviación, que sigue dependiendo de las personas. Para confiar en las lecturas y reemplazar sus registros manuales, necesitaría certificados de calibración trazables, una prueba piloto de unas semanas comparando con sus termohigrómetros y la documentación de validación BPM. Instalaría primero en almacén y en las áreas con producto pendiente de evaluación, por ser áreas críticas, y sus únicas dudas serían el costo, la documentación de validación y el tiempo de instalación. Se confirmó que el mayor valor percibido es contar con registros automáticos, confiables y con fecha y hora, sin depender de Excel. La calibración con certificado, la presión diferencial, la incorporación de alertas por WhatsApp, del color por zonas y del gráfico de picos en los reportes, y la vista del lote con sus desviaciones se identificaron como las principales oportunidades para fortalecer la solución.
             </td>
         </tr>
     </tbody>
