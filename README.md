@@ -17,8 +17,8 @@ Authors:
 - U202214864 - Quiroz Caceres, Adrian Alonso
 
 
-Date: November 16th, 2026
-Version: 3.0.0
+Date: November 30th, 2026
+Version: 3.1.0
 
 ## QualiTrack
 
