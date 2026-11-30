@@ -5214,7 +5214,7 @@ El trabajo mantiene la organización por bounded context del Sprint 2: cada inte
 
 #### 6.2.3.1. Sprint Planning 3
 
-La reunión de Sprint Planning 3 se realizó al cierre del Sprint 2, después de la entrega del AV2, con la participación de los nueve integrantes del equipo. El equipo revisó la calificación y las observaciones del AV2 y, a partir de ellas, acordó qué cambiar en la forma de trabajo y qué historias completar en el último sprint.
+La reunión de Sprint Planning 3 se realizó al cierre del Sprint 2, con la participación de los nueve integrantes del equipo. Antes de definir el nuevo alcance, el equipo revisó lo entregado en el Sprint 2 y las observaciones recibidas, y a partir de esa revisión acordó los cambios en la forma de trabajo para esta iteración.
 
 En la siguiente tabla se resumen los datos de la reunión, el resumen del sprint anterior, el objetivo del Sprint 3 y los story points comprometidos.
 
@@ -5250,7 +5250,7 @@ En la siguiente tabla se resumen los datos de la reunión, el resumen del sprint
 <td>Sprint 2 Review Summary</td>
 <td>In Sprint 2 the team completed all 115 planned stories (219 story points) and 521 tasks. The Cloud REST API with the business bounded contexts was deployed on Azure, the Edge API was released as a Docker Compose service for the local station, the Embedded Apps of the Environment Monitor and the Container Monitor ran on the Modest IoT Nano Framework in Wokwi, the first version of the Mobile App was distributed with Firebase App Distribution, and the Web App and the Landing Page moved to new versions connected to the real services.
 
-The AV2 delivery was graded 17.5 out of 20. The deployed Landing Page, Web App and IoT applications, the collaboration evidence, the validation interviews and both videos met every criterion. The instructor pointed out that the tasks of the sprint backlog were not all estimated between 4 and 8 hours, that some errors and missing artifacts flagged in earlier deliveries persisted, and that the report still had structure, spelling and grammar errors.</td>
+The instructor pointed out that the tasks of the sprint backlog were not all estimated between 4 and 8 hours, that some errors and missing artifacts flagged in earlier deliveries persisted, and that the report still had structure, spelling and grammar errors.</td>
 </tr>
 <tr>
 <td>Sprint 2 Retrospective Summary</td>
@@ -5322,7 +5322,7 @@ Donde:
 
 El objetivo del Sprint 3 es llevar QualiTrack a su versión final: completar las funciones de los dispositivos, reemplazar la configuración manual del Edge por un dashboard para los técnicos de la estación, mostrar en la Web Application y la Mobile Application el estado de las cerraduras, la luminosidad de los ambientes y la recurrencia de las alertas, y cerrar las historias que quedaban en el Product Backlog. Para ello el equipo seleccionó 36 historias con 86 Story Points en el sprint QT Sprint 3 de Jira: las 20 historias que quedaban en el Product Backlog (50 Story Points) y 16 historias nuevas para las funciones del sprint (36 Story Points). Por tipo, son 15 Technical Stories del Cloud REST API (34 Story Points), 9 del Edge API (23 Story Points), 4 Maker Stories de las Embedded Applications (11 Story Points), 7 User Stories de la Web Application y la Mobile Application (15 Story Points) y 1 Spike Story (3 Story Points).
 
-Atendiendo la observación del AV2, cada historia se descompuso en tareas de 4 a 8 horas según el producto donde se implementa: las Technical Stories del Cloud REST API en el modelo y el servicio de aplicación, el endpoint documentado en OpenAPI y sus pruebas; las del Edge API en la lógica del Edge Service y su prueba con nodos o Cloud simulados; las Maker Stories en el circuito en Wokwi, el firmware con las clases del framework y sus pruebas; las User Stories en la vista o pantalla, sus traducciones y sus pruebas; y la Spike Story en la investigación, la prueba de concepto y el registro de la decisión. Cada tarea quedó asignada según la matriz de liderazgo y colaboración, y su estado se siguió en el tablero de Jira con las columnas Tareas por hacer, En curso, En revisión y Finalizada.
+Como se acordó en la retrospectiva del Sprint 2, cada historia se descompuso en tareas de 4 a 8 horas según el producto donde se implementa: las Technical Stories del Cloud REST API en el modelo y el servicio de aplicación, el endpoint documentado en OpenAPI y sus pruebas; las del Edge API en la lógica del Edge Service y su prueba con nodos o Cloud simulados; las Maker Stories en el circuito en Wokwi, el firmware con las clases del framework y sus pruebas; las User Stories en la vista o pantalla, sus traducciones y sus pruebas; y la Spike Story en la investigación, la prueba de concepto y el registro de la decisión. Cada tarea quedó asignada según la matriz de liderazgo y colaboración, y su estado se siguió en el tablero de Jira con las columnas Tareas por hacer, En curso, En revisión y Finalizada.
 
 <div align="center">
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/jira-sprint-3-board.jpg" alt="Sprint 3 en Jira" width="100%">
