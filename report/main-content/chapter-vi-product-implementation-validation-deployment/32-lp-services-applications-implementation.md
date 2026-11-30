@@ -28195,9 +28195,9 @@ En el Sprint 3 cada producto siguió publicándose de forma automática al integ
 </tr>
 <tr>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Cloud REST API</td>
-<td style="padding: 4px 5px; overflow-wrap: break-word;">v2.2.0</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">v2.2.1</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Azure Container Apps y Azure Database for MySQL</td>
-<td style="padding: 4px 5px; overflow-wrap: break-word;">Workflow <code>Deploy to Azure Container Apps</code> al integrar en <code>main</code> (v2.1.0 a v2.2.0)</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Workflow <code>Deploy to Azure Container Apps</code> al integrar en <code>main</code> (v2.1.0 a v2.2.1)</td>
 </tr>
 <tr>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Edge Service</td>
@@ -28219,14 +28219,14 @@ En el Sprint 3 cada producto siguió publicándose de forma automática al integ
 </tr>
 <tr>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Embedded Application (Container Monitor)</td>
-<td style="padding: 4px 5px; overflow-wrap: break-word;">v1.2.1</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">v1.2.2</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">ESP32 DevKit v1 de cada contenedor; simulación en Wokwi</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Carga del sketch con Arduino IDE o arduino-cli; GitHub Release por versión</td>
 </tr>
 </tbody>
 </table>
 
-**Despliegue del Cloud REST API.** El pipeline del Sprint 1 publicó las versiones 2.1.0, 2.1.1 y 2.2.0. Como la base de datos de producción usa `ddl-auto=none`, antes de publicar la versión 2.2.0 se agregó en ella la columna `deviation_alerts.last_recorded_value`, que guarda el valor de la última desviación de una alerta, con un script que se ejecuta una sola vez y comprueba su resultado.
+**Despliegue del Cloud REST API.** El pipeline del Sprint 1 publicó las versiones 2.1.0, 2.1.1, 2.2.0 y 2.2.1. Como la base de datos de producción usa `ddl-auto=none`, sus cambios se aplicaron con scripts que se ejecutan una sola vez y comprueban su resultado: antes de la versión 2.2.0 se agregó la columna `deviation_alerts.last_recorded_value`, que guarda el valor de la última desviación de una alerta, y antes de la 2.2.1 se eliminaron las restricciones CHECK que Hibernate había creado sobre las columnas de los enums, que rechazaban los eventos de recurrencia de las alertas.
 
 <p class="apa-label">Figura 546</p>
 <p class="apa-title">Workflow de despliegue del Cloud REST API en GitHub Actions</p>
@@ -28235,7 +28235,7 @@ En el Sprint 3 cada producto siguió publicándose de forma automática al integ
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-backend-azure.jpg" alt="Despliegue del Cloud REST API en Azure" width="100%">
 </div>
 
-<p class="apa-note"><em>Nota.</em> Esta evidencia muestra la ejecución que publicó la versión 2.2.0 en Azure Container Apps al integrar su pull request en main, con el resultado Success.</p>
+<p class="apa-note"><em>Nota.</em> Esta evidencia muestra la ejecución que publicó la versión 2.2.1 en Azure Container Apps al integrar su pull request en main, con el resultado Success.</p>
 
 **Despliegue de la Web Application.** Cada versión integrada en `main` se compila con `npm ci && npm run build` y se publica en el sitio `qualitrack-iotech` de Firebase Hosting. En este sprint se publicaron las versiones 2.6.0 a 2.10.1.
 
@@ -28293,7 +28293,7 @@ Una estación que actualiza desde la versión 1.x copia antes los valores de `CL
 2. Copiar `secrets.example.h` como `secrets.h` (ignorado por Git) con la red Wi-Fi, la URL del Edge, el identificador del nodo y la API key que el dashboard del Edge le entregó al registrarlo; en el Monitor de Contenedor, también las etiquetas RFID del personal autorizado.
 3. Compilar y cargar el sketch, y comprobar en el monitor serie que el Edge acepta el nodo y que aplica la versión vigente de su perfil.
 
-En este sprint se publicaron las versiones 1.1.0 y 1.2.0 del Monitor de Ambiente, con el sensor de luz y la alarma de intrusión, y las versiones 1.1.0, 1.2.0 y 1.2.1 del Monitor de Contenedor, con la cerradura RFID y el ventilador por relé; los proyectos de Wokwi se actualizaron con cada versión.
+En este sprint se publicaron las versiones 1.1.0 y 1.2.0 del Monitor de Ambiente, con el sensor de luz y la alarma de intrusión, y las versiones 1.1.0, 1.2.0, 1.2.1 y 1.2.2 del Monitor de Contenedor, con la cerradura RFID, el ventilador por relé y los ajustes de su pantalla OLED; los proyectos de Wokwi se actualizaron con cada versión.
 
 <p class="apa-label">Figura 551</p>
 <p class="apa-title">GitHub Release de la versión 1.2.0 de la Embedded Application del Monitor de Ambiente</p>
@@ -28305,13 +28305,13 @@ En este sprint se publicaron las versiones 1.1.0 y 1.2.0 del Monitor de Ambiente
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra la versión que agrega la alarma de intrusión con la sala a oscuras.</p>
 
 <p class="apa-label">Figura 552</p>
-<p class="apa-title">GitHub Release de la versión 1.2.1 de la Embedded Application del Monitor de Contenedor</p>
+<p class="apa-title">GitHub Release de la versión 1.2.2 de la Embedded Application del Monitor de Contenedor</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-container-release.jpg" alt="GitHub Release v1.2.1 del Monitor de Contenedor" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-container-release.jpg" alt="GitHub Release v1.2.2 del Monitor de Contenedor" width="100%">
 </div>
 
-<p class="apa-note"><em>Nota.</em> Esta evidencia muestra la última versión publicada del firmware, con la cerradura RFID y el ventilador por relé.</p>
+<p class="apa-note"><em>Nota.</em> Esta evidencia muestra la última versión publicada del firmware, con la cerradura RFID, el ventilador por relé y la pantalla OLED ajustada a las franjas de color del panel.</p>
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint
 
