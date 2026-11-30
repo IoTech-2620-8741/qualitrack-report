@@ -155,8 +155,8 @@ A continuación, se presenta el registro correspondiente a las entrevistas reali
         <tr>
             <td>Link</td>
             <td>
-            <a href="https://shorturl.at/Nt7Pn" target="_blank">
-                https://shorturl.at/Nt7Pn
+            <a href="https://shorturl.fm/d7yHE" target="_blank">
+                https://shorturl.fm/d7yHE
             </a>
             </td>
         </tr>
@@ -220,18 +220,18 @@ Finalmente, el entrevistado destacó como lo más gustado el carácter visual, g
         </tr>
         <tr>
             <td>Link</td>
-            <td><a href="https://shorturl.at/9TYgY" target="_blank">
-                https://shorturl.at/9TYgY
+            <td><a href="https://shorturl.fm/d7yHE" target="_blank">
+                https://shorturl.fm/d7yHE
             </a>
             </td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td>5:02 min</td>
+            <td>5:00 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
-            <td>9:48 min</td>
+            <td>8:17 min</td>
         </tr>
         <tr>
             <td>Resumen</td>
@@ -247,6 +247,70 @@ En el generador de reportes, indicó que usaría el reporte de desviaciones por 
 La respuesta hacia la versión móvil fue favorable. Destacó que el inicio le brinda información sobre alertas y dispositivos en línea, lo que le permite decidir a qué área ir primero o si debe avisar al responsable de turno. Ante una alerta crítica estando fuera del laboratorio, revisaría el área, el valor y la duración, confirmaría con el responsable del área por WhatsApp o llamada y cerraría la alerta registrando la acción. Indicó que la app reemplazaría su método actual (llamadas y mensajes del personal de turno), aunque le faltaría que la alerta escale automáticamente si nadie la atiende. Para marcar una alerta como resuelta necesitaría ver el gráfico, la acción realizada y la confirmación del responsable en el lugar. Ante un lote ya liberado o una auditoría, entregaría la evidencia en reportes PDF y le faltaría ver en una sola vista el lote con sus desviaciones asociadas. Para liberar o rechazar un lote, revisaría que no haya desviaciones durante todo el almacenamiento, pero prefiere hacerlo desde la computadora. En cuanto al uso, empleará la computadora en horario laboral y el celular fuera de él, para monitorear cada cierto tiempo.
 
 Finalmente, el entrevistado destacó como lo más gustado que la solución reúne todo en un solo lugar y es fácil de leer. Se sentiría seguro usándola todos los días con una capacitación corta, y su principal motivo de desconfianza sería la pérdida de datos si se cae la conexión o que se cambien rangos o se cierren alertas sin registro. Señaló que los dispositivos y las aplicaciones resolverían la revisión manual de formatos y Excel, el registro tardío de mediciones y la información dispersa, pero no la investigación de la causa de una desviación, que sigue dependiendo de las personas. Para confiar en las lecturas y reemplazar sus registros manuales, necesitaría certificados de calibración trazables, una prueba piloto de unas semanas comparando con sus termohigrómetros y la documentación de validación BPM. Instalaría primero en almacén y en las áreas con producto pendiente de evaluación, por ser áreas críticas, y sus únicas dudas serían el costo, la documentación de validación y el tiempo de instalación. Se confirmó que el mayor valor percibido es contar con registros automáticos, confiables y con fecha y hora, sin depender de Excel. La calibración con certificado, la presión diferencial, la incorporación de alertas por WhatsApp, del color por zonas y del gráfico de picos en los reportes, y la vista del lote con sus desviaciones se identificaron como las principales oportunidades para fortalecer la solución.
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <colgroup></colgroup>
+    <thead>
+        <tr>
+            <th colspan="2">Entrevista #3<br></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Nombre</td>
+            <td>Melsy</td>
+        </tr>
+        <tr>
+            <td>Apellidos</td>
+            <td>Medina Saravia</td>
+        </tr>
+        <tr>
+            <td>Edad</td>
+            <td>25 años</td>
+        </tr>
+   <tr>
+    <td>Ubicación</td>
+    <td>Ate</td>
+</tr>
+        <tr>
+            <td>Evidencia</td>
+            <td style="text-align: left;">
+                <div align="center"><img src="../../assets/img/main-content/chapter-ii/interviews/mesly-medina-saravia.png" width="100%"></div>
+            </td>
+        </tr>
+        <tr>
+            <td>Link</td>
+            <td><a href="https://shorturl.fm/d7yHE" target="_blank">
+                https://shorturl.fm/d7yHE
+            </a>
+            </td>
+        </tr>
+        <tr>
+            <td>Timing donde inicia la entrevista<br></td>
+            <td>8:17 </td>
+        </tr>
+        <tr>
+            <td>Duración de la entrevista<br></td>
+            <td>14:23 min</td>
+        </tr>
+        <tr>
+            <td>Resumen</td>
+            <td>
+              Durante la sesión, se presentaron los componentes principales de la solución IoTech a Missli Medina Sarabia, supervisora de calidad de productos farmacéuticos en Hyc Pharma, para evaluar su percepción sobre los dispositivos de monitoreo (Monitor de Ambiente y Monitor de Contenedor) y sus plataformas web y móvil. En su trabajo asegura que los procesos de manufactura cumplan los estándares de calidad, especialmente respecto a las condiciones ambientales (temperatura, humedad y presión diferencial) de las áreas y salas. Hoy el monitoreo se realiza con registros manuales y formatos específicos por área, con mediciones aproximadamente cada tres horas durante la manufactura. La entrevista, dirigida por [nombre del entrevistador], tuvo como objetivo validar la experiencia de usuario, la percepción de valor de las funcionalidades y la facilidad de uso de la plataforma.
+
+En la evaluación de los dispositivos, la entrevistada entendió el Monitor de Ambiente como un equipo instalado en cada ambiente que vigila la calidad del aire, detecta presencia y avisa en el lugar con una luz y una alarma sonora, y el Monitor de Contenedor como el equipo que protege directamente el producto y puede actuar para corregir sus condiciones. Instalaría el primero en las salas y áreas de manufactura y de almacenamiento, y el segundo para materias primas y producto a granel. Sus principales inquietudes fueron la exactitud y calibración, en particular cómo se manejaría el factor de corrección que hoy aplican a sus termohigrómetros, el mantenimiento y la instalación en salas con presión diferencial sin afectar sus condiciones. Aceptaría que el contenedor actúe solo en correcciones menores, siempre con aviso y registro, pero querría aprobar antes cuando hay un proceso en curso o producto dentro; no se sentiría cómoda con el cierre automático de alertas sin revisión de Calidad. Consideró adecuado el tamaño del Monitor de Ambiente, siempre que su superficie se pueda limpiar y no afecte la hermeticidad de la sala, y se sentiría cómoda trabajando cerca, con la posibilidad de silenciar la alarma desde la aplicación.
+
+Respecto a la plataforma web, valoró el dashboard como una pantalla que le permite saber en pocos segundos si el laboratorio está bien, gracias a las alertas abiertas y al gráfico, y comprendió los cuatro cuadros de resumen. Como mejoras, sugirió ver cada sala por separado, mostrar la hora de la última lectura, diferenciar por colores el gráfico cuando el valor se acerca al límite o sale de rango, y mostrar la presión diferencial. Prefirió las tarjetas del Resumen Ambiental para ver rápido el estado de cada sala y la tabla para comparar áreas y fechas, y el gráfico de picos con fecha y hora exacta frente al promedio de 31 días. El gráfico de desviaciones se entendió sin explicación y le generó mucha seguridad, aunque agregaría la duración de cada desviación. Se sintió segura configurando los perfiles ambientales, pero indicó que solo la supervisión de calidad debería poder cambiar los rangos, con registro de usuario, fecha y motivo.
+
+En el generador de reportes, indicó que usaría el reporte ambiental por área y fechas y el de desviaciones en formato PDF, para auditorías y para la revisión de los lotes. Para reemplazar sus formatos, sugirió incluir el factor de corrección aplicado, el responsable que revisó la desviación y la decisión tomada (continuar o detener el proceso). Consideró que la plataforma ahorraría mucho tiempo, al evitar los registros manuales cada tres horas y las anotaciones posteriores, y que el mayor trabajo sería inicial, para configurar los perfiles y capacitar al personal. El historial de alertas le pareció completo, aunque agregaría la decisión tomada y quién la tomó, y aceptó que los equipos corrijan el problema de forma autónoma siempre que quede registrado. Ante una auditoría, se sentiría segura entregando el reporte PDF y la pantalla filtrada por área.
+
+La respuesta hacia la versión móvil fue favorable. Destacó que el inicio le permite decidir a qué sala ir primero o si debe avisar a mantenimiento. Ante una alerta crítica, la revisaría en su celular de trabajo, pediría al operario que detenga el proceso si es necesario, avisaría a mantenimiento y decidiría si el proceso puede continuar una vez corregida la causa. Indicó que la aplicación reemplazaría su método actual, en el que los operarios le avisan por WhatsApp, mensaje de texto o llamada, aunque le faltaría poder confirmar que el aviso fue recibido. En el detalle de una alerta, lo que más usaría es el lote en proceso afectado, y para marcarla como resuelta requeriría la confirmación de mantenimiento y una verificación física de la sala. Ante una auditoría por un lote liberado, entregaría el reporte PDF y le faltaría ver junto al lote todas las desviaciones ocurridas durante su fabricación. Para liberar o rechazar un lote, prefiere hacerlo desde la computadora o la tableta de trabajo. En cuanto al uso, empleará la tableta en planta, la computadora en oficina y el celular para recibir avisos, todo desde Chrome.
+
+Finalmente, la entrevistada destacó como lo más gustado que la solución es clara y reúne todo en un solo lugar. Se sentiría segura usándola con una capacitación corta, complementada con una guía sencilla para los operarios. Su principal motivo de desconfianza sería que los valores no coincidan con sus termohigrómetros, la pérdida de datos si se cae la conexión o los cambios sin registro. Señaló que los dispositivos y las aplicaciones resolverían el registro manual y el riesgo de que los operarios completen las mediciones después, pero no la decisión de continuar o detener un proceso, que sigue siendo de la supervisión de calidad. Para confiar en las lecturas y reemplazar sus registros manuales, necesitaría una prueba comparando con sus termohigrómetros, con su factor de corrección, los certificados de calibración y la documentación de validación BPM. Instalaría primero en las salas de manufactura con presión diferencial y en el almacenamiento de materias primas y producto a granel, y sus dudas serían el costo, la validación BPM y el tiempo de instalación. Se confirmó que el mayor valor percibido es contar con registros confiables y automáticos. El manejo del factor de corrección, la presión diferencial, las alertas por mensaje, el color por zonas, el gráfico de picos y la vista del lote con sus desviaciones se identificaron como las principales oportunidades para fortalecer la solución.
             </td>
         </tr>
     </tbody>
@@ -287,18 +351,18 @@ Finalmente, el entrevistado destacó como lo más gustado que la solución reún
         <tr>
             <td>Link</td>
             <td>
-                <a href="https://shorturl.at/9TYgY" target="_blank">
-                    https://shorturl.at/9TYgY
+                <a href="https://shorturl.fm/d7yHE" target="_blank">
+                    https://shorturl.fm/d7yHE
                 </a>
             </td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td>14:52 min</td>
+            <td>14:24 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
-            <td>19:58 min</td>
+            <td>19:26 min</td>
         </tr>
         <tr>
             <td>Resumen</td>
@@ -348,18 +412,18 @@ Finalmente, destacó que ambas aplicaciones son intuitivas y visuales, y se sent
         <tr>
             <td>Link</td>
             <td>
-                <a href="https://shorturl.at/9TYgY" target="_blank">
-                    https://shorturl.at/9TYgY
+                <a href="https://shorturl.fm/d7yHE" target="_blank">
+                    https://shorturl.fm/d7yHE
                 </a>
             </td>
         </tr>
         <tr>
             <td>Timing donde inicia la entrevista<br></td>
-            <td>19:59 min</td>
+            <td>19:27 min</td>
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
-            <td>23:40 min</td>
+            <td>24:40 min</td>
         </tr>
         <tr>
             <td>Resumen</td>
@@ -372,69 +436,6 @@ Respecto a la plataforma web, señaló que el dashboard le da la información qu
 
 Finalmente, como principal oportunidad de mejora señaló el aspecto visual: lo vio muy estandarizado y genérico, y recomendó añadir elementos propios que le den personalidad. Definir el público objetivo de cada dispositivo, ampliar el contenedor para hospitales grandes, relacionar temperatura y humedad en las alertas y personalizar el diseño se identificaron como las principales oportunidades de mejora.
            </td>
-        </tr>
-    </tbody>
-</table>
-
-<table>
-    <colgroup></colgroup>
-    <thead>
-        <tr>
-            <th colspan="2">Entrevista #3<br></th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Nombre</td>
-            <td>Ohmar</td>
-        </tr>
-        <tr>
-            <td>Apellidos</td>
-            <td>Chavez</td>
-        </tr>
-        <tr>
-            <td>Edad</td>
-            <td>42 años</td>
-        </tr>
-        <tr>
-            <td>Distrito</td>
-            <td>San Isidro</td>
-        </tr>
-        <tr>
-            <td>Evidencia</td>
-            <td style="text-align: left;">
-                <div align="center"><img src="../../assets/img/main-content/chapter-ii/interviews/ohmar-chavez.png" width="100%"></div>
-            </td>
-        </tr>
-        <tr>
-            <td>Link</td>
-            <td>
-                <a href="https://shorturl.at/9TYgY" target="_blank">
-                    https://shorturl.at/9TYgY
-                </a>
-            </td>
-        </tr>
-        <tr>
-            <td>Timing donde inicia la entrevista<br></td>
-            <td>24:43 min</td>
-        </tr>
-        <tr>
-            <td>Duración de la entrevista<br></td>
-            <td>30:20 min s</td>
-        </tr>
-        <tr>
-            <td>Resumen</td>
-            <td>
-                Omar Chávez, de 42 años y 15 años de experiencia, es formulador de Investigación y Desarrollo en un laboratorio. Su principal responsabilidad es desarrollo de productos nuevos, desde conceptualización hasta viabilidad comercial. Su mayor frustración es cuando un desarrollo no es transferible a lote comercial. Utiliza computadoras, celulares, tablets, radio y RPC para comunicaciones. Utiliza SAP como sistema de gestión. Su trabajo es fundamental en etapa inicial del ciclo de vida del medicamento, validando que productos puedan escalar a producción comercial.
-                El proceso sigue secuencia rigurosa: análisis de formulación estándar, ensayos para verificar estabilidad y características físico-químicas y farmacotécnicas, verificación analítica, estresamiento para garantizar estabilidad en forma y nivel físico-químico, generación de pilotos, estudios de estabilidad acelerada y largo plazo, tras validación, entrada a fabricación comercial. Diseñado para garantizar que solo productos con estabilidad y viabilidad demostradas lleguen a producción. Todo es respaldado en Buenas Prácticas de Manufactura.
-                Materias primas se identifican por codificación interna (know-how confidencial). Unidades de medida varían: kilogramos, gramos, litros, onzas, unidades, frascos según empresa y producto. Antes de usar materia prima: requisito mínimo es certificado de análisis. Dependiendo empresa/insumo, también solicitan: ficha técnica, ficha de seguridad, certificado de metales pesados, ruta de síntesis, MOA, ROT, ruta de análisis. Algunas empresas solo necesitan COA para iniciar desarrollo. Materias primas con problemas entran a "desmedro".
-                Todo equipo debe cumplir calificación: instalación, operación y desempeño. Nomenclatura de equipos es propia de cada empresa. Área de mantenimiento garantiza condiciones óptimas durante tiempo. Información de equipos permite trazabilidad: software logueado en tiempo real, voucher de registro temporal, huella digital. Si equipo falla durante fabricación, proceso se detiene por completo; no puede continuarse sin garantizar 100% óptimo. Falla detectada después de fabricación: no hay remedio posible.
-                Toda etapa de manufactura es documentada: desde dispensación hasta producto final. Se mantiene registro de todo personal participante, obligatorio GMP. Estados de productos varían según empresa. Flujo es secuencial pero simultáneo entre áreas: dispensación, fabricación, control de calidad interactúan en orden lógico sin predominio. Para personal nuevo: GMP es requisito fundamental. Industria es altamente especializada con múltiples subáreas. Químicos farmacéuticos requieren expertise específica en su subárea especializada.
-                Características adicionales:
-                - Utiliza computadora con windows 10, celular y tablet
-                - Navegador preferido: Google Chrome
-                - Canales de comunicación: microsoft teams, email, whatsapp y RPC
-            </td>
         </tr>
     </tbody>
 </table>
