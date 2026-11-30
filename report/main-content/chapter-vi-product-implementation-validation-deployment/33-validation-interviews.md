@@ -122,7 +122,7 @@ A continuación, se presenta el registro correspondiente a las entrevistas reali
 
 #### Segmento 1: Responsables de calidad y supervisión
 
-<p class="apa-label">Tabla 0</p>
+<p class="apa-label">Tabla 153</p>
 <p class="apa-title">Registro de la entrevista de validación a Ricardo Melendrez</p>
 
 <table>
@@ -190,7 +190,7 @@ Finalmente, el entrevistado destacó como lo más gustado el carácter visual, g
     </tbody>
 </table>
 
-<p class="apa-label">Tabla 0</p>
+<p class="apa-label">Tabla 154</p>
 <p class="apa-title">Registro de la entrevista de validación a Mario Baca</p>
 
 <table>
@@ -257,7 +257,7 @@ Finalmente, el entrevistado destacó como lo más gustado que la solución reún
     </tbody>
 </table>
 
-<p class="apa-label">Tabla 0</p>
+<p class="apa-label">Tabla 155</p>
 <p class="apa-title">Registro de la entrevista de validación a Melsy Medina Saravia</p>
 
 <table>
@@ -326,7 +326,7 @@ Finalmente, la entrevistada destacó como lo más gustado que la solución es cl
 
 #### Segmento 2: Personal operativo de laboratorios y almacenes
 
-<p class="apa-label">Tabla 0</p>
+<p class="apa-label">Tabla 156</p>
 <p class="apa-title">Registro de la entrevista de validación a César Agüero</p>
 
 <table>
@@ -390,7 +390,7 @@ Finalmente, destacó que ambas aplicaciones son intuitivas y visuales, y se sent
     </tbody>
 </table>
 
-<p class="apa-label">Tabla 0</p>
+<p class="apa-label">Tabla 157</p>
 <p class="apa-title">Registro de la entrevista de validación a Liz Aliaga</p>
 
 <table>
@@ -505,7 +505,7 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 
 Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
-<p class="apa-label">Tabla 159</p>
+<p class="apa-label">Tabla 158</p>
 <p class="apa-title">Escala de severidad de la evaluación heurística de la aplicación web</p>
 
 | Nivel | Descripción                                                                                                                                                       |
@@ -875,7 +875,7 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 
 Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
-<p class="apa-label">Tabla 160</p>
+<p class="apa-label">Tabla 159</p>
 <p class="apa-title">Escala de severidad de la evaluación heurística de la aplicación móvil</p>
 
 | Nivel | Descripción                                                                                                                                                       |
