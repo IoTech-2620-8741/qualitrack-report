@@ -20,7 +20,7 @@ Docker en Azure Container Registry, y la base de datos en Azure Database for MyS
 
 #### 6.2.1.1. Sprint Planning 1
 
-En la reunión de Sprint Planning el equipo revisó el Product Backlog, acordó el objetivo del sprint y seleccionó las
+En la reunión de Sprint Planning (Schwaber & Sutherland, 2020) el equipo revisó el Product Backlog, acordó el objetivo del sprint y seleccionó las
 User Stories de la Landing Page y de la Web Application que forman parte de su alcance. A continuación se presenta el
 resumen de la reunión.
 
@@ -1735,7 +1735,7 @@ repositorio con GitHub Pages.
   <p><em>Figura: Configuración de GitHub Pages en el repositorio de la Landing Page. Esta vista evidencia el sitio publicado y su publicación desde la rama main y la carpeta raíz del repositorio.</em></p>
 </div>
 
-2) Con cada push a main, el workflow **pages-build-deployment** de GitHub Actions publica el sitio:
+2) Con cada push a main, el workflow **pages-build-deployment** de GitHub Actions (GitHub, s.f.-a) publica el sitio:
 
 <div align="center">
   <img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-landing-deployment-step-1-2.jpg" alt="Workflow de publicación de la Landing Page" width="100%">
@@ -2500,7 +2500,7 @@ En este sprint el equipo pasó de la primera versión visual de QualiTrack a una
 - **Cloud REST API (v1.1.0 y v1.2.0):** se completó la estructura táctica de Domain-Driven Design en cada Bounded Context (fachadas, servicios externos y relaciones entre contextos), se agregaron los Edge Gateways con su API key y los endpoints con los que un Edge lee sus dispositivos IoT y envía telemetría, eventos de actuación y perfiles ambientales, se documentaron los endpoints de Tracking & Telemetry en Swagger y se registraron los pagos de renovación de las suscripciones. Al cierre del sprint se documentó con Javadoc el código del Bounded Context Reporting & Audit.
 - **Mobile Application (v1.0.0):** se construyó la primera versión con Flutter siguiendo la estructura de Domain-Driven Design de la Web Application: inicio de sesión, inicio con prioridades y últimas alertas, inventario, lotes de producción, alertas, monitoreo, reportes y auditoría, con correcciones de usabilidad y el registro de Edge Gateways. Con la versión 1.0.0, cada versión estable se compila como APK y se distribuye a los testers con Firebase App Distribution, y el inicio puede verse como lista o como panel.
 - **Edge API (v0.1.0 a v0.4.0):** se implementó el Edge Service con Flask, Peewee y SQLite: autenticación de los nodos ESP32 con API key, recepción de lecturas ambientales, de contenedores y de eventos de actuación, entrega de la configuración a cada nodo, sincronización con el Cloud como Edge Gateway y despliegue con Docker Compose. Sus decisiones quedaron registradas en 16 Architecture Decision Records. En la versión 0.4.0 los nodos pueden enviar su API key como token Bearer (ADR-0018), el endpoint `GET /api/v1/health` informa el estado del Edge y se valida la URL del Cloud.
-- **Embedded Applications:** se implementó el firmware de los dos nodos ESP32 sobre el Modest IoT Nano Framework v1.0.0, cada uno como un único sketch de Arduino que usa las clases del framework y se simula en Wokwi. El Monitor de Ambiente (v0.1.0 a v0.4.0) calibra el MQ-135, clasifica la calidad de aire con el perfil del Edge, señaliza el estado con el LED RGB y el buzzer, detecta movimiento y envía sus lecturas al Edge, con pruebas en el host y un workflow de GitHub Actions. El Monitor de Contenedor (v0.1.0) mide temperatura, humedad y luz, aplica las reglas de ventilación y enfriamiento con histéresis, controla el acceso con RFID y el servo, muestra sus datos en la pantalla OLED y envía lecturas y acciones al Edge.
+- **Embedded Applications:** se implementó el firmware de los dos nodos ESP32 sobre el Modest IoT Nano Framework v1.0.0 (Velásquez Núñez, 2026), cada uno como un único sketch de Arduino que usa las clases del framework y se simula en Wokwi. El Monitor de Ambiente (v0.1.0 a v0.4.0) calibra el MQ-135, clasifica la calidad de aire con el perfil del Edge, señaliza el estado con el LED RGB y el buzzer, detecta movimiento y envía sus lecturas al Edge, con pruebas en el host y un workflow de GitHub Actions. El Monitor de Contenedor (v0.1.0) mide temperatura, humedad y luz, aplica las reglas de ventilación y enfriamiento con histéresis, controla el acceso con RFID y el servo, muestra sus datos en la pantalla OLED y envía lecturas y acciones al Edge.
 
 Las siguientes tablas presentan los 1541 commits realizados en los repositorios de la organización desde el cierre del Sprint 1 (9 de octubre de 2026) hasta el cierre del Sprint 2 (15 de noviembre de 2026, cuando se completaron las Embedded Applications), ordenados por fecha, junto con la rama en la que se realizaron: 135 de la Landing Page, 581 de la Web Application, 259 del Cloud REST API, 356 de la Mobile Application, 158 del Edge API, 32 de la Embedded Application del Monitor de Ambiente y 20 de la Embedded Application del Monitor de Contenedor.
 
@@ -4941,11 +4941,11 @@ Al cierre del sprint se publicó la versión 0.4.0 del Edge Service. Su imagen D
 
 **Despliegue de las Embedded Applications.** El firmware de cada nodo es un único sketch de Arduino sobre el Modest IoT Nano Framework v1.0.0, que se carga en el ESP32 DevKit v1 de cada ambiente o contenedor. Los pasos de despliegue son:
 
-1. Instalar en Arduino IDE el core ESP32 de Espressif (3.x) y, desde el Library Manager, la librería `Modest-IoT-Nano-Framework` 1.0.0, que instala también ArduinoJson y MQTT.
+1. Instalar en Arduino IDE (Arduino, s.f.-b) el core ESP32 de Espressif, versión 3.x (Espressif Systems, s.f.), y, desde el Library Manager, la librería `Modest-IoT-Nano-Framework` 1.0.0, que instala también ArduinoJson (Blanchon, s.f.) y MQTT.
 2. Copiar `secrets.example.h` como `secrets.h` (ignorado por Git) con la red Wi-Fi, la URL del Edge, el identificador del nodo y la API key que el Edge le entregó al registrarlo con `flask --app app devices register`; en el Monitor de Contenedor, también las etiquetas RFID del personal autorizado.
-3. Abrir `EnvironmentMonitor.ino` o `ContainerMonitor.ino`, elegir la placa "ESP32 Dev Module" y cargar el sketch (o compilarlo y cargarlo con `arduino-cli compile --fqbn esp32:esp32:esp32 --upload`).
+3. Abrir `EnvironmentMonitor.ino` o `ContainerMonitor.ino`, elegir la placa "ESP32 Dev Module" y cargar el sketch (o compilarlo y cargarlo con `arduino-cli compile --fqbn esp32:esp32:esp32 --upload`; Arduino, s.f.-a).
 
-Cada versión se cierra con GitFlow: la rama `release/vX.Y.Z` fecha el CHANGELOG, se integra en `main` con una etiqueta anotada y en `develop`, y se publica su GitHub Release. En este sprint se publicaron las versiones 0.1.0 a 0.4.0 del Monitor de Ambiente y la 0.1.0 del Monitor de Contenedor. Además, cada nodo tiene un proyecto publicado en Wokwi con los mismos archivos del repositorio, que permite ejecutar el firmware con su circuito sin el hardware, y el workflow del Monitor de Ambiente compila el sketch para el ESP32 en cada pull request.
+Cada versión se cierra con GitFlow: la rama `release/vX.Y.Z` fecha el CHANGELOG (Lacan, s.f.), se integra en `main` con una etiqueta anotada y en `develop`, y se publica su GitHub Release. En este sprint se publicaron las versiones 0.1.0 a 0.4.0 del Monitor de Ambiente y la 0.1.0 del Monitor de Contenedor. Además, cada nodo tiene un proyecto publicado en Wokwi con los mismos archivos del repositorio, que permite ejecutar el firmware con su circuito sin el hardware, y el workflow del Monitor de Ambiente compila el sketch para el ESP32 en cada pull request.
 
 <div align="center">
   <img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/embedded-environment-monitor-releases.jpg" alt="GitHub Releases de la Embedded Application del Monitor de Ambiente" width="100%">
@@ -6083,7 +6083,7 @@ La revisión del sprint verificó estos flujos en un entorno local con los datos
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
-En el Sprint 3 la documentación de los servicios acompañó las funciones del sprint. El Cloud REST API, en su versión 2.2.0, documenta en Swagger UI 134 operaciones: una nueva, la regeneración de la API key de un Edge Gateway, y ocho que cambiaron para la luminosidad del ambiente, la recurrencia de las alertas, el límite de dispositivos IoT del plan y el motivo con el que se rechaza a un Edge Gateway. El Edge API pasó a generar su documento OpenAPI con flask-openapi3 (TS110): sus siete operaciones se publican con Swagger UI, ReDoc y otros visores en `/openapi/` de cada estación, con sus modelos, ejemplos y respuestas de error; antes solo se describían en el README. El dashboard del Edge (`/dashboard/`) son páginas HTML para los técnicos y no forma parte del contrato con los nodos, por lo que se documenta en el README y en los ADR-0019 a ADR-0021.
+En el Sprint 3 la documentación de los servicios acompañó las funciones del sprint. El Cloud REST API, en su versión 2.2.0, documenta en Swagger UI 134 operaciones: una nueva, la regeneración de la API key de un Edge Gateway, y ocho que cambiaron para la luminosidad del ambiente, la recurrencia de las alertas, el límite de dispositivos IoT del plan y el motivo con el que se rechaza a un Edge Gateway. El Edge API pasó a generar su documento OpenAPI con flask-openapi3 (luolingchun, s.f.) en la TS110: sus siete operaciones se publican con Swagger UI, ReDoc y otros visores en `/openapi/` de cada estación, con sus modelos, ejemplos y respuestas de error; antes solo se describían en el README. El dashboard del Edge (`/dashboard/`) son páginas HTML para los técnicos y no forma parte del contrato con los nodos, por lo que se documenta en el README y en los ADR-0019 a ADR-0021.
 
 - **Documentación desplegada del Cloud REST API (Swagger UI):** [QualiTrack Swagger Documentation](https://iotech-qualitrack-api.wonderfulocean-c1f38f8b.chilecentral.azurecontainerapps.io/swagger-ui/index.html)
 - **Especificación OpenAPI del Cloud REST API:** `/v3/api-docs` del mismo servidor
@@ -6194,7 +6194,7 @@ Commits relacionados con la documentación de los servicios en este sprint (36):
 
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review
 
-En el Sprint 3 cada producto siguió publicándose de forma automática al integrar una versión en la rama `main`, con su etiqueta y su GitHub Release: la Web Application en Firebase Hosting, el Cloud REST API en Azure Container Apps y la Mobile Application en Firebase App Distribution. El cambio principal del sprint fue el despliegue del Edge Service: en la versión 2.0.0 la estación local agrega un proxy Caddy que sirve el dashboard por HTTPS, y las credenciales del Edge Gateway dejan de escribirse en la configuración para ingresarse desde ese dashboard. La Landing Page no cambió y mantiene la versión 2.0.0 publicada al cierre del Sprint 2.
+En el Sprint 3 cada producto siguió publicándose de forma automática al integrar una versión en la rama `main`, con su etiqueta y su GitHub Release: la Web Application en Firebase Hosting, el Cloud REST API en Azure Container Apps y la Mobile Application en Firebase App Distribution. El cambio principal del sprint fue el despliegue del Edge Service: en la versión 2.0.0 la estación local agrega un proxy Caddy (Caddy, s.f.) que sirve el dashboard por HTTPS, y las credenciales del Edge Gateway dejan de escribirse en la configuración para ingresarse desde ese dashboard. La Landing Page no cambió y mantiene la versión 2.0.0 publicada al cierre del Sprint 2.
 
 | Producto | Versión desplegada | Destino | Mecanismo |
 |----------|--------------------|---------|-----------|
@@ -6249,7 +6249,7 @@ Una estación que actualiza desde la versión 1.x copia antes los valores de `CL
 
 **Despliegue de las Embedded Applications.** El firmware de cada nodo sigue siendo un único sketch de Arduino, ahora sobre la versión 1.3.0 del Modest IoT Nano Framework, que se carga en el ESP32 DevKit v1 de cada ambiente o contenedor. Los pasos de despliegue son:
 
-1. Instalar en Arduino IDE el core ESP32 de Espressif (3.x) y, desde el Library Manager, `Modest-IoT-Nano-Framework` 1.3.0 y ArduinoJson; en Wokwi, las mismas librerías se declaran con su versión en `libraries.txt`.
+1. Instalar en Arduino IDE (Arduino, s.f.-b) el core ESP32 de Espressif, versión 3.x (Espressif Systems, s.f.), y, desde el Library Manager, `Modest-IoT-Nano-Framework` 1.3.0 (Velásquez Núñez, 2026) y ArduinoJson (Blanchon, s.f.); en Wokwi, las mismas librerías se declaran con su versión en `libraries.txt`, y el BH1750, que Wokwi no incluye, se simula con un chip personalizado (Wokwi, s.f.-a).
 2. Copiar `secrets.example.h` como `secrets.h` (ignorado por Git) con la red Wi-Fi, la URL del Edge, el identificador del nodo y la API key que el dashboard del Edge le entregó al registrarlo; en el Monitor de Contenedor, también las etiquetas RFID del personal autorizado.
 3. Compilar y cargar el sketch, y comprobar en el monitor serie que el Edge acepta el nodo y que aplica la versión vigente de su perfil.
 

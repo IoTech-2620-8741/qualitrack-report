@@ -496,6 +496,8 @@ Mario Baca trabaja como supervisor de productos farmacéuticos en CDB – Diagno
 
 ### 6.3.3 Evaluaciones según Heuristica
 
+Las evaluaciones aplican los principios de usabilidad de Nielsen (1994) y las heurísticas de arquitectura de información de Covert (2011): cada problema encontrado indica el principio que incumple y su severidad.
+
 #### 6.3.3.1. Evaluación a la aplicación web
 
 <div align="center">

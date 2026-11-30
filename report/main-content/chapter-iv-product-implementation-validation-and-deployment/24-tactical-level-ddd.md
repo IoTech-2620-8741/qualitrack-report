@@ -1429,7 +1429,7 @@ auditoría). Los indicadores y tendencias no tienen tablas porque se calculan al
 ### 4.2.8. Bounded Context: Identity & Access Management
 
 Identity & Access Management es un Bounded Context transversal encargado de la identidad, la autenticación y la
-autorización de los usuarios de QualiTrack. Administra las cuentas y sus roles, emite los tokens JWT, crea las cuentas
+autorización de los usuarios de QualiTrack. Administra las cuentas y sus roles, emite los tokens JWT (Jones et al., 2015), crea las cuentas
 del personal que registra el responsable de calidad, recupera contraseñas con un código enviado por correo e indica qué
 le falta a cada usuario para operar: suscripción y laboratorio. También emite y valida las API keys con que se autentica
 cada Edge Gateway. Los datos personales y la foto pertenecen a Profile Management.

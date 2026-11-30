@@ -136,7 +136,7 @@
     Noam Tamim. (s.f.). <em>How to use PlantUML with Markdown</em>. Recuperado de <a href="https://gist.github.com/noamtamim/f11982b28602bd7e604c233fbe9d910f">https://gist.github.com/noamtamim/f11982b28602bd7e604c233fbe9d910f</a>
   </li>
   <li>
-    Structurizr. (s.f.). <em>Embedding diagrams</em>. Recuperado de <a href="https://docs.structurizr.com/cloud/embed">https://docs.structurizr.com/cloud/embed</a>
+    Structurizr. (s.f.-a). <em>Embedding diagrams</em>. Recuperado de <a href="https://docs.structurizr.com/cloud/embed">https://docs.structurizr.com/cloud/embed</a>
   </li>
   <li>
     Connect2Group. (s.f.). <em>Using PlantUML for diagrams</em>. Recuperado de <a href="https://connect2grp.medium.com/using-plantuml-for-creating-clear-and-concisediagrams-2fc621529560">https://connect2grp.medium.com/using-plantuml-for-creating-clear-and-concisediagrams-2fc621529560</a>
@@ -170,7 +170,7 @@
     Google. (s.f.). <em>Java Style Guide</em>. Recuperado de <a href="https://google.github.io/styleguide/javaguide.html">https://google.github.io/styleguide/javaguide.html</a>
   </li>
   <li>
-    Angular. (s.f.). <em>Angular Coding Style Guide</em>. Recuperado de <a href="https://angular.io/guide/styleguide">https://angular.io/guide/styleguide</a>
+    Angular. (s.f.-a). <em>Angular Coding Style Guide</em>. Recuperado de <a href="https://angular.io/guide/styleguide">https://angular.io/guide/styleguide</a>
   </li>
   <li>
     Spring. (s.f.). <em>Spring Boot Features</em>. Recuperado de <a href="https://docs.spring.io/spring-boot/docs/current/reference/html/features.html">https://docs.spring.io/spring-boot/docs/current/reference/html/features.html</a>
@@ -262,7 +262,7 @@
     Oracle. (s.f.). <em>MySQL 8.4 reference manual</em>. Recuperado de <a href="https://dev.mysql.com/doc/refman/8.4/en/">https://dev.mysql.com/doc/refman/8.4/en/</a>
   </li>
   <li>
-    Angular. (s.f.). <em>Angular documentation</em>. Recuperado de <a href="https://angular.dev/">https://angular.dev/</a>
+    Angular. (s.f.-b). <em>Angular documentation</em>. Recuperado de <a href="https://angular.dev/">https://angular.dev/</a>
   </li>
   <li>
     Flutter. (s.f.). <em>Flutter documentation</em>. Recuperado de <a href="https://docs.flutter.dev/">https://docs.flutter.dev/</a>
@@ -311,7 +311,7 @@
     Atlassian. (s.f.). <em>Jira Cloud support</em>. Recuperado de <a href="https://support.atlassian.com/jira-software-cloud/">https://support.atlassian.com/jira-software-cloud/</a>
   </li>
   <li>
-    Structurizr. (s.f.). <em>Structurizr DSL</em>. Recuperado de <a href="https://docs.structurizr.com/dsl">https://docs.structurizr.com/dsl</a>
+    Structurizr. (s.f.-b). <em>Structurizr DSL</em>. Recuperado de <a href="https://docs.structurizr.com/dsl">https://docs.structurizr.com/dsl</a>
   </li>
   <li>
     PlantUML. (s.f.). <em>PlantUML</em>. Recuperado de <a href="https://plantuml.com/">https://plantuml.com/</a>

@@ -1,7 +1,7 @@
 ### 4.1.3. Software Architecture.
 
 En esta sección se presenta la arquitectura de software de QualiTrack documentada mediante el C4 Model propuesto por
-Simon Brown, utilizando Structurizr DSL como fuente única de verdad. El modelo se define una sola vez en el archivo
+Simon Brown (2020), utilizando Structurizr DSL (Structurizr, s.f.-b) como fuente única de verdad. El modelo se define una sola vez en el archivo
 `../../../docs/c4/qualitrack-workspace.dsl`, versionado en el repositorio del informe dentro de la organización, y a
 partir de él se generan las vistas que se exportan como imágenes para este informe; el código DSL no forma parte del
 documento.
@@ -129,11 +129,11 @@ directamente hacia la SPA.
 
 **Borde:**
 
-- **Edge REST API** — *Python, Flask, Peewee.* Se ejecuta en la sede del cliente. Recibe la telemetría y los eventos de
+- **Edge REST API** — *Python, Flask, Peewee* (Leifer, s.f.; Pallets, s.f.). Se ejecuta en la sede del cliente. Recibe la telemetría y los eventos de
   actuación de los nodos, los conserva localmente, entrega a cada nodo la configuración vigente y sincroniza con la
   nube. Su existencia garantiza que la pérdida de conectividad a internet no interrumpa la captura de datos ni el
   control local.
-- **Edge Local Database** — *SQLite.* Almacena las mediciones, la configuración vigente y la cola de sincronización
+- **Edge Local Database** — *SQLite* (SQLite, s.f.). Almacena las mediciones, la configuración vigente y la cola de sincronización
   pendiente.
 
 **Dispositivo:**
@@ -156,7 +156,7 @@ infraestructura cloud (backend, base de datos y hosting de los productos web) y 
 - **QualiTrack Sensing Node** — ESP32 DevKit v1 con sensor BME680, ventilador, servomotor SG90, display, LED indicador,
   buzzer y pulsador. Aloja la instancia de la Embedded Application y el QualiTrack Sensing Hardware que esta gobierna.
 - **QualiTrack Local Station** — Raspberry Pi 4 con Raspberry Pi OS Lite, que ejecuta **Docker Engine** mediante Docker
-  Compose. Dentro de él, el servicio `qualitrack-edge` corre la Edge REST API sobre Gunicorn, y el volumen persistente
+  Compose (Docker, s.f.). Dentro de él, el servicio `qualitrack-edge` corre la Edge REST API sobre Gunicorn (Gunicorn, s.f.), y el volumen persistente
   `qualitrack-data` conserva la Edge Local Database, de modo que las mediciones sobreviven al reinicio o la recreación
   del contenedor.
 
