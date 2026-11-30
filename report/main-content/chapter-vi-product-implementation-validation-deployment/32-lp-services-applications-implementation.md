@@ -6191,3 +6191,76 @@ Commits relacionados con la documentación de los servicios en este sprint (36):
 | Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 01be7cb | docs​(changelog): order the unreleased sections as Keep a Changelog | — | 29/11/2026 |
 | Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | a3176cf | docs​(adr): record the link of the Edge from the dashboard | — | 29/11/2026 |
 | Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | af0a843 | docs​(adr): record the HTTPS dashboard behind Caddy | — | 29/11/2026 |
+
+#### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+En el Sprint 3 cada producto siguió publicándose de forma automática al integrar una versión en la rama `main`, con su etiqueta y su GitHub Release: la Web Application en Firebase Hosting, el Cloud REST API en Azure Container Apps y la Mobile Application en Firebase App Distribution. El cambio principal del sprint fue el despliegue del Edge Service: en la versión 2.0.0 la estación local agrega un proxy Caddy que sirve el dashboard por HTTPS, y las credenciales del Edge Gateway dejan de escribirse en la configuración para ingresarse desde ese dashboard. La Landing Page no cambió y mantiene la versión 2.0.0 publicada al cierre del Sprint 2.
+
+| Producto | Versión desplegada | Destino | Mecanismo |
+|----------|--------------------|---------|-----------|
+| Landing Page | v2.0.0 | GitHub Pages | Workflow `Deploy to GitHub Pages` al integrar en `main` |
+| Web Application | v2.10.1 | Firebase Hosting | Workflow `Deploy to Firebase Hosting on merge` al integrar en `main` (v2.6.0 a v2.10.1) |
+| Cloud REST API | v2.2.0 | Azure Container Apps y Azure Database for MySQL | Workflow `Deploy to Azure Container Apps` al integrar en `main` (v2.1.0 a v2.2.0) |
+| Edge Service | v2.0.0 | Estación local (Raspberry Pi 4) | Docker Compose con Gunicorn y Caddy (HTTPS); imagen arm64 construida en CI |
+| Mobile Application | v1.2.0 | Firebase App Distribution (Android) | Workflow `Build APK and distribute` al publicar una etiqueta `vX.Y.Z` en `main` (v1.1.0 y v1.2.0) |
+| Embedded Application (Environment Monitor) | v1.2.0 | ESP32 DevKit v1 de cada ambiente; simulación en Wokwi | Carga del sketch con Arduino IDE o arduino-cli; GitHub Release por versión |
+| Embedded Application (Container Monitor) | v1.2.1 | ESP32 DevKit v1 de cada contenedor; simulación en Wokwi | Carga del sketch con Arduino IDE o arduino-cli; GitHub Release por versión |
+
+**Despliegue del Cloud REST API.** El pipeline del Sprint 1 publicó las versiones 2.1.0, 2.1.1 y 2.2.0. Como la base de datos de producción usa `ddl-auto=none`, antes de publicar la versión 2.2.0 se agregó en ella la columna `deviation_alerts.last_recorded_value`, que guarda el valor de la última desviación de una alerta, con un script que se ejecuta una sola vez y comprueba su resultado.
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-backend-azure.jpg" alt="Despliegue del Cloud REST API en Azure" width="100%">
+  <p><em>Figura: Workflow de despliegue del Cloud REST API en GitHub Actions. Esta evidencia muestra la ejecución que publicó la versión 2.2.0 en Azure Container Apps al integrar su pull request en main, con el resultado Success.</em></p>
+</div>
+
+**Despliegue de la Web Application.** Cada versión integrada en `main` se compila con `npm ci && npm run build` y se publica en el sitio `qualitrack-iotech` de Firebase Hosting. En este sprint se publicaron las versiones 2.6.0 a 2.10.1.
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-web-firebase.jpg" alt="Despliegue de la Web Application en Firebase Hosting" width="100%">
+  <p><em>Figura: Workflow de despliegue de la Web Application en GitHub Actions. Esta evidencia muestra la publicación de la versión 2.10.1 en el sitio de producción de Firebase Hosting al integrar su pull request en main.</em></p>
+</div>
+
+**Despliegue de la Mobile Application.** Al publicar la etiqueta de cada versión, el workflow compila el APK de producción y lo distribuye a los testers con Firebase App Distribution. En este sprint se distribuyeron las versiones 1.1.0 y 1.2.0.
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-mobile-apk.jpg" alt="Distribución de la Mobile Application" width="100%">
+  <p><em>Figura: Workflow de compilación y distribución de la Mobile Application en GitHub Actions. Esta evidencia muestra la ejecución de la versión 1.2.0, que compiló el APK y lo publicó en Firebase App Distribution.</em></p>
+</div>
+
+**Despliegue del Edge Service.** El Edge Service se ejecuta en la estación local de cada instalación, una Raspberry Pi 4 con Docker Engine. Desde la versión 2.0.0, `docker-compose.yml` levanta dos servicios: `qualitrack-edge`, el Edge API sobre Gunicorn, que atiende a los nodos por HTTP en el puerto 5000 y conserva su base SQLite en el volumen `qualitrack-data`; y `caddy`, que sirve el dashboard por HTTPS en el puerto 443 con certificados de su propia autoridad local (ADR-0021). Los pasos de despliegue son:
+
+1. Copiar `.env.production` con `CLOUD_SYNC_ENABLED=true`, la URL `https` del Cloud REST API (`CLOUD_API_URL`) y la dirección de la estación (`EDGE_HOSTNAME`). Las credenciales del Edge Gateway ya no son parte de esta configuración.
+2. Levantar los servicios con `docker compose up -d --build`. El Edge queda en estado `degraded` hasta vincularse, mientras sigue recibiendo y guardando las lecturas de los nodos.
+3. Exportar el certificado raíz de Caddy con `docker compose cp caddy:/data/caddy/pki/authorities/local/root.crt ./qualitrack-edge-root.crt` e instalarlo en el navegador de cada técnico.
+4. Abrir `https://<EDGE_HOSTNAME>/dashboard/` y vincular el Edge con el DEVICE ID y la API KEY que la Web Application muestra al registrar el Edge Gateway; el Edge los valida con Cloud antes de guardarlos (ADR-0019).
+5. Registrar desde el dashboard los nodos que Cloud asigna al Edge Gateway y escribir en el firmware de cada uno la API key que el dashboard muestra una sola vez (ADR-0020).
+
+Una estación que actualiza desde la versión 1.x copia antes los valores de `CLOUD_DEVICE_ID` y `CLOUD_API_KEY` de su `.env.production`, porque después de actualizarla solo vuelve a sincronizar cuando se vincula con ellos en el dashboard. El workflow de integración continua reproduce este despliegue en cada pull request: levanta el Edge y Caddy con Docker Compose, comprueba el dashboard por HTTPS y la recepción de lecturas, y construye la imagen para la arquitectura arm64 de la Raspberry Pi 4.
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-edge-ci.jpg" alt="Prueba del despliegue del Edge Service" width="100%">
+  <p><em>Figura: Integración continua del Edge Service en GitHub Actions. Esta evidencia muestra los jobs de la versión 2.0.0 aprobados: las pruebas (test), el despliegue con Docker Compose y Caddy (docker) y la imagen para la Raspberry Pi 4 (docker-arm64).</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-edge-release.jpg" alt="GitHub Release v2.0.0 del Edge Service" width="100%">
+  <p><em>Figura: GitHub Release de la versión 2.0.0 del Edge Service. Esta evidencia muestra la versión integrada en main con su etiqueta, que agrega el dashboard de la estación servido por HTTPS.</em></p>
+</div>
+
+**Despliegue de las Embedded Applications.** El firmware de cada nodo sigue siendo un único sketch de Arduino, ahora sobre la versión 1.3.0 del Modest IoT Nano Framework, que se carga en el ESP32 DevKit v1 de cada ambiente o contenedor. Los pasos de despliegue son:
+
+1. Instalar en Arduino IDE el core ESP32 de Espressif (3.x) y, desde el Library Manager, `Modest-IoT-Nano-Framework` 1.3.0 y ArduinoJson; en Wokwi, las mismas librerías se declaran con su versión en `libraries.txt`.
+2. Copiar `secrets.example.h` como `secrets.h` (ignorado por Git) con la red Wi-Fi, la URL del Edge, el identificador del nodo y la API key que el dashboard del Edge le entregó al registrarlo; en el Monitor de Contenedor, también las etiquetas RFID del personal autorizado.
+3. Compilar y cargar el sketch, y comprobar en el monitor serie que el Edge acepta el nodo y que aplica la versión vigente de su perfil.
+
+En este sprint se publicaron las versiones 1.1.0 y 1.2.0 del Monitor de Ambiente, con el sensor de luz y la alarma de intrusión, y las versiones 1.1.0, 1.2.0 y 1.2.1 del Monitor de Contenedor, con la cerradura RFID y el ventilador por relé; los proyectos de Wokwi se actualizaron con cada versión.
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-env-release.jpg" alt="GitHub Release v1.2.0 del Monitor de Ambiente" width="100%">
+  <p><em>Figura: GitHub Release de la versión 1.2.0 de la Embedded Application del Monitor de Ambiente. Esta evidencia muestra la versión que agrega la alarma de intrusión con la sala a oscuras.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-container-release.jpg" alt="GitHub Release v1.2.1 del Monitor de Contenedor" width="100%">
+  <p><em>Figura: GitHub Release de la versión 1.2.1 de la Embedded Application del Monitor de Contenedor. Esta evidencia muestra la última versión publicada del firmware, con la cerradura RFID y el ventilador por relé.</em></p>
+</div>
