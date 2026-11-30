@@ -5294,3 +5294,26 @@ This will be confirmed when a motion in a dark room, the opening of a container 
 <td>86</td>
 </tr>
 </table>
+
+#### 6.2.3.2. Aspect Leaders and Collaborators
+
+Durante el Sprint 3 cada integrante mantuvo el bounded context que lideró en el Sprint 2, de modo que las funciones nuevas quedaron a cargo de quien ya conocía su contexto en todos los productos. La luminosidad del ambiente, la cerradura con RFID, la alarma de intrusión y el dashboard del Edge pertenecen a Tracking & Telemetry; la recurrencia de las alertas y las notificaciones push, a Compliance & Alerting; la regeneración de la API key del Edge Gateway y el límite de dispositivos IoT del plan, a Equipment Management; y los reportes, a Reporting & Audit. Tracking & Telemetry y Compliance & Alerting mantienen dos líderes cada uno por su carga de trabajo, y los contextos que no son core (IAM, Profile Management y Payments & Subscriptions) siguen con quien ya los venía trabajando.
+
+| Team Member (Last Name, First Name) / GitHub User­name | Tracking & Tele­metry  | Com­pliance & Alert­ing  | Product Batch Manage­ment  | Equip­ment Manage­ment  | Labor­atory Manage­ment  | Inven­tory Manage­ment  | Report­ing & Audit |
+|-------------------------------------------------------|----------------------|-------------------------------|------------------------------|------------------------------|------------------------------|----------------------------------|-------------------------------|
+| Baca Camargo, Vitaly Arturo<br>(Mr-Code-star)         | C                    | C                             | C                            | C                            | C                            | C                                | L                             |
+| Cutiri Agüero, Fabrizio Alexander<br>(Fabrizio​Cutiri) | C                    | C                             | C                            | C                            | C                            | L                                | C                             |
+| Guzmán Cabrejos, Yaku Mateo<br>(yakumateo)            | C                    | C                             | C                            | L                            | C                            | C                                | C                             |
+| Huapaya Galindo, Dyron<br>(Maine​Ma)                   | C                    | L                             | C                            | C                            | C                            | C                                | C                             |
+| Lopez Roman, Franco Mauricio<br>(Franco​Lopez00)       | C                    | C                             | L                            | C                            | C                            | C                                | C                             |
+| Montes Ramos, Henry Jaredt<br>(jahen17)               | C                    | C                             | C                            | C                            | L                            | C                                | C                             |
+| Ruiz Madrid, Billy Jake<br>(BJRM03)                   | L                    | C                             | C                            | C                            | C                            | C                                | C                             |
+| Torres Apoli­nario, Giovany Smith<br>(giovanydevv)     | C                    | L                             | C                            | C                            | C                            | C                                | C                             |
+| Quiroz Caceres, Adrian Alonso<br>(Aqc1019)            | L                    | C                             | C                            | C                            | C                            | C                                | C                             |
+
+
+
+Donde:
+
+- **L (Leader):** responsable principal del aspecto.
+- **C (Collaborator):** miembro de apoyo en la implementación.
