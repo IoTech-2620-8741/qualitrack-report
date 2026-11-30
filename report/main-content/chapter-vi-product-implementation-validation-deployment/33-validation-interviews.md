@@ -364,7 +364,7 @@ Finalmente, destacó que ambas aplicaciones son intuitivas y visuales, y se sent
         <tr>
             <td>Resumen</td>
             <td>
-                Durante la sesión, se presentaron los componentes principales de la solución QualiTrack a Liz, profesional que trabaja en un hospital y maneja el almacenamiento y la trazabilidad de medicamentos terminados, para validar el contenedor, el monitor de ambiente y la plataforma web. La entrevista, dirigida por Franco López, tuvo como objetivo recoger su opinión sobre la pertinencia de los dispositivos y el valor de las funcionalidades. La versión móvil no pudo evaluarse por problemas durante la demostración.
+                Durante la sesión, se presentaron los componentes principales de la solución QualiTrack a Liz, profesional que trabaja en un hospital y maneja el almacenamiento y la trazabilidad de medicamentos terminados, para validar el contenedor, el monitor de ambiente y la plataforma web. La entrevista, dirigida por Franco López, tuvo como objetivo recoger su opinión sobre la pertinencia de los dispositivos y el valor de las funcionalidades.
 
 En la evaluación de los dispositivos, la entrevistada preguntó para qué producto y rango de temperatura (2 a 8 °C) se diseñó el contenedor y en qué tipo de almacén se usaría. Consideró que no le serviría para el almacén de su hospital, que maneja unos 1.500 ítems, pero sí como dispensador pequeño o en una clínica. Del monitor de ambiente indicó que cumple los criterios y que es útil en áreas de poca circulación, como las de refrigeración de vacunas o reactivos, pero no en entornos institucionales con mucha gente, donde el sensor de movimiento se activaría todo el tiempo.
 
