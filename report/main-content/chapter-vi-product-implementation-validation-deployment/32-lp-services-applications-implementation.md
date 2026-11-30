@@ -6264,3 +6264,86 @@ En este sprint se publicaron las versiones 1.1.0 y 1.2.0 del Monitor de Ambiente
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-container-release.jpg" alt="GitHub Release v1.2.1 del Monitor de Contenedor" width="100%">
   <p><em>Figura: GitHub Release de la versión 1.2.1 de la Embedded Application del Monitor de Contenedor. Esta evidencia muestra la última versión publicada del firmware, con la cerradura RFID y el ventilador por relé.</em></p>
 </div>
+
+#### 6.2.3.9. Team Collaboration Insights during Sprint
+
+Durante el Sprint 3 el equipo mantuvo GitFlow y Conventional Commits: cada funcionalidad se desarrolló en una rama `feature/*` o `fix/*` creada desde `develop` y se integró mediante un pull request con las pruebas de integración continua aprobadas, y cada versión pasó a `main` con una rama `release/*`, su etiqueta y su GitHub Release, para luego sincronizarse con `develop`. Las revisiones de los pull requests de cada integrante se resolvieron en ramas `fix/*` propias del revisor sobre la rama revisada, de modo que los cambios de cada autor conservan su autoría. Cada Bounded Context mantuvo a su responsable del Sprint 2 en todos los productos donde aparece.
+
+Las siguientes capturas muestran, para cada repositorio con cambios en el sprint, los contribuidores de GitHub Insights en el periodo del sprint (16 al 30 de noviembre de 2026), que cuenta los commits integrados en `main` sin los commits de merge, y el Network graph, que muestra las ramas de trabajo que se integran en `develop` y las versiones que pasan a `main`. La Landing Page no tuvo commits en el sprint.
+
+**Web Application** ([IoTech-2620-8741/qualitrack-web-app](https://github.com/IoTech-2620-8741/qualitrack-web-app))
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-web-app.jpg" alt="GitHub Contributors - Web Application" width="100%">
+  <p><em>Figura: Contribuidores del repositorio de la Web Application en GitHub Insights durante el Sprint 3. Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes que los realizaron.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-network-web-app.jpg" alt="GitHub Network graph - Web Application" width="100%">
+  <p><em>Figura: Network graph del repositorio de la Web Application. Esta evidencia muestra el flujo de GitFlow en los commits más recientes: las ramas de trabajo que se integran en develop y las versiones que pasan de develop a main.</em></p>
+</div>
+
+**Cloud REST API (Backend)** ([IoTech-2620-8741/qualitrack-platform](https://github.com/IoTech-2620-8741/qualitrack-platform))
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-platform.jpg" alt="GitHub Contributors - Cloud REST API (Backend)" width="100%">
+  <p><em>Figura: Contribuidores del repositorio del Cloud REST API en GitHub Insights durante el Sprint 3. Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes que los realizaron.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-network-platform.jpg" alt="GitHub Network graph - Cloud REST API (Backend)" width="100%">
+  <p><em>Figura: Network graph del repositorio del Cloud REST API. Esta evidencia muestra el flujo de GitFlow en los commits más recientes: las ramas de trabajo que se integran en develop y las versiones que pasan de develop a main.</em></p>
+</div>
+
+**Mobile Application** ([IoTech-2620-8741/qualitrack-mobile-application](https://github.com/IoTech-2620-8741/qualitrack-mobile-application))
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-mobile-application.jpg" alt="GitHub Contributors - Mobile Application" width="100%">
+  <p><em>Figura: Contribuidores del repositorio de la Mobile Application en GitHub Insights durante el Sprint 3. Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes que los realizaron.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-network-mobile-application.jpg" alt="GitHub Network graph - Mobile Application" width="100%">
+  <p><em>Figura: Network graph del repositorio de la Mobile Application. Esta evidencia muestra el flujo de GitFlow en los commits más recientes: las ramas de trabajo que se integran en develop y las versiones que pasan de develop a main.</em></p>
+</div>
+
+**Edge API (Edge Service)** ([IoTech-2620-8741/qualitrack-edge-service](https://github.com/IoTech-2620-8741/qualitrack-edge-service))
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-edge-service.jpg" alt="GitHub Contributors - Edge API (Edge Service)" width="100%">
+  <p><em>Figura: Contribuidores del repositorio del Edge Service en GitHub Insights durante el Sprint 3. Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes que los realizaron.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-network-edge-service.jpg" alt="GitHub Network graph - Edge API (Edge Service)" width="100%">
+  <p><em>Figura: Network graph del repositorio del Edge Service. Esta evidencia muestra el flujo de GitFlow en los commits más recientes: las ramas de trabajo que se integran en develop y las versiones que pasan de develop a main.</em></p>
+</div>
+
+**Embedded Application (Environment Monitor)** ([IoTech-2620-8741/qualitrack-embedded-environment-monitor](https://github.com/IoTech-2620-8741/qualitrack-embedded-environment-monitor))
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-environment-monitor.jpg" alt="GitHub Contributors - Embedded Application (Environment Monitor)" width="100%">
+  <p><em>Figura: Contribuidores del repositorio de la Embedded Application del Monitor de Ambiente en GitHub Insights durante el Sprint 3. Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes que los realizaron.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-network-embedded-environment-monitor.jpg" alt="GitHub Network graph - Embedded Application (Environment Monitor)" width="100%">
+  <p><em>Figura: Network graph del repositorio de la Embedded Application del Monitor de Ambiente. Esta evidencia muestra el flujo de GitFlow en los commits más recientes: las ramas de trabajo que se integran en develop y las versiones que pasan de develop a main.</em></p>
+</div>
+
+**Embedded Application (Container Monitor)** ([IoTech-2620-8741/qualitrack-embedded-container-monitor](https://github.com/IoTech-2620-8741/qualitrack-embedded-container-monitor))
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-container-monitor-1.jpg" alt="GitHub Contributors - Embedded Application (Container Monitor)" width="100%">
+  <p><em>Figura: Contribuidores del repositorio de la Embedded Application del Monitor de Contenedor en GitHub Insights durante el Sprint 3. Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes con más commits.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-container-monitor-2.jpg" alt="GitHub Contributors - Embedded Application (Container Monitor) (continuación)" width="100%">
+  <p><em>Figura: Contribuidores del repositorio de la Embedded Application del Monitor de Contenedor en GitHub Insights durante el Sprint 3 (continuación). Esta evidencia muestra los demás integrantes con sus commits integrados en main.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-network-embedded-container-monitor.jpg" alt="GitHub Network graph - Embedded Application (Container Monitor)" width="100%">
+  <p><em>Figura: Network graph del repositorio de la Embedded Application del Monitor de Contenedor. Esta evidencia muestra el flujo de GitFlow en los commits más recientes: las ramas de trabajo que se integran en develop y las versiones que pasan de develop a main.</em></p>
+</div>
