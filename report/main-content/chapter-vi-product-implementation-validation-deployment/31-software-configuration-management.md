@@ -36,7 +36,7 @@ sprints.
 
 <ul>
   <li>
-    <strong>Jira:</strong> Herramienta utilizada para organizar el Product Backlog, registrar User Stories y Technical Stories, planificar Sprints y realizar seguimiento del estado de los work-items del equipo.<br>
+    <strong>Jira:</strong> Herramienta utilizada para organizar el Product Backlog, registrar User Stories y Technical Stories, planificar Sprints y realizar seguimiento del estado de los work-items del equipo (Atlassian, s.f.).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://www.atlassian.com/software/jira" target="_blank">
       https://www.atlassian.com/software/jira
@@ -81,14 +81,14 @@ Application.
 
 <ul>
   <li>
-    <strong>Figma:</strong> Herramienta utilizada para la elaboración de wireframes, mock-ups y prototipos de la Landing Page, Web Application y Mobile Application.<br>
+    <strong>Figma:</strong> Herramienta utilizada para la elaboración de wireframes, mock-ups y prototipos de la Landing Page, Web Application y Mobile Application (Figma, s.f.).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://www.figma.com/" target="_blank">
       https://www.figma.com/
     </a>
   </li>
   <li>
-    <strong>Miro:</strong> Herramienta colaborativa utilizada para actividades de análisis, identificación de bounded contexts y organización visual de ideas relacionadas con el dominio de la solución.<br>
+    <strong>Miro:</strong> Herramienta colaborativa utilizada para actividades de análisis, identificación de bounded contexts y organización visual de ideas relacionadas con el dominio de la solución (Miro, s.f.).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://miro.com/" target="_blank">
       https://miro.com/
@@ -102,7 +102,7 @@ Application.
     </a>
   </li>
   <li>
-    <strong>Lucidchart:</strong> Herramienta utilizada para elaborar diagramas de apoyo arquitectónico y de modelado, incluyendo diagramas de clases y diagramas de base de datos.<br>
+    <strong>Lucidchart:</strong> Herramienta utilizada para elaborar diagramas de apoyo arquitectónico y de modelado, incluyendo diagramas de clases y diagramas de base de datos (Lucid Software, s.f.).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://www.lucidchart.com/" target="_blank">
       https://www.lucidchart.com/
@@ -158,21 +158,21 @@ arquitectura.
     </a>
   </li>
   <li>
-    <strong>Flutter:</strong> Framework utilizado para implementar la Mobile Application de QualiTrack a partir de una única base de código, permitiendo desarrollar las interfaces y funcionalidades destinadas al acceso móvil a la solución.<br>
+    <strong>Flutter:</strong> Framework utilizado para implementar la Mobile Application de QualiTrack a partir de una única base de código, permitiendo desarrollar las interfaces y funcionalidades destinadas al acceso móvil a la solución (Flutter, s.f.).<br>
     <strong>Ruta de descarga:</strong>
     <a href="https://docs.flutter.dev/install" target="_blank">
       https://docs.flutter.dev/install
     </a>
   </li>
   <li>
-    <strong>Angular:</strong> Framework utilizado para implementar la Single Page Application correspondiente a la Web Application de QualiTrack, incluyendo componentes, rutas, servicios y consumo de APIs REST.<br>
+    <strong>Angular:</strong> Framework utilizado para implementar la Single Page Application correspondiente a la Web Application de QualiTrack, incluyendo componentes, rutas, servicios y consumo de APIs REST (Angular, s.f.-b).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://angular.dev/" target="_blank">
       https://angular.dev/
     </a>
   </li>
   <li>
-    <strong>Spring Boot:</strong> Framework utilizado para implementar los servicios REST del backend y organizar la lógica correspondiente a los diferentes bounded contexts de QualiTrack.<br>
+    <strong>Spring Boot:</strong> Framework utilizado para implementar los servicios REST (Fielding, 2000) del backend y organizar la lógica correspondiente a los diferentes bounded contexts de QualiTrack (Spring, s.f.).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://spring.io/projects/spring-boot" target="_blank">
       https://spring.io/projects/spring-boot
@@ -186,14 +186,14 @@ arquitectura.
     </a>
   </li>
   <li>
-    <strong>MySQL:</strong> Sistema gestor de base de datos relacional utilizado para la persistencia de la información administrada por el Backend Web Service de QualiTrack.<br>
+    <strong>MySQL:</strong> Sistema gestor de base de datos relacional utilizado para la persistencia de la información administrada por el Backend Web Service de QualiTrack (Oracle, s.f.).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://www.mysql.com/" target="_blank">
       https://www.mysql.com/
     </a>
   </li>
   <li>
-    <strong>Stripe:</strong> Plataforma utilizada para implementar el flujo de suscripción y pago mediante Stripe Checkout en modo de prueba.<br>
+    <strong>Stripe:</strong> Plataforma utilizada para implementar el flujo de suscripción y pago mediante Stripe Checkout en modo de prueba (Stripe, s.f.).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://stripe.com/" target="_blank">
       https://stripe.com/
@@ -209,7 +209,7 @@ de la información persistida.
 
 <ul>
   <li>
-    <strong>Swagger UI:</strong> Herramienta utilizada para probar los endpoints REST del backend, revisar los contratos de request y response y validar los recursos documentados mediante OpenAPI.<br>
+    <strong>Swagger UI:</strong> Herramienta utilizada para probar los endpoints REST del backend, revisar los contratos de request y response y validar los recursos documentados mediante OpenAPI (SmartBear Software, s.f.).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://swagger.io/tools/swagger-ui/" target="_blank">
       https://swagger.io/tools/swagger-ui/
@@ -238,14 +238,14 @@ desarrollo de los diferentes componentes del proyecto.
 
 <ul>
   <li>
-    <strong>OpenAPI Specification / Swagger:</strong> Estándar utilizado para documentar los servicios REST proporcionados por el Backend Web Service de QualiTrack.<br>
+    <strong>OpenAPI Specification / Swagger:</strong> Estándar utilizado para documentar los servicios REST proporcionados por el Backend Web Service de QualiTrack (OpenAPI Initiative, 2021; springdoc-openapi, s.f.).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://swagger.io/specification/" target="_blank">
       https://swagger.io/specification/
     </a>
   </li>
   <li>
-    <strong>PlantUML:</strong> Herramienta utilizada para representar diagramas de clases, diagramas de base de datos y otros diagramas asociados con la arquitectura de la solución.<br>
+    <strong>PlantUML:</strong> Herramienta utilizada para representar diagramas de clases, diagramas de base de datos y otros diagramas asociados con la arquitectura de la solución (PlantUML, s.f.).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://plantuml.com/" target="_blank">
       https://plantuml.com/
@@ -267,35 +267,35 @@ que forma parte de la solución.
 
 <ul>
   <li>
-    <strong>GitHub Pages:</strong> Servicio utilizado para desplegar públicamente la Landing Page de QualiTrack.<br>
+    <strong>GitHub Pages:</strong> Servicio utilizado para desplegar públicamente la Landing Page de QualiTrack (GitHub, s.f.-b).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://pages.github.com/" target="_blank">
       https://pages.github.com/
     </a>
   </li>
   <li>
-    <strong>Firebase Hosting:</strong> Servicio utilizado para desplegar la Web Application desarrollada con Angular.<br>
+    <strong>Firebase Hosting:</strong> Servicio utilizado para desplegar la Web Application desarrollada con Angular (Firebase, s.f.-b).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://firebase.google.com/products/hosting" target="_blank">
       https://firebase.google.com/products/hosting
     </a>
   </li>
   <li>
-    <strong>Firebase App Distribution:</strong> Servicio utilizado para distribuir versiones de prueba de la Mobile Application desarrollada con Flutter entre los miembros del equipo y usuarios autorizados para realizar pruebas. Permite administrar y entregar builds pre-release de la aplicación antes de una eventual publicación en una tienda de aplicaciones.<br>
+    <strong>Firebase App Distribution:</strong> Servicio utilizado para distribuir versiones de prueba de la Mobile Application desarrollada con Flutter entre los miembros del equipo y usuarios autorizados para realizar pruebas (Firebase, s.f.-a). Permite administrar y entregar builds pre-release de la aplicación antes de una eventual publicación en una tienda de aplicaciones.<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://firebase.google.com/docs/app-distribution" target="_blank">
       https://firebase.google.com/docs/app-distribution
     </a>
   </li>
   <li>
-    <strong>Azure Container Apps:</strong> Servicio de Microsoft Azure utilizado para desplegar el Backend Web Service de QualiTrack como contenedor Docker, a partir de la imagen almacenada en Azure Container Registry.<br>
+    <strong>Azure Container Apps:</strong> Servicio de Microsoft Azure utilizado para desplegar el Backend Web Service de QualiTrack como contenedor Docker, a partir de la imagen almacenada en Azure Container Registry (Microsoft, s.f.-a).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://azure.microsoft.com/products/container-apps" target="_blank">
       https://azure.microsoft.com/products/container-apps
     </a>
   </li>
   <li>
-    <strong>Azure Database for MySQL:</strong> Servicio administrado de Microsoft Azure (Flexible Server) utilizado para desplegar la base de datos MySQL utilizada por QualiTrack.<br>
+    <strong>Azure Database for MySQL:</strong> Servicio administrado de Microsoft Azure (Flexible Server) utilizado para desplegar la base de datos MySQL utilizada por QualiTrack (Microsoft, s.f.-b).<br>
     <strong>Ruta de referencia:</strong>
     <a href="https://azure.microsoft.com/products/mysql" target="_blank">
       https://azure.microsoft.com/products/mysql
@@ -317,6 +317,9 @@ Los repositorios del proyecto se encuentran centralizados dentro de la organizac
 https://github.com/IoTech-2620-8741
 </a>.
 </p>
+
+<p class="apa-label">Tabla 67</p>
+<p class="apa-title">Tipos de commit de Conventional Commits</p>
 
 <table>
   <thead>
@@ -428,6 +431,9 @@ El <code>type</code> identifica la naturaleza del cambio realizado, mientras que
 <code>scope</code> permite indicar opcionalmente el módulo, bounded context o componente afectado.
 </p>
 
+<p class="apa-label">Tabla 68</p>
+<p class="apa-title">Ejemplos de mensajes de commit</p>
+
 <table>
   <thead>
     <tr>
@@ -532,6 +538,9 @@ inglés. Asimismo, los términos asociados al dominio deben mantenerse alineados
 para QualiTrack.
 
 **Referencias de guías de estilo adoptadas**
+<p class="apa-label">Tabla 69</p>
+<p class="apa-title">Referencias de guías de estilo adoptadas</p>
+
 <table>
   <thead>
     <tr>
@@ -631,6 +640,9 @@ correspondiente a dicha tecnología.
 
 Aunque cada lenguaje posee convenciones propias, se establece como regla común que todos los nombres sean descriptivos,
 estén redactados en inglés y representen claramente la responsabilidad del elemento correspondiente.
+
+<p class="apa-label">Tabla 70</p>
+<p class="apa-title">Nomenclatura General</p>
 
 <table>
   <thead>
@@ -1008,6 +1020,9 @@ servicios y dispositivos donde serán ejecutados o distribuidos. Asimismo, muest
 comunicación entre la Landing Page, la Frontend Web Application, los servicios cloud, la Mobile Application y los
 componentes IoT de la solución. El diagrama permite visualizar de forma general la infraestructura definida para el
 despliegue actual y previsto de QualiTrack.
+
+<p class="apa-label">Figura 320</p>
+<p class="apa-title">Deployment Diagram</p>
 
 <div align="center">
   <img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-diagram.png" width="100%">

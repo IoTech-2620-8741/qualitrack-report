@@ -53,8 +53,14 @@ posterior digitalización.
   registrada dicha decisión. Este punto permitió estructurar el flujo de recepción, revisión, aceptación o rechazo y
   actualización del inventario.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 28</p>
+<p class="apa-title">Convención de colores del Design-Level EventStorming</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/tools-used.png" width="100%">
+</div>
+
 </div>
 
 Con el fin de mantener la consistencia y facilitar la interpretación del modelo, el equipo definió una convención de
@@ -68,8 +74,14 @@ El primer paso consistió en la identificación de los eventos de dominio del si
 relevante que ya ocurrió dentro del dominio y se expresa en tiempo pasado. En el Design-Level EventStorming, estos
 eventos se representaron mediante tarjetas de color naranja.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 29</p>
+<p class="apa-title">Eventos de dominio identificados</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/events.jpg" width="100%">
+</div>
+
 </div>
 
 Entre los eventos identificados se encuentran:
@@ -123,16 +135,28 @@ tiempo. El objetivo fue establecer el orden cronológico natural en el que ocurr
 Los eventos fueron organizados en secuencias horizontales, conectando aquellos que forman parte de un mismo proceso y
 manteniendo separados los flujos que ocurren de manera independiente.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 30</p>
+<p class="apa-title">Timeline de IAM y Payments & Subscriptions</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-1.png" width="85%">
+  <img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-1.png">
+</div>
+
 </div>
 
 Se organizaron los eventos del IAM y Payments & Subscriptions en secuencias temporales, mostrando el orden en que
 ocurren dentro de cada flujo. Se identificaron procesos independientes, como el registro y autenticación de usuarios, la
 recuperación de contraseña y la gestión de suscripciones y pagos.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 31</p>
+<p class="apa-title">Timeline de Reporting & Audit</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-2.png" width="100%">
+</div>
+
 </div>
 
 Se organizaron los eventos del Reporting & Audit según su secuencia. El flujo principal parte de la solicitud de
@@ -140,16 +164,28 @@ información de auditoría, continúa con la consulta del registro histórico y 
 auditoría. También se ubicaron como procesos independientes la generación de reportes de lote y cumplimiento, la
 exportación del registro de equipos, el cálculo del dashboard de KPIs y el cálculo de tendencias de desviaciones.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 32</p>
+<p class="apa-title">Timeline de Product Batch Management</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-3.png" width="100%">
+</div>
+
 </div>
 
 Se organizaron los eventos del Product Batch Management. El flujo inicia con la creación y comienzo del lote, seguido
 del registro del producto farmacéutico y del uso de materias primas. Luego, tras completar la fabricación, el lote es
 evaluado y puede continuar por dos caminos: Batch Released o Batch Rejected.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 33</p>
+<p class="apa-title">Timeline de Compliance & Alerting</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-4.png" width="98%">
+  <img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-4.png">
+</div>
+
 </div>
 
 El flujo principal muestra la creación, reconocimiento y resolución de una alerta. También se presentan procesos
@@ -157,8 +193,14 @@ independientes relacionados con la detección de bajo stock y la creación de su
 de notificación y los eventos de cumplimiento asociados a la liberación o rechazo de lotes. Finalmente, se incluye la
 notificación al supervisor de calidad.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 34</p>
+<p class="apa-title">Timeline de Inventory Management</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-5.png" width="100%">
+</div>
+
 </div>
 
 El flujo inicia con el registro de la materia prima, la recepción del lote y su evaluación, que puede resultar en su
@@ -166,16 +208,28 @@ aceptación o rechazo. Cuando la materia prima es aceptada y almacenada, puede s
 y registrando el movimiento correspondiente. A partir de la actualización del inventario también se puede detectar un
 nivel bajo de stock.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 35</p>
+<p class="apa-title">Timeline de Tracking & Telemetry</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-6.png" width="100%">
+  <img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-6.png">
+</div>
+
 </div>
 
 El flujo parte del registro de una medición de telemetría, a partir del cual se generan diferentes acciones: registrar
 el punto histórico, revisar la medición, detectar anomalías y actualizar el estado de la telemetría. La actualización
 del estado se mantiene como un proceso independiente.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 36</p>
+<p class="apa-title">Timeline de Laboratory Management</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-7.png" width="100%">
+</div>
+
 </div>
 
 En esta imagen se organizaron los eventos en tres flujos principales. El primero corresponde al registro y actualización
@@ -184,8 +238,14 @@ funciona como contenedor de productos farmacéuticos y permite organizar su segu
 temperatura, calidad del aire, humedad y luminosidad. Finalmente, el tercer flujo representa el registro del personal,
 el establecimiento de su membresía en el laboratorio y su posterior desactivación.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 37</p>
+<p class="apa-title">Timeline de Equipment Management</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-8.png" width="100%">
+  <img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/time-line-8.png">
+</div>
+
 </div>
 
 El flujo inicia con el registro del equipo, seguido de la vinculación del sensor y la configuración de sus parámetros
@@ -239,52 +299,96 @@ Estos puntos representan dudas, ambigüedades o decisiones de diseño que requie
 completar el comportamiento del sistema. En el tablero se representaron mediante tarjetas en forma de rombo de color
 rosa.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 38</p>
+<p class="apa-title">Pain Point de la recepción de materias primas</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/paint-point-1.jpg" width="100%">
+</div>
+
 </div>
 
 El Pain Point identificado en este flujo se relaciona con las validaciones necesarias para determinar si un lote de
 materia prima debe ser aceptado o rechazado después de su recepción. La pregunta busca definir qué criterios deben
 considerarse antes de actualizar el inventario con una materia prima aceptada.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 39</p>
+<p class="apa-title">Pain Point de la consulta de inventario</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/paint-point-2.jpg" width="100%">
+</div>
+
 </div>
 
 El Pain Point identificado en este flujo se relaciona con qué información debe mostrarse en la telemetría. Esto permite
 definir los datos que se presentarán a partir de las mediciones registradas y que posteriormente podrán ser revisados,
 almacenados en el historial, utilizados para detectar anomalías y actualizar el estado de la telemetría.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 40</p>
+<p class="apa-title">Pain Point de la resolución de alertas de desviación</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/paint-point-3-part-1.jpg" width="100%"><img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/paint-point-3-part-2.jpg" width="100%">
+  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/paint-point-3-part-1.jpg" width="100%">
 </div>
+
+</div>
+
+<img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/paint-point-3-part-2.jpg" width="100%">
 
 El Pain Point identificado en este flujo se relaciona con cómo se resolverá una alerta después de que ha sido creada y
 reconocida. Esto permite definir el proceso necesario para llevar una alerta hasta su resolución.
+
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 41</p>
+<p class="apa-title">Pain Point de la liberación o rechazo de lotes</p>
 
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/paint-point-4.jpg" width="100%">
 </div>
 
+</div>
+
 El Pain Point identificado en este flujo se relaciona con qué validaciones deben realizarse para determinar si un lote
 puede ser liberado o debe ser rechazado después de completar su fabricación y evaluar el lote.
+
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 42</p>
+<p class="apa-title">Pain Point de la generación de reportes de auditoría</p>
 
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/paint-point-5.jpg" width="100%">
 </div>
 
+</div>
+
 El Pain Point identificado en este flujo se relaciona con determinar qué información adicional debe incluirse al generar
 un reporte de auditoría, a partir de la consulta de los registros históricos y la información solicitada por el auditor.
+
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 43</p>
+<p class="apa-title">Pain Point de la recuperación de contraseña</p>
 
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/paint-point-6.jpg" width="100%">
 </div>
 
+</div>
+
 El Pain Point identificado en este flujo se relaciona con definir los medios disponibles para enviar el código de
 verificación durante la recuperación de contraseña.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 44</p>
+<p class="apa-title">Pain Point de la vinculación de sensores</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/paint-point-7.jpg" width="100%">
+</div>
+
 </div>
 
 El Pain Point identificado en este flujo se relaciona con verificar si un sensor ya se encuentra vinculado a otro equipo
@@ -319,8 +423,14 @@ puntos representan momentos de transición relevantes en los que ocurre un cambi
 responsabilidad dentro de los flujos del sistema. Para su representación se utilizaron líneas verticales de separación
 sobre los eventos seleccionados.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 45</p>
+<p class="apa-title">Pivotal Events del flujo de gestión de usuarios</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-1.png" width="100%">
+</div>
+
 </div>
 
 En el flujo de gestión de usuarios se identificaron como Pivotal Events User Registered, Role User Assigned, User
@@ -329,18 +439,34 @@ relevantes en el estado del usuario o marcan el inicio y la finalización de pro
 Verification Code Sent no se considera un Pivotal Event, ya que corresponde a un paso intermedio dentro del proceso de
 recuperación de contraseña y no representa un cambio significativo de estado.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 46</p>
+<p class="apa-title">Pivotal Events del flujo de suscripciones y pagos</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-2-part-1.png" width="100%"><img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-2-part-2.png" width="100%">
+  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-2-part-1.png" width="100%">
 </div>
+
+</div>
+
+<img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-2-part-2.png" width="100%">
 
 En el flujo de suscripciones y pagos se identificaron como Pivotal Events Checkout Created, Payment Received,
 Subscription Activated y Subscription Canceled, debido a que representan cambios relevantes en el proceso de
 contratación y en el estado de la suscripción. Por otro lado, Plan Selected y Subscription Updated no se consideran
 Pivotal Events, ya que corresponden a acciones dentro del flujo que no representan un cambio significativo de estado.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 47</p>
+<p class="apa-title">Pivotal Events del flujo de auditoría y generación de información</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-3-part-1.png" width="100%"><img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-3-part-2.png" width="100%">
+  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-3-part-1.png" width="100%">
 </div>
+
+</div>
+
+<img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-3-part-2.png" width="100%">
 
 En el flujo de auditoría y generación de información se identificaron como Pivotal Events Audit Information Requested,
 Audit Report Generated, Batch Report Generated, Compliance Report Generated, Equipment Log Exported, KPI Dashboard
@@ -348,8 +474,14 @@ Calculated y Deviation Trend Calculated, debido a que representan la generación
 relevante para auditorías, seguimiento y análisis. Por otro lado, Historical Record Consulted no se considera Pivotal
 Event, ya que corresponde a una actividad intermedia dentro del proceso de generación del reporte de auditoría.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 48</p>
+<p class="apa-title">Pivotal Events del flujo de fabricación y gestión de lotes</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-4.png" width="100%">
+</div>
+
 </div>
 
 En el flujo de fabricación y gestión de lotes se identificaron como Pivotal Events Batch Created, Manufacturing
@@ -358,9 +490,17 @@ vida del lote, desde su creación y evaluación hasta la decisión final de libe
 Started, Pharmaceutical Product Registered y Raw Material Usage Registered no se consideran Pivotal Events, ya que
 corresponden a actividades intermedias dentro del proceso.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 49</p>
+<p class="apa-title">Pivotal Events del flujo de gestión de alertas y cumplimiento</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-5-part-1.png" width="100%"><img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-5-part-2.png" width="100%">
+  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-5-part-1.png" width="100%">
 </div>
+
+</div>
+
+<img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-5-part-2.png" width="100%">
 
 En el flujo de gestión de alertas y cumplimiento se identificaron como Pivotal Events Alert Created, Alert Resolved, Low
 Stock Detected, Low Stock Alert Created y Calibration Expiration Alert Created, debido a que representan cambios
@@ -369,8 +509,14 @@ Notification Preference Updated, Batch Release Compliance Event Detected, Batch 
 Quality Supervisor Notified no se consideran Pivotal Events, ya que corresponden a acciones complementarias o pasos
 intermedios del proceso.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 50</p>
+<p class="apa-title">Pivotal Events del flujo de gestión de materias primas e inventario</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-6.png" width="100%">
+</div>
+
 </div>
 
 En el flujo de gestión de materias primas e inventario se identificaron como Pivotal Events Raw Material Registered, Raw
@@ -380,8 +526,14 @@ consumo. Por otro lado, Supplier Receipt Registered, Raw Material Stored in Box,
 Recorded no se consideran Pivotal Events, ya que corresponden a actividades de registro o actualización dentro del
 proceso.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 51</p>
+<p class="apa-title">Pivotal Events del flujo de monitoreo de telemetría</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-7.png" width="88%">
+  <img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-7.png">
+</div>
+
 </div>
 
 En el flujo de monitoreo de telemetría se identificaron como Pivotal Events Telemetry Measurement Recorded, Telemetry
@@ -389,8 +541,14 @@ Anomaly Detected y Telemetry Status Updated, debido a que representan cambios re
 información de telemetría. Por otro lado, Measurement Reviewed, Telemetry History Point Recorded y Telemetry Snapshot
 Updated corresponden a procesos de consulta, almacenamiento o actualización derivados de la medición registrada.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 52</p>
+<p class="apa-title">Pivotal Events del flujo de gestión de laboratorios</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-8.png" width="100%">
+</div>
+
 </div>
 
 En el flujo de gestión de laboratorios se identificaron como Pivotal Events Laboratory Registered, Environment
@@ -400,8 +558,14 @@ a que representan cambios relevantes en la creación y administración del labor
 Environment Updated no se consideran Pivotal Events, ya que corresponden a actualizaciones o acciones complementarias
 dentro de estos procesos.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 53</p>
+<p class="apa-title">Pivotal Events del flujo de gestión de equipos</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-9.png" width="93%">
+  <img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/pivotal-points-9.png">
+</div>
+
 </div>
 
 En el flujo de gestión de equipos se identificaron como Pivotal Events Equipment Registered, Sensor Linked, Measurement
@@ -436,14 +600,23 @@ command representa la intención o acción que solicita la ejecución de una ope
 corresponde, produce como resultado un evento de dominio. Para su representación se utilizaron tarjetas de color azul,
 ubicadas antes del evento que generan.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 54</p>
+<p class="apa-title">Commands del flujo de gestión de usuarios</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-1.png" width="100%">
+</div>
+
 </div>
 
 En esta etapa se identificaron los comandos asociados a las principales acciones del flujo de gestión de usuarios. Cada
 comando representa una intención del usuario o del sistema que, al ejecutarse correctamente, genera un evento de
 dominio. De esta manera, se estableció la relación entre las acciones realizadas y los cambios de estado producidos en
 el sistema.
+
+<p class="apa-label">Tabla 18</p>
+<p class="apa-title">Commands del flujo de gestión de usuarios</p>
 
 | **Comando**                | **Evento asociado**      | **Descripción**                                                                                                                     |
 |----------------------------|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
@@ -455,13 +628,22 @@ el sistema.
 | **Verify Recovery Code**   | Recovery Code Verified   | Permite comprobar que el código de recuperación ingresado por el usuario sea válido antes de continuar con el cambio de contraseña. |
 | **Reset Password**         | Password Changed         | Permite establecer una nueva contraseña una vez que el proceso de recuperación ha sido validado correctamente.                      |
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 55</p>
+<p class="apa-title">Commands del flujo de suscripciones y pagos</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-2.png" width="100%">
+  <img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-2.png">
+</div>
+
 </div>
 
 Se identificaron los comandos relacionados con la selección del plan, la creación del checkout, el procesamiento del
 pago y la gestión posterior de la suscripción. Cada comando se encuentra asociado a un evento que representa el cambio
 producido en el estado de la suscripción.
+
+<p class="apa-label">Tabla 19</p>
+<p class="apa-title">Commands del flujo de suscripciones y pagos</p>
 
 | **Comando**             | **Evento asociado**   | **Descripción**                                                                        |
 |-------------------------|-----------------------|----------------------------------------------------------------------------------------|
@@ -471,13 +653,22 @@ producido en el estado de la suscripción.
 | **Cancel Subscription** | Subscription Canceled | Permite cancelar una suscripción que se encuentra activa.                              |
 | **Update Subscription** | Subscription Updated  | Permite modificar la configuración o condiciones de una suscripción existente.         |
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 56</p>
+<p class="apa-title">Commands del flujo de auditoría y reportes</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-3.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron los comandos relacionados con la consulta de información histórica, generación de reportes, exportación
 de registros y cálculo de indicadores. Cada comando produce un evento que representa el resultado de la operación
 realizada dentro del contexto de auditoría y generación de información.
+
+<p class="apa-label">Tabla 20</p>
+<p class="apa-title">Commands del flujo de auditoría y reportes</p>
 
 | **Comando**                    | **Evento asociado**         | **Descripción**                                                                                               |
 |--------------------------------|-----------------------------|---------------------------------------------------------------------------------------------------------------|
@@ -490,13 +681,22 @@ realizada dentro del contexto de auditoría y generación de información.
 | **Calculate KPI Dashboard**    | KPI Dashboard Calculated    | Permite calcular los indicadores utilizados para mostrar el estado general del sistema mediante el dashboard. |
 | **Calculate Deviation Trend**  | Deviation Trend Calculated  | Permite calcular la tendencia de las desviaciones registradas para facilitar su análisis histórico.           |
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 57</p>
+<p class="apa-title">Commands del flujo de fabricación y gestión de lotes</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-4.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron los comandos relacionados con la creación y evaluación de lotes, el registro del producto farmacéutico
 y el uso de materias primas, así como la finalización de la fabricación. Finalmente, la evaluación del lote permite
 determinar su liberación o rechazo, generando el evento correspondiente en cada caso.
+
+<p class="apa-label">Tabla 21</p>
+<p class="apa-title">Commands del flujo de fabricación y gestión de lotes</p>
 
 | **Comando**                         | **Evento asociado**               | **Descripción**                                                                                              |
 |-------------------------------------|-----------------------------------|--------------------------------------------------------------------------------------------------------------|
@@ -508,14 +708,23 @@ determinar su liberación o rechazo, generando el evento correspondiente en cada
 | **Release Batch**                   | Batch Released                    | Permite liberar el lote cuando cumple con las condiciones requeridas para su aprobación.                     |
 | **Reject Batch**                    | Batch Rejected                    | Permite rechazar el lote cuando no cumple con las condiciones requeridas para su aprobación.                 |
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 58</p>
+<p class="apa-title">Commands del flujo de cumplimiento y alertas</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-5.png" width="100%">
+  <img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-5.png">
+</div>
+
 </div>
 
 Se identificaron los comandos relacionados con la detección y gestión de eventos de cumplimiento, creación,
 reconocimiento y resolución de alertas, así como el control de bajo stock y las preferencias de notificación. También se
 consideraron los eventos de cumplimiento asociados a la liberación o rechazo de lotes y la notificación al supervisor de
 calidad.
+
+<p class="apa-label">Tabla 22</p>
+<p class="apa-title">Commands del flujo de cumplimiento y alertas</p>
 
 | **Comando**                                 | **Evento asociado**                       | **Descripción**                                                                                                    |
 |---------------------------------------------|-------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
@@ -530,13 +739,22 @@ calidad.
 | **Detect Batch Rejection Compliance Event** | Batch Rejection Compliance Event Detected | Permite detectar un evento de cumplimiento relacionado con el rechazo de un lote.                                  |
 | **Notify Quality Supervisor**               | Quality Supervisor Notified               | Permite notificar al supervisor de calidad cuando una situación requiere su atención.                              |
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 59</p>
+<p class="apa-title">Commands del flujo de materias primas e inventario</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-6.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron los comandos relacionados con el registro, recepción, aceptación y rechazo de materias primas, así como
 con su almacenamiento, consumo y actualización de existencias. También se consideró el registro de los movimientos de
 inventario para mantener la trazabilidad de las operaciones realizadas.
+
+<p class="apa-label">Tabla 23</p>
+<p class="apa-title">Commands del flujo de materias primas e inventario</p>
 
 | **Comando**                      | **Evento asociado**           | **Descripción**                                                                                              |
 |----------------------------------|-------------------------------|--------------------------------------------------------------------------------------------------------------|
@@ -551,13 +769,22 @@ inventario para mantener la trazabilidad de las operaciones realizadas.
 | **Update Inventory**             | Inventory Updated             | Permite actualizar las cantidades disponibles de materia prima después de una operación de inventario.       |
 | **Record Inventory Movement**    | Inventory Movement Recorded   | Permite registrar el movimiento realizado sobre una materia prima para mantener su historial de operaciones. |
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 60</p>
+<p class="apa-title">Commands del flujo de monitoreo de telemetría</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-7.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron los comandos relacionados con el registro y revisión de las mediciones de telemetría. Además, se
 consideraron las operaciones para mantener el historial, detectar anomalías y actualizar el estado de la telemetría a
 partir de las mediciones registradas.
+
+<p class="apa-label">Tabla 24</p>
+<p class="apa-title">Commands del flujo de monitoreo de telemetría</p>
 
 | **Comando**                        | **Evento asociado**              | **Descripción**                                                                                |
 |------------------------------------|----------------------------------|------------------------------------------------------------------------------------------------|
@@ -567,13 +794,22 @@ partir de las mediciones registradas.
 | **Detect Telemetry Anomaly**       | Telemetry Anomaly Detected       | Permite detectar una anomalía en los valores de telemetría registrados.                        |
 | **Update Telemetry Status**        | Telemetry Status Updated         | Permite actualizar el estado actual de la telemetría de acuerdo con la información registrada. |
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 61</p>
+<p class="apa-title">Commands del flujo de gestión de laboratorios</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-8.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron los comandos relacionados con el registro y actualización del laboratorio, sus ambientes y boxes,
 además de la gestión de los miembros del personal y su pertenencia al laboratorio. También se consideró la desactivación
 del personal cuando deja de formar parte del laboratorio.
+
+<p class="apa-label">Tabla 25</p>
+<p class="apa-title">Commands del flujo de gestión de laboratorios</p>
 
 | **Comando**                         | **Evento asociado**               | **Descripción**                                                                                                 |
 |-------------------------------------|-----------------------------------|-----------------------------------------------------------------------------------------------------------------|
@@ -586,13 +822,24 @@ del personal cuando deja de formar parte del laboratorio.
 | **Establish Laboratory Membership** | Laboratory Membership Established | Permite establecer la relación entre un miembro del personal y el laboratorio correspondiente.                  |
 | **Deactivate Staff Member**         | Staff Member Deactivated          | Permite desactivar la participación de un miembro del personal dentro del laboratorio.                          |
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 62</p>
+<p class="apa-title">Commands del flujo de gestión de equipos</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/command-9.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron los comandos relacionados con el registro y mantenimiento de los equipos, la vinculación de sensores y
 configuración de parámetros BPM. También se consideraron las operaciones de calibración, detección y registro de fallas,
 así como la actualización del estado del equipo y la expiración de su calibración.
+
+<div style="page-break-after: always;"></div>
+
+<p class="apa-label">Tabla 26</p>
+<p class="apa-title">Commands del flujo de gestión de equipos</p>
 
 | **Comando**                          | **Evento asociado**               | **Descripción**                                                                                                 |
 |--------------------------------------|-----------------------------------|-----------------------------------------------------------------------------------------------------------------|
@@ -619,8 +866,14 @@ pequeñas de color amarillo y permiten identificar quién inicia o participa en 
 representadas mediante tarjetas de color lila, corresponden a reglas automáticas que se ejecutan después de determinados
 eventos y desencadenan nuevas acciones dentro del sistema.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 63</p>
+<p class="apa-title">Actores y políticas del flujo de gestión de usuarios</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/politica-actores-1.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron los actores y las políticas que intervienen en el flujo de gestión de usuarios. El Visitante participa
@@ -630,8 +883,14 @@ autenticarse en el sistema. En el caso de la recuperación de contraseña, el us
 un código de verificación, este es validado y finalmente se realiza el cambio de contraseña. Además, se estableció la
 política que indica que, después del registro del usuario, debe realizarse la selección de un plan de suscripción.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 64</p>
+<p class="apa-title">Actores y políticas del flujo de suscripciones</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/politica-actores-2.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron los actores y las políticas relacionadas con la gestión de suscripciones. El Usuario participa en la
@@ -640,8 +899,14 @@ inicia con la selección del plan y la creación del checkout; posteriormente, a
 activada. Como política, se establece que cuando la suscripción es activada, se procede con el registro del laboratorio.
 Asimismo, el usuario puede actualizar o cancelar su suscripción según corresponda.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 65</p>
+<p class="apa-title">Actores y políticas del flujo de auditoría y reportes</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/politica-actores-3.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron los actores y las políticas relacionadas con la auditoría y generación de información. El Auditor
@@ -649,8 +914,14 @@ participa solicitando la información de auditoría, mientras que el Quality Sta
 históricos, generación de reportes, exportación de registros de equipos y cálculo de indicadores si los auditores lo
 solicitan.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 66</p>
+<p class="apa-title">Actores y políticas del flujo de gestión de lotes</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/politica-actores-4.png" width="100%">
+</div>
+
 </div>
 
 En esta etapa se identificaron los actores y las políticas relacionadas con la gestión de lotes. El Lab Technician
@@ -660,8 +931,14 @@ validaciones establecidas. Como políticas, se contempla que cuando un lote es l
 mientras que ante un rechazo también se genere el reporte correspondiente. Además, se identifica como punto pendiente
 definir las validaciones necesarias para determinar si un lote puede ser liberado o rechazado.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 67</p>
+<p class="apa-title">Actores y políticas del flujo de cumplimiento y alertas</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/politica-actores-5.png" width="100%">
+</div>
+
 </div>
 
 En esta etapa se identificaron los actores y las políticas relacionadas con la gestión de alertas y cumplimiento. El Lab
@@ -670,8 +947,14 @@ notificación. El flujo contempla la creación, reconocimiento y resolución de 
 de cumplimiento, bajo stock y vencimiento de calibraciones. También se consideran eventos asociados a la liberación o
 rechazo de lotes y la notificación al Quality Supervisor.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 68</p>
+<p class="apa-title">Actores y políticas del flujo de materias primas e inventario</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/politica-actores-6.jpg" width="100%">
+</div>
+
 </div>
 
 En esta etapa se identificaron los actores y las políticas relacionadas con la gestión de materias primas e inventario.
@@ -681,8 +964,14 @@ materia prima es aceptada, se actualiza el inventario y se registra el movimient
 ser consumida para la producción y retirarse del box cuando sea necesario. Como política, se establece que cuando una
 materia prima es aceptada, puede registrarse su uso para la producción de un producto farmacéutico.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 69</p>
+<p class="apa-title">Actores y políticas del flujo de monitoreo de telemetría</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/politica-actores-7.png" width="100%">
+</div>
+
 </div>
 
 En esta etapa se identificaron los actores y las políticas relacionadas con el monitoreo de telemetría. El flujo parte
@@ -691,8 +980,14 @@ detectar anomalías y actualizar el estado de la telemetría. Como políticas, s
 del historial de telemetría, se puede generar un reporte de auditoría, y que cuando se detecta una anomalía de
 telemetría, se debe crear una alerta.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 70</p>
+<p class="apa-title">Actores y políticas del flujo de gestión de laboratorios</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/politica-actores-8.png" width="100%">
+</div>
+
 </div>
 
 En esta etapa se identificaron los actores y las políticas relacionadas con la gestión del laboratorio. El Quality
@@ -705,8 +1000,14 @@ parámetros correspondientes; cuando se registra un box, se deben registrar los 
 puede almacenar materia prima en él. Asimismo, cuando se registra un ambiente, se contempla la creación de un lote para
 la fabricación del producto farmacéutico.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 71</p>
+<p class="apa-title">Actores y políticas del flujo de gestión de equipos</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/politica-actores-9.png" width="100%">
+</div>
+
 </div>
 
 En esta etapa se identificaron los actores y las políticas relacionadas con la gestión de equipos. El Lab Technician
@@ -724,6 +1025,9 @@ equipo, se contempla la exportación de su registro para las auditorias.
 Las políticas se redactaron siguiendo la estructura “Whenever Event X, then Command Y”, indicando que, cuando ocurre un
 determinado evento, se ejecuta el comando correspondiente. De esta manera, se representan de forma clara las reglas que
 conectan los eventos del dominio con las acciones que debe realizar el sistema.
+
+<p class="apa-label">Tabla 27</p>
+<p class="apa-title">Resumen de las políticas identificadas</p>
 
 | N.° | Política                                                                                                                                        | Descripción                                                                                                                                                            |
 |-----|-------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -744,6 +1048,9 @@ conectan los eventos del dominio con las acciones que debe realizar el sistema.
 | 15  | **Whenever Batch Rejected Then Detect Batch Rejected Compliance Event**                                                                         | Cuando un lote es rechazado, se detecta automáticamente un evento de cumplimiento asociado al rechazo del lote.                                                        |
 
 Los actores identificados fueron las siguientes:
+
+<p class="apa-label">Tabla 28</p>
+<p class="apa-title">Resumen de los actores identificados</p>
 
 | Actor                  | Participación principal                                                               |
 |------------------------|---------------------------------------------------------------------------------------|
@@ -767,8 +1074,14 @@ El séptimo paso consistió en identificar los Read Models del sistema. Estos re
 información que los actores consultan antes de ejecutar determinados comandos. Se representan mediante tarjetas de color
 verde y permiten disponer de la información necesaria para realizar una acción dentro de cada bounded context.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 72</p>
+<p class="apa-title">Read Models del flujo de gestión de usuarios</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/read-modal-1.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron tres Read Models principales que representan la información presentada al usuario durante los procesos
@@ -777,8 +1090,14 @@ el sistema. El Form Sign-In presenta los campos requeridos para que un usuario p
 realizar la autenticación. Finalmente, el Password Recovery Form permite al usuario iniciar y continuar el proceso de
 recuperación de su contraseña, incluyendo la verificación necesaria antes de establecer una nueva contraseña.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 73</p>
+<p class="apa-title">Read Models del flujo de suscripciones y pagos</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/read-modal-2.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron tres Read Models principales que permiten al usuario consultar la información necesaria para gestionar
@@ -787,8 +1106,14 @@ desea contratar. Payment Details permite visualizar la información necesaria re
 de suscripción. Finalmente, Current Subscription muestra la información correspondiente a la suscripción vigente del
 usuario, permitiendo consultar su estado y gestionar acciones posteriores, como su actualización o cancelación.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 74</p>
+<p class="apa-title">Read Models del flujo de auditoría y reportes</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/read-modal-3.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron tres Read Models principales que permiten consultar la información necesaria durante la gestión de los
@@ -797,8 +1122,14 @@ El Available Raw Materials permite consultar las materias primas disponibles ant
 proceso de producción. Finalmente, Batch Evaluation presenta la información necesaria para evaluar el lote y determinar,
 de acuerdo con las validaciones correspondientes, si este debe ser liberado o rechazado.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 75</p>
+<p class="apa-title">Read Models del flujo de cumplimiento y alertas</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/read-modal-4.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron dos Read Models principales. Alert Details permite consultar la información asociada a una alerta,
@@ -806,8 +1137,14 @@ proporcionando los datos necesarios para su revisión y posterior resolución. P
 permite al usuario consultar las preferencias configuradas para la recepción de notificaciones relacionadas con las
 alertas.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 76</p>
+<p class="apa-title">Read Models del flujo de materias primas e inventario</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/read-modal-5.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron tres Read Models principales. Raw Material Form permite consultar y proporcionar la información
@@ -816,15 +1153,27 @@ un lote de materia prima recibido, facilitando su evaluación antes de determina
 Finalmente, Available Box permite consultar las materias primas disponibles almacenadas en los contenedores,
 proporcionando la información necesaria para realizar su almacenamiento, retiro o consumo.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 77</p>
+<p class="apa-title">Read Model del flujo de monitoreo de telemetría</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/read-modal-6.png" width="100%">
+</div>
+
 </div>
 
 Se identificó el Read Model Details Measurement Dashboard, que permite consultar y visualizar información detallada
 sobre las mediciones de telemetría registradas por el sistema como luminosidad, temperatura, humedad y etc.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 78</p>
+<p class="apa-title">Read Models del flujo de gestión de laboratorios</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/read-modal-7.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron siete Read Models que permiten consultar la información necesaria para gestionar la estructura y los
@@ -835,8 +1184,14 @@ consultar su información. Asimismo, Box Registration Form permite proporcionar 
 caja y Staff Registration Form facilita el registro del personal del laboratorio. Finalmente, Laboratory Staff permite
 consultar la información del personal asociado al laboratorio.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 79</p>
+<p class="apa-title">Read Models del flujo de gestión de equipos</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/read-modal-8.png" width="100%">
+</div>
+
 </div>
 
 Se identificaron varios Read Models orientados a consultar la información necesaria para administrar los equipos e
@@ -855,6 +1210,9 @@ autenticación de usuarios, la gestión de suscripciones y pagos, el seguimiento
 alertas, el monitoreo de mediciones, así como la administración de laboratorios y equipos.
 
 A continuación, se consolidan los Read Models identificados:
+
+<p class="apa-label">Tabla 29</p>
+<p class="apa-title">Resumen de los Read Models identificados</p>
 
 | Read Model                        | Descripción                                                                                                         |
 |-----------------------------------|---------------------------------------------------------------------------------------------------------------------|
@@ -893,10 +1251,18 @@ A continuación, se consolidan los Read Models identificados:
 El octavo paso consistió en incorporar al modelo los sistemas externos. Estos se representan mediante tarjetas de color
 rosado y corresponden a servicios externos al dominio propio que participan en los flujos de negocio.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 80</p>
+<p class="apa-title">Sistemas externos identificados</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/system-externs-1.png" width="100%">
-    <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/system-externs-2.png" width="100%">
+    
 </div>
+
+</div>
+
+<img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/system-externs-2.png" width="100%">
 
 El equipo identificó dos sistemas externos:
 
@@ -913,18 +1279,32 @@ El noveno paso consistió en identificar los agregados dentro de cada Bounded Co
 comandos, eventos, read models y políticas correspondientes. Los agregados se representan mediante tarjetas amarillas de
 mayor tamaño y constituyen la unidad de consistencia del dominio.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 81</p>
+<p class="apa-title">Aggregate User</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-1-1.png" width="100%">
-    <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-1-2.png" width="100%">
+    
 </div>
+
+</div>
+
+<img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-1-2.png" width="100%">
 
 El Aggregate User se identificó porque concentra las operaciones y eventos relacionados con la gestión de la identidad
 del usuario, como su registro, asignación de roles y autenticación. Agrupar estas responsabilidades permite mantener la
 información del usuario bajo una única raíz de consistencia y controlar de manera centralizada los cambios relacionados
 con su ciclo de vida.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 82</p>
+<p class="apa-title">Aggregates Plan, Payment y Subscription</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-2.png" width="100%">
+</div>
+
 </div>
 
 Los Aggregates Plan, Payment y Subscription se identificaron porque cada uno concentra un conjunto de operaciones y
@@ -932,8 +1312,14 @@ eventos relacionados con una responsabilidad específica. Esta separación permi
 información y las reglas asociadas a la selección de planes, el procesamiento de pagos y la gestión del estado de una
 suscripción, evitando mezclar responsabilidades diferentes dentro de un mismo Aggregate.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 83</p>
+<p class="apa-title">Aggregate Audit Report</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-3.png" width="100%">
+</div>
+
 </div>
 
 El Aggregate Audit Report se identificó porque reúne las operaciones relacionadas con la consulta de información
@@ -942,8 +1328,14 @@ KPI Dashboard se definió como un Aggregate independiente debido a que concentra
 indicadores clave, mientras que Deviation Trend mantiene separada la responsabilidad de calcular las tendencias de las
 desviaciones.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 84</p>
+<p class="apa-title">Aggregate Batch</p>
+
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-4.png" width="100%">
+  <img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-4.png">
+</div>
+
 </div>
 
 El Aggregate Batch se identificó porque concentra las operaciones y eventos relacionados con el ciclo de vida de un lote
@@ -952,16 +1344,28 @@ fabricación y su evaluación. Además, la decisión de liberar o rechazar el lo
 reglas, por lo que mantener estas operaciones bajo el Aggregate Batch permite gestionar de manera consistente el estado
 y la trazabilidad del lote.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 85</p>
+<p class="apa-title">Aggregate Deviation Alert</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-5.png" width="100%">
+</div>
+
 </div>
 
 El Aggregate Deviation Alert se identificó porque concentra las operaciones relacionadas con el ciclo de vida de las
 alertas de cumplimiento, desde su creación y reconocimiento hasta su resolución. También permite gestionar la
 información necesaria para atender una alerta y mantener su estado actualizado.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 86</p>
+<p class="apa-title">Aggregate Raw Material</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-6.png" width="100%">
+</div>
+
 </div>
 
 El Aggregate Raw Material se identificó porque concentra las operaciones relacionadas con la gestión de la materia prima
@@ -970,8 +1374,14 @@ Batch se definió para agrupar las operaciones asociadas específicamente al lot
 aceptación o rechazo, manteniendo separada la información del lote respecto a la materia prima y su disponibilidad en
 inventario.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 87</p>
+<p class="apa-title">Aggregate Equipment Telemetry</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-7.png" width="100%">
+</div>
+
 </div>
 
 El Aggregate Equipment Telemetry se identificó porque concentra las operaciones relacionadas con la recepción, registro
@@ -981,10 +1391,18 @@ manteniendo bajo una misma responsabilidad la información sobre el estado y com
 permite gestionar de forma consistente el historial de mediciones y la detección de anomalías asociadas a los equipos.
 
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 88</p>
+<p class="apa-title">Aggregate Laboratory</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-8-1.png" width="100%">
-  <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-8-2.png" width="100%">
+  
 </div>
+
+</div>
+
+<img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-8-2.png" width="100%">
 
 El Aggregate Laboratory se identifica porque concentra la información principal del laboratorio y permite gestionar su
 registro y actualización. El Aggregate Environment se define para controlar los ambientes asociados al laboratorio,
@@ -994,8 +1412,14 @@ cuales posteriormente pueden realizarse acciones como el almacenamiento de mater
 parámetros de medición. Finalmente, StaffMember se establece para gestionar al personal perteneciente al laboratorio,
 incluyendo su registro, membresía y desactivación.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 89</p>
+<p class="apa-title">Aggregate Equipment</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/aggregate-9.png" width="100%">
+</div>
+
 </div>
 
 El Aggregate Equipment se identifica porque concentra la información y las operaciones relacionadas con la gestión de
@@ -1033,8 +1457,14 @@ responsabilidad principal de cada grupo. Como resultado, se definieron los sigui
 - Inventory Management
 - Reporting & Audit
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 90</p>
+<p class="apa-title">Bounded Contexts candidatos de QualiTrack</p>
+
 <div align="center">
   <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/strategic-level-event-storming-3.png" width="100%">
+</div>
+
 </div>
 
 Durante la implementación del Sprint 1 se incorporó un décimo Bounded Context, **Profile Management**. Surgió al separar
@@ -1048,10 +1478,17 @@ tablero de Design-Level EventStorming correspondiente, junto con una explicació
 políticas, read models y sistemas externos, así como de la responsabilidad que cumple dentro del dominio de Qualitrack.
 Esta descripción permite comprender cómo se distribuye el comportamiento del sistema entre los distintos contextos y
 cómo se relacionan entre sí mediante eventos y políticas.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 **Bounded context: Identity and Access Management**
 
+<p class="apa-label">Figura 91</p>
+<p class="apa-title">Bounded context: Identity and Access Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/iam.jpg" width="100%"> </div>
+
+</div>
 
 El Bounded Context de Identity and Access Management (IAM) es responsable de la identidad de las personas que
 interactúan con Qualitrack, incluyendo su registro, autenticación, asignación de roles y recuperación de contraseña. Su
@@ -1077,10 +1514,17 @@ finalmente *Reset Password* produce el evento *Password Changed*, que completa e
 ¿Dentro de este contexto se identificó el pain point *"How many ways does the system have to send the verification
 code?"*, el cual indica que aún debía definirse el mecanismo de envío del código de verificación antes de permitir el
 cambio de contraseña.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 **Bounded context: Subscriptions and Payments**
 
+<p class="apa-label">Figura 92</p>
+<p class="apa-title">Bounded context: Subscriptions and Payments</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/subscription-and-payments.jpg" width="100%"> </div>
+
+</div>
 
 El Bounded Context de Payments & Subscriptions gestiona el modelo de negocio de Qualitrack: la selección de planes, el
 procesamiento de los pagos y el ciclo de vida de las suscripciones. Está compuesto por tres agregados (**Plan**,
@@ -1103,10 +1547,17 @@ vigente en el read model *Current Subscription* y puede ejecutar el comando *Upd
 
 De esta manera, el contexto garantiza que un laboratorio solo pueda registrarse cuando existe una suscripción activa y
 un pago confirmado.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 **Bounded context: Tracking and Telemetry**
 
+<p class="apa-label">Figura 93</p>
+<p class="apa-title">Bounded context: Tracking and Telemetry</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/tracking-telemetry.jpg" width="100%"> </div>
+
+</div>
 
 El Bounded Context de Tracking & Telemetry es responsable de recibir, registrar y dar seguimiento a las mediciones
 ambientales generadas por los sensores vinculados a los equipos del laboratorio, como temperatura, humedad, calidad del
@@ -1139,10 +1590,17 @@ Measurement Reviewed. Este evento deja constancia de que una medición fue revis
 
 ¿Dentro de este contexto se identificó el pain point "What information is going to be shown in the telemetry?", el cual
 indica que aún debía definirse qué datos se presentarían en el dashboard a partir de las mediciones registradas.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 **Bounded context: Reporting & Audit**
 
+<p class="apa-label">Figura 94</p>
+<p class="apa-title">Bounded context: Reporting & Audit</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/reporting-audit.jpg" width="100%"> </div>
+
+</div>
 
 El Bounded Context de Reporting & Audit es responsable de consolidar la información generada por los demás contextos de
 Qualitrack y ponerla a disposición para auditorías, seguimiento y análisis, mediante reportes, exportaciones e
@@ -1172,10 +1630,17 @@ indicadores utilizados para mostrar el estado general del sistema.
 ¿Dentro de este contexto se identificó el pain point "Which additional information will be required when generating the
 audit report?", el cual indica que aún debía definirse qué información adicional debe incluirse en el reporte de
 auditoría a partir de los registros históricos consultados y la información solicitada por el auditor.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 **Bounded context: Product Batch Management**
 
-<div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/product-batch-management.jpg" width="100%"> </div>
+<p class="apa-label">Figura 95</p>
+<p class="apa-title">Bounded context: Product Batch Management</p>
+
+<div align="center"> <img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/product-batch-management.jpg"> </div>
+
+</div>
 
 El Bounded Context de Product Batch Management es responsable de gestionar el ciclo de vida de los lotes de producción
 farmacéutica en Qualitrack, desde su creación hasta la decisión final de liberarlos o rechazarlos, garantizando su
@@ -1212,10 +1677,17 @@ correspondiente y sea notificada como evento de cumplimiento.
 
 ¿Dentro de este contexto se identificó el pain point "What are the validations to release or reject a batch?", el cual
 indica que aún debía definirse qué criterios y validaciones determinan si un lote es liberado o rechazado.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 **Bounded context: Compliance & Alerting**
 
+<p class="apa-label">Figura 96</p>
+<p class="apa-title">Bounded context: Compliance & Alerting</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/compliance-alerting.jpg" width="100%"> </div>
+
+</div>
 
 El Bounded Context de Compliance & Alerting es responsable de detectar, notificar y dar seguimiento a las situaciones
 que requieren atención dentro de Qualitrack, como desviaciones ambientales, fallas de equipos, bajo stock de materias
@@ -1252,10 +1724,17 @@ Calculated y permite analizar la evolución histórica de las desviaciones regis
 
 ¿Dentro de este contexto se identificó el pain point "How is the alert going to be resolved?", el cual indica que aún
 debía definirse el proceso necesario para llevar una alerta desde su reconocimiento hasta su resolución.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 **Bounded context: Equipment Management**
 
+<p class="apa-label">Figura 97</p>
+<p class="apa-title">Bounded context: Equipment Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/general-view-equipment.jpg" width="100%"> </div>
+
+</div>
 
 El Bounded Context de Equipment Management es responsable de gestionar los equipos e instrumentos de medición del
 laboratorio, incluyendo su registro, la vinculación de sensores, la configuración de parámetros, la calibración, el
@@ -1264,10 +1743,17 @@ identidad, configuración y estado operativo de cada equipo, y MaintenanceRecord
 actividades de mantenimiento. Ambos se comunican con otros contextos mediante políticas: Whenever Sensor Linked Then
 Record Telemetry Measurements (hacia Tracking & Telemetry), Whenever Equipment Failure Detected Then Create Alert y
 Whenever Maintenance Registered Then Detect Compliance Event (hacia Compliance & Alerting).
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 * **Equipment**
 
+<p class="apa-label">Figura 98</p>
+<p class="apa-title">Aggregate Equipment del Bounded Context Equipment Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/equipment.jpg" width="100%"> </div>
+
+</div>
 
 El agregado Equipment concentra el ciclo de vida del equipo. El Lab Technician ejecuta el comando Register Equipment
 desde el read model Equipment Registration Form, lo que produce el evento Equipment Registered, y luego Link Sensor
@@ -1279,20 +1765,34 @@ Calibration Expire produce Calibration Expired. Finalmente, Detect Failure gener
 del read model Equipment Failure Details, Record Equipment Failure produce Equipment Failure Recorded. Aquí se
 identificó el pain point "How can we check that the sensor has already been linked?", que indica que debía definirse
 cómo verificar que un sensor no esté vinculado a otro equipo antes de asociarlo.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 * **Maintenance Record**
 
+<p class="apa-label">Figura 99</p>
+<p class="apa-title">Aggregate Maintenance Record del Bounded Context Equipment Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/maintenance-record.jpg" width="100%"> </div>
+
+</div>
 
 El agregado MaintenanceRecord conserva el historial de mantenimientos de los equipos. El Lab Technician consulta el read
 model Equipment Maintenance History y ejecuta el comando Register Maintenance, que produce el evento Maintenance
 Registered. Este evento activa la política Whenever Maintenance Registered Then Detect Compliance Event, que conecta con
 Compliance & Alerting para dejar constancia del cumplimiento. Separarlo de Equipment permite mantener el historial sin
 sobrecargar las reglas de configuración y estado del equipo.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 **Bounded context: Inventory Management**
 
+<p class="apa-label">Figura 100</p>
+<p class="apa-title">Bounded context: Inventory Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/general-view-inventory-management.jpg" width="100%"> </div>
+
+</div>
 
 El Bounded Context de Inventory Management es responsable de gestionar las materias primas del laboratorio, desde su
 registro y recepción hasta su almacenamiento, consumo y control de existencias. Su modelo se organiza alrededor de dos
@@ -1302,10 +1802,17 @@ con otros mediante la política Whenever Raw Material Accepted Then Register Raw
 pharmaceutical product (hacia Product Batch Management) y mediante el evento Inventory Updated, que permite detectar
 bajo stock en Compliance & Alerting. Dentro del contexto se identificó el pain point "What are the validations to accept
 or reject raw material lot?", que indica que debían definirse los criterios para aceptar o rechazar un lote recibido.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 * **Raw Material**
 
+<p class="apa-label">Figura 101</p>
+<p class="apa-title">Aggregate Raw Material del Bounded Context Inventory Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/raw-material.jpg" width="100%"> </div>
+
+</div>
 
 El agregado RawMaterial concentra el registro, almacenamiento y control de existencias de la materia prima. El Lab
 Technician consulta el read model Raw Material Form y ejecuta el comando Register Raw Material, que produce el evento
@@ -1314,10 +1821,17 @@ Material Stored in Box, o Remove Raw Material from Box, que genera Raw Material 
 llevan a Update Inventory, que produce el evento Inventory Updated, y luego Record Inventory Movement genera Inventory
 Movement Recorded, dejando trazabilidad de cada movimiento. El almacenamiento en box se activa desde Laboratory
 Management mediante la política Whenever Box Registered Then Store Raw Material in Box.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 * **Raw Material Batch**
 
+<p class="apa-label">Figura 102</p>
+<p class="apa-title">Aggregate Raw Material Batch del Bounded Context Inventory Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/raw-material-batch.jpg" width="100%"> </div>
+
+</div>
 
 El agregado RawMaterialBatch gestiona el ciclo de vida del lote recibido. El Lab Technician ejecuta Register Supplier
 Receipt (Supplier Receipt Registered) y Receive Raw Material Lot (Raw Material Lot Received). Luego, con el read model
@@ -1325,10 +1839,17 @@ Raw Material Lot Details, evalúa el lote y ejecuta Accept Raw Material, que gen
 Material, que genera Raw Material Rejected. Al aceptarse, se activa la política hacia Product Batch Management para
 registrar su uso en la producción. Finalmente, Consume Raw Material produce Raw Material Consumed, descontando la
 cantidad utilizada.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 **Bounded context: Laboratory Management**
 
+<p class="apa-label">Figura 103</p>
+<p class="apa-title">Bounded context: Laboratory Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/general-view-laboratory-management.jpg" width="100%"> </div>
+
+</div>
 
 El Bounded Context de Laboratory Management es responsable de gestionar la estructura física y organizativa del
 laboratorio dentro de Qualitrack: el laboratorio, sus ambientes, los boxes donde se almacenan y monitorean los productos
@@ -1339,10 +1860,17 @@ suscripción activa. A su vez, se comunica con otros contextos mediante las pol�
 Then Create Batch for the manufacture of the pharmaceutical product (hacia Product Batch Management), Whenever Box
 Registered Then Store Raw Material in Box (hacia Inventory Management) y las políticas de registro de equipos de
 medición para ambientes y boxes (hacia Equipment Management).
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 * **Box**
 
+<p class="apa-label">Figura 104</p>
+<p class="apa-title">Aggregate Box del Bounded Context Laboratory Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/box.jpg" width="100%"> </div>
+
+</div>
 
 El agregado Box gestiona los contenedores de productos farmacéuticos asociados a un ambiente. El Quality Supervisor
 consulta el read model Box Registration Form y ejecuta el comando Register Box, que produce el evento Box Registered.
@@ -1350,10 +1878,17 @@ Este evento activa dos políticas: Whenever Box Registered Then Store Raw Materi
 Management, y Whenever Box Registered Then Register Equipment to Measurement Parameters (Temperature, Humidity,
 Refrigeration, Ventilation, and Lighting), que conecta con Equipment Management para registrar los equipos que
 monitorearán las condiciones del box.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 * **Environment**
 
+<p class="apa-label">Figura 105</p>
+<p class="apa-title">Aggregate Environment del Bounded Context Laboratory Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/environment.jpg" width="100%"> </div>
+
+</div>
 
 El agregado Environment controla los ambientes o áreas del laboratorio. El Quality Supervisor consulta el read model
 Environment Registration Form y ejecuta el comando Register Environment, que produce el evento Environment Registered.
@@ -1362,20 +1897,34 @@ evento Environment Registered activa dos políticas: Whenever Environment Regist
 manufacture of the pharmaceutical product, que conecta con Product Batch Management, y Whenever Environment Registered
 Then Register Equipment to Measurement Parameters (Movement, Air Quality, Humidity, Buzzer Led), que conecta con
 Equipment Management para dotar al ambiente de los equipos de medición necesarios.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 * **Laboratory**
 
+<p class="apa-label">Figura 106</p>
+<p class="apa-title">Aggregate Laboratory del Bounded Context Laboratory Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/laboratory.jpg" width="100%"> </div>
+
+</div>
 
 El agregado Laboratory concentra la información principal del laboratorio. El Quality Supervisor consulta el read model
 Laboratory Registration Form y ejecuta el comando Register Laboratory, que produce el evento Laboratory Registered.
 Posteriormente, a partir del read model Update Laboratory Profile, ejecuta el comando Update Laboratory Profile, que
 genera el evento Laboratory Profile Updated y mantiene actualizada la información y configuración básica del
 laboratorio.
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
 
 * **Staff Member**
 
+<p class="apa-label">Figura 107</p>
+<p class="apa-title">Aggregate Staff Member del Bounded Context Laboratory Management</p>
+
 <div align="center"> <img src="../../assets/img/main-content/chapter-iv/strategic-level-event-storming/staff-member.jpg" width="100%"> </div>
+
+</div>
 
 El agregado StaffMember administra al personal del laboratorio. El Quality Supervisor consulta el read model Staff
 Registration Form y ejecuta el comando Register Staff Member, que produce el evento Staff Member Registered. Luego, con
@@ -1413,6 +1962,9 @@ El proceso seguido fue el siguiente:
 
 La notación empleada en los diagramas es la siguiente:
 
+<p class="apa-label">Tabla 30</p>
+<p class="apa-title">Notación de los Domain Message Flows</p>
+
 | Elemento             | Representación           | Significado                                                                       |
 |----------------------|--------------------------|-----------------------------------------------------------------------------------|
 | Actor / User         | Ícono de persona         | Persona o dispositivo que inicia o recibe una interacción.                        |
@@ -1430,6 +1982,9 @@ A continuación se presentan los seis escenarios modelados.
 Este escenario evidencia cómo una lectura ambiental fuera de rango se propaga desde los dispositivos IoT hasta la
 gestión del ciclo de vida de la alerta y su posterior consolidación analítica.
 
+<p class="apa-label">Tabla 31</p>
+<p class="apa-title">Scenario 1: Environmental deviation detected and alert reviewed</p>
+
 | # | Mensaje                    | Tipo    | Emisor                                | Receptor                              |
 |---|----------------------------|---------|---------------------------------------|---------------------------------------|
 | 1 | Record Measurement         | Command | IoT Device                            | Tracking & Telemetry                  |
@@ -1446,12 +2001,21 @@ Compliance & Alerting no almacena ni interpreta datos de equipos ni de ambientes
 referencia hacia Equipment Management y Laboratory Management, conservando la autoridad de cada contexto sobre su propio
 modelo.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 108</p>
+<p class="apa-title">Domain Message Flow - Environmental deviation detected and alert reviewed</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/domain-message-flows/domain-message-flow-1.png" alt="Domain Message Flow - Environmental deviation detected and alert reviewed" width="100%"></p>
+
+</div>
 
 ##### Scenario 2: Manufacturing a product batch with raw-material traceability
 
 Este escenario muestra la fabricación de un lote de producto y el registro del consumo de materias primas necesario para
 sostener la trazabilidad exigida por el negocio.
+
+<p class="apa-label">Tabla 32</p>
+<p class="apa-title">Scenario 2: Manufacturing a product batch with raw-material traceability</p>
 
 | # | Mensaje                                | Tipo    | Emisor                                | Receptor                              |
 |---|----------------------------------------|---------|---------------------------------------|---------------------------------------|
@@ -1468,12 +2032,21 @@ sostener la trazabilidad exigida por el negocio.
 Product Batch Management se mantiene como fuente de verdad de la trazabilidad del lote fabricado, mientras que la
 disponibilidad y el descuento de materias primas permanecen bajo la autoridad de Inventory Management.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 109</p>
+<p class="apa-title">Domain Message Flow - Manufacturing a product batch with raw-material traceability</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/domain-message-flows/domain-message-flow-2.png" alt="Domain Message Flow - Manufacturing a product batch with raw-material traceability" width="100%"></p>
+
+</div>
 
 ##### Scenario 3: Onboarding, subscription payment and laboratory registration
 
 Este escenario describe la incorporación de una nueva organización a la plataforma, desde el registro del usuario hasta
 la activación de la suscripción y el alta del laboratorio.
+
+<p class="apa-label">Tabla 33</p>
+<p class="apa-title">Scenario 3: Onboarding, subscription payment and laboratory registration</p>
 
 | # | Mensaje                      | Tipo    | Emisor                                | Receptor                              |
 |---|------------------------------|---------|---------------------------------------|---------------------------------------|
@@ -1490,12 +2063,21 @@ la activación de la suscripción y el alta del laboratorio.
 Stripe se modela como sistema externo y la confirmación del pago ingresa al dominio como un evento, evitando que
 Payments & Subscriptions dependa de la disponibilidad síncrona del proveedor.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 110</p>
+<p class="apa-title">Domain Message Flow - Onboarding, subscription payment and laboratory registration</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/domain-message-flows/domain-message-flow-3.png" alt="Domain Message Flow - Onboarding, subscription payment and laboratory registration" width="100%"></p>
+
+</div>
 
 ##### Scenario 4: Building the compliance report for a regulatory audit
 
 Este escenario evidencia el carácter downstream de Reporting & Audit, que consolida información proveniente de los demás
 Bounded Contexts sin ser propietario de ninguno de sus modelos.
+
+<p class="apa-label">Tabla 34</p>
+<p class="apa-title">Scenario 4: Building the compliance report for a regulatory audit</p>
 
 | #  | Mensaje                        | Tipo  | Emisor                                | Receptor                              |
 |----|--------------------------------|-------|---------------------------------------|---------------------------------------|
@@ -1513,12 +2095,21 @@ Bounded Contexts sin ser propietario de ninguno de sus modelos.
 Todas las interacciones de este escenario son queries: Reporting & Audit únicamente lee información y la traduce a
 indicadores y evidencia de auditoría, lo que confirma su clasificación como contexto de soporte analítico.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 111</p>
+<p class="apa-title">Domain Message Flow - Building the compliance report for a regulatory audit</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/domain-message-flows/domain-message-flow-4.png" alt="Domain Message Flow - Building the compliance report for a regulatory audit" width="100%"></p>
+
+</div>
 
 ##### Scenario 5: Receiving a raw material lot and raising a low-stock alert
 
 Este escenario muestra la recepción de un lote de materia prima, la validación del estado de la suscripción y la
 generación automática de una alerta cuando el stock cae por debajo del mínimo definido.
+
+<p class="apa-label">Tabla 35</p>
+<p class="apa-title">Scenario 5: Receiving a raw material lot and raising a low-stock alert</p>
 
 | # | Mensaje                     | Tipo    | Emisor                                | Receptor                              |
 |---|-----------------------------|---------|---------------------------------------|---------------------------------------|
@@ -1535,12 +2126,21 @@ generación automática de una alerta cuando el stock cae por debajo del mínimo
 La cuarentena o liberación de un lote de materia prima permanece dentro de Inventory Management, mientras que el ciclo
 de vida de la alerta generada es responsabilidad exclusiva de Compliance & Alerting.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 112</p>
+<p class="apa-title">Domain Message Flow - Receiving a raw material lot and raising a low-stock alert</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/domain-message-flows/domain-message-flow-5.png" alt="Domain Message Flow - Receiving a raw material lot and raising a low-stock alert" width="100%"></p>
+
+</div>
 
 ##### Scenario 6: Equipment maintenance and calibration expiry
 
 Este escenario describe el registro del mantenimiento de un equipo y la alerta generada cuando su calibración vence, así
 como el uso de esa información por parte de la fabricación y la auditoría.
+
+<p class="apa-label">Tabla 36</p>
+<p class="apa-title">Scenario 6: Equipment maintenance and calibration expiry</p>
 
 | # | Mensaje                              | Tipo    | Emisor                                | Receptor                              |
 |---|--------------------------------------|---------|---------------------------------------|---------------------------------------|
@@ -1557,7 +2157,13 @@ como el uso de esa información por parte de la fabricación y la auditoría.
 Equipment Management conserva la autoridad sobre el estado y la calibración de los equipos; tanto Product Batch
 Management como Reporting & Audit consumen esa información mediante queries explícitas, sin replicar el modelo.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 113</p>
+<p class="apa-title">Domain Message Flow - Equipment maintenance and calibration expiry</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/domain-message-flows/domain-message-flow-6.png" alt="Domain Message Flow - Equipment maintenance and calibration expiry" width="100%"></p>
+
+</div>
 
 El modelado de estos seis escenarios permitió verificar que los Bounded Contexts definidos son suficientes para resolver
 los casos de negocio de QualiTrack y que las colaboraciones entre ellos pueden expresarse mediante contratos explícitos.
@@ -1603,7 +2209,13 @@ trazabilidad.
 Cada `ProductBatch` puede relacionarse con las materias primas, equipos, laboratorio y personal involucrado durante el
 proceso de fabricación, manteniendo separadas las responsabilidades pertenecientes a dichos dominios.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 114</p>
+<p class="apa-title">Bounded Context Canvas - Product Batch Management</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/bounded-context-canvases/bc-product-batch-management.png" alt="Bounded Context Canvas - Product Batch Management" width="100%"></p>
+
+</div>
 
 ##### Tracking & Telemetry Context - Canvas
 
@@ -1613,7 +2225,13 @@ actuaciones asociadas a los dispositivos IoT.
 Este contexto representa el estado físico observado dentro de los ambientes mediante conceptos como `Measurement`,
 `Environmental Profile`, estados `NORMAL`, `WARNING` o `CRITICAL` y `ActuationEvent`.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 115</p>
+<p class="apa-title">Bounded Context Canvas - Tracking & Telemetry</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/bounded-context-canvases/bc-tracking-telemetry.png" alt="Bounded Context Canvas - Tracking & Telemetry" width="100%"></p>
+
+</div>
 
 ##### Compliance & Alerting Context - Canvas
 
@@ -1625,7 +2243,13 @@ El contexto transforma información proveniente de otros dominios en conceptos p
 De esta manera se mantiene separada la detección física de una condición respecto de su evaluación, seguimiento y
 resolución.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 116</p>
+<p class="apa-title">Bounded Context Canvas - Compliance & Alerting</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/bounded-context-canvases/bc-compliance-alerting.png" alt="Bounded Context Canvas - Compliance & Alerting" width="100%"></p>
+
+</div>
 
 ##### Inventory Management Context - Canvas
 
@@ -1635,7 +2259,13 @@ asociados con los lotes de materia prima.
 Este contexto constituye la fuente de verdad respecto a la disponibilidad y estado de los materiales utilizados durante
 los procesos de fabricación.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 117</p>
+<p class="apa-title">Bounded Context Canvas - Inventory Management</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/bounded-context-canvases/bc-inventory-management.png" alt="Bounded Context Canvas - Inventory Management" width="100%"></p>
+
+</div>
 
 ##### Laboratory Management Context - Canvas
 
@@ -1645,7 +2275,13 @@ organización mediante conceptos como `Laboratory Membership`.
 Este contexto proporciona la estructura organizacional utilizada como referencia por otros dominios sin transferirles la
 responsabilidad de administrar laboratorios y ambientes.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 118</p>
+<p class="apa-title">Bounded Context Canvas - Laboratory Management</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/bounded-context-canvases/bc-laboratory-management.png" alt="Bounded Context Canvas - Laboratory Management" width="100%"></p>
+
+</div>
 
 ##### Equipment Management Context - Canvas
 
@@ -1655,7 +2291,13 @@ incluyendo su identidad, ubicación y estado operativo.
 Otros Bounded Contexts utilizan referencias de los equipos cuando requieren relacionarlos con procesos de telemetría,
 fabricación o reporting, sin asumir la responsabilidad de administrar dichos activos.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 119</p>
+<p class="apa-title">Bounded Context Canvas - Equipment Management</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/bounded-context-canvases/bc-equipment-management.png" alt="Bounded Context Canvas - Equipment Management" width="100%"></p>
+
+</div>
 
 ##### Payments & Subscriptions Context - Canvas
 
@@ -1665,7 +2307,13 @@ entre los usuarios u organizaciones y QualiTrack.
 Este contexto mantiene separadas las reglas comerciales de las responsabilidades operativas del laboratorio y actúa como
 fuente de verdad respecto al estado de las suscripciones.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 120</p>
+<p class="apa-title">Bounded Context Canvas - Payments & Subscriptions</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/bounded-context-canvases/bc-payments-subscriptions.png" alt="Bounded Context Canvas - Payments & Subscriptions" width="100%"></p>
+
+</div>
 
 ##### Reporting & Audit Context - Canvas
 
@@ -1676,7 +2324,13 @@ Consume información proveniente de distintos Bounded Contexts y la transforma e
 `Audit Record`, `Traceability View`, `KPI` y `Environmental Metrics`, sin convertirse en una segunda fuente de verdad de
 los datos operativos.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 121</p>
+<p class="apa-title">Bounded Context Canvas - Reporting & Audit</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/bounded-context-canvases/bc-reporting-audit.png" alt="Bounded Context Canvas - Reporting & Audit" width="100%"></p>
+
+</div>
 
 ##### Identity & Access Management (IAM) Context - Canvas
 
@@ -1688,13 +2342,22 @@ respecto de los modelos específicos utilizados por los demás dominios.
 Otros Bounded Contexts utilizan únicamente referencias como `UserId` para identificar usuarios sin incorporar
 directamente las entidades internas de IAM.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 122</p>
+<p class="apa-title">Bounded Context Canvas - Identity & Access Management</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/bounded-context-canvases/bc-iam.png" alt="Bounded Context Canvas - Identity & Access Management" width="100%"></p>
+
+</div>
 
 ##### Profile Management Context - Canvas
 
 Profile Management administra los datos personales que cada persona mantiene sobre sí misma en QualiTrack, separados de
 la cuenta de acceso que conserva Identity & Access Management. Otros contextos lo consultan para mostrar el nombre de
 las personas, sin incorporar su modelo.
+
+<p class="apa-label">Tabla 37</p>
+<p class="apa-title">Bounded Context Canvas de Profile Management</p>
 
 | Elemento                     | Descripción                                                                                                                                                                                                                                                                |
 |------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

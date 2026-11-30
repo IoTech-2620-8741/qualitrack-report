@@ -66,6 +66,8 @@
     **Definición:** Valor que debe considerarse al interpretar la lectura obtenida de un instrumento de medición cuando
     su calibración determina la necesidad de realizar un ajuste sobre el valor observado.
 
+<div style="page-break-after: always;"></div>
+
 14. **Environmental Deviation** (Desviación Ambiental)
 
     **Definición:** Situación en la que una variable ambiental se encuentra fuera del rango o de los parámetros
