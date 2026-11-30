@@ -124,7 +124,7 @@ obtuvieron la certificación correspondiente en dicha evaluación **(DIGEMID, 20
 Un caso de mayor impacto sobre el mercado peruano se produjo en 2025, cuando el Ministerio de Salud identificó 239
 productos farmacéuticos cuyos laboratorios fabricantes no habían aprobado las inspecciones de Buenas Prácticas de
 Manufactura realizadas por DIGEMID. Como consecuencia de la revisión, se dispuso inicialmente la suspensión del registro
-sanitario de 57 productos y se anunció el retiro del registro de un segundo grupo de 50 productos **(Andina, 2025)**.
+sanitario de 57 productos y se anunció el retiro del registro de un segundo grupo de 50 productos **(Andina, 2025; Gestión, 2025)**.
 
 Si bien estos resultados no significan que los incumplimientos hayan sido causados específicamente por fallas en el
 monitoreo de temperatura, humedad u otras variables, permiten evidenciar las consecuencias que pueden alcanzar las

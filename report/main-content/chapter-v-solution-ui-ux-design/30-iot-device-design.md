@@ -7,7 +7,7 @@ luz), de ejecutar acciones automáticas sobre los contenedores (ventilación y a
 accesos mediante RFID. La solución está compuesta por dos nodos con ESP32 (**Monitor de Ambiente** y **Monitor de
 Contenedor**) y un **Edge**, una Raspberry Pi 4 que recibe los datos de los nodos y los reenvía a la nube.
 
-Para el diseño metodológico se adopta el enfoque de los 12 pasos propuesto por Balestrieri et al. (2021), aplicado **al
+Para el diseño metodológico se adopta el enfoque de los 12 pasos propuesto por Balestrieri et al. (2018), aplicado **al
 conjunto de la solución IoT**. Las decisiones se relacionan con la arquitectura de información (estados `NORMAL`,
 `WARNING` y `CRITICAL`, perfil ambiental, alertas por incidente y estado de conexión *Requiere revisión*) y con la guía
 de estilos para las interfaces físicas de los dispositivos IoT (colores, patrones de LED, sonidos y pantalla OLED).
