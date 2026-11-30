@@ -221,3 +221,17 @@ Franco actualizó en la sección Validation Interviews los resúmenes de las ent
 **Adrian Alonso Quiroz Caceres**
 
 Adrian numeró y tituló en formato APA las figuras y tablas de todo el informe, con un script que mantiene su numeración en orden, reformateó la lista de referencias y las citas de DIGEMID, y evitó que las figuras y tablas del Capítulo II se corten entre páginas.
+
+A continuación se presenta el gráfico de colaboración que representa la cantidad de commits realizados por cada miembro del equipo en el repositorio del informe durante las semanas del 15 al 30 de noviembre de 2026, el cual abarca el desarrollo de la entrega TB2.
+
+<p align="center"><img src="../assets/img/front-matter/commits-insights-tb2.jpg" alt="Commits TB2 - Contributors del repositorio" width="89%"></p>
+
+*Figura: Contribuciones por miembro del equipo IoTech durante el TB2.*
+
+**Ramificación del proyecto usando GitFlow:**
+
+El siguiente gráfico muestra la ramificación del repositorio durante la fase TB2. Se observan las ramas de feature que se integran en develop mediante pull requests, entre ellas las del Sprint 3, del formato APA y de las entrevistas de validación, y la rama release/v3.1.0, que se integra en main con el release v3.1.0, evidenciando el flujo GitFlow del equipo.
+
+<p align="center"><img src="../assets/img/front-matter/network-graph-insights-tb2.jpg" alt="Network Graph TB2" width="100%"></p>
+
+*Figura: Network Graph del repositorio qualitrack-report durante el TB2.*
