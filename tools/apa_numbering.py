@@ -18,13 +18,14 @@ import os
 import re
 
 REPORT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'report')
-LABEL = re.compile(r'(<p class="apa-label">)(Figura|Tabla) \d+(</p>)')
+LABEL = re.compile(r'(<p class="apa-label"[^>]*>)(Figura|Tabla) \d+(</p>)')
 
 
 def report_files():
     main = sorted(glob.glob(os.path.join(REPORT, 'main-content', '*', '*.md')))
     end = sorted(glob.glob(os.path.join(REPORT, 'end-of-report', '*.md')))
-    return main + end
+    annexes = sorted(glob.glob(os.path.join(REPORT, 'annexes', '*.md')))
+    return main + end + annexes
 
 
 def main():
