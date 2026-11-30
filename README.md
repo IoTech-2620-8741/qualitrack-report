@@ -18,7 +18,7 @@ Authors:
 
 
 Date: November 30th, 2026
-Version: 3.1.0
+Version: 3.2.0
 
 ## QualiTrack
 
