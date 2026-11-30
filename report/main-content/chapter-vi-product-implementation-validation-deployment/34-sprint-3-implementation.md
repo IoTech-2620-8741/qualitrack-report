@@ -361,12 +361,12 @@ En total el sprint comprende 86 tareas y 460 horas estimadas. Al cierre del spri
 En este sprint el equipo completó las funciones de los dispositivos y las conectó de punta a punta: el Monitor de Ambiente mide la luz de la sala y activa una alarma de intrusión, el Monitor de Contenedor abre su cerradura solo con una tarjeta RFID autorizada, el Edge Service se vincula con su Edge Gateway y registra sus nodos desde un dashboard servido por HTTPS, y el Cloud REST API, la Web Application y la Mobile Application muestran la luminosidad de los ambientes, el estado de las cerraduras y la recurrencia de las alertas.
 
 - **Web Application (v2.6.0 a v2.10.1):** se agregaron la creación de lotes desde la lista y la confirmación de su liberación con el nombre del lote, las sugerencias de variables monitoreadas en el formulario de parámetros BPM, los umbrales de monitoreo en el detalle de cada dispositivo IoT, la configuración y el historial de la luminosidad del ambiente, el estado abierto o cerrado de la cerradura de cada contenedor y el detalle del personal con su perfil y su actividad. También se reorganizaron las tarjetas del monitoreo sin espacios vacíos, se corrigieron los hallazgos de una prueba de punta a punta (recurrencia de alertas, regeneración de la API key del Edge Gateway, uso de dispositivos IoT del plan y perfil vacío) y los textos de la API key pasaron a indicar el dashboard del Edge.
-- **Cloud REST API (v2.1.0 a v2.2.0):** el dispositivo ambiental puede enviar su luminosidad y el perfil del ambiente la evalúa; el registro de auditoría de un lote lista los consumos de materia prima; una alerta abierta que vuelve a desviarse después de normalizarse se registra como recurrente y se notifica otra vez; la API key de un Edge Gateway se puede regenerar y un Gateway que no puede conectarse recibe el motivo; el registro de dispositivos IoT respeta el límite del plan activo; y un perfil ambiental sin umbrales se rechaza.
+- **Cloud REST API (v2.1.0 a v2.2.1):** el dispositivo ambiental puede enviar su luminosidad y el perfil del ambiente la evalúa; el registro de auditoría de un lote lista los consumos de materia prima; una alerta abierta que vuelve a desviarse después de normalizarse se registra como recurrente y se notifica otra vez; la API key de un Edge Gateway se puede regenerar y un Gateway que no puede conectarse recibe el motivo; el registro de dispositivos IoT respeta el límite del plan activo; y un perfil ambiental sin umbrales se rechaza. La versión 2.2.1 deja de crear restricciones CHECK sobre las columnas de los enums, que rechazaban los eventos de recurrencia de las alertas.
 - **Mobile Application (v1.1.0 y v1.2.0):** se reorganizó la sección de telemetría con interruptores y tarjetas de lectura, se agregaron el filtro de alertas por variable (incluida la luminosidad), el aviso de recurrencia y la última desviación de una alerta, la recuperación de contraseña desde el inicio de sesión y un botón con etiqueta para abrir los filtros, y se unificaron con QualiTrack Web los nombres de los estados y acciones de las alertas, las unidades y los tipos de equipo, junto con el nuevo ícono de la aplicación.
 - **Edge API (v1.1.0 a v2.0.0):** el documento OpenAPI se genera con flask-openapi3 y se publica con Swagger UI y otros visores; el Edge acepta la luminosidad del dispositivo ambiental y registra el motivo con el que Cloud rechaza al Gateway. En la versión 2.0.0 se agregó el dashboard para los técnicos de la estación, servido por HTTPS con Caddy, desde el que se vincula el Edge con su Edge Gateway, se registran los nodos que Cloud le asigna y se desvincula el Edge, que además se desvincula solo cuando Cloud rechaza su API key (ADR-0019 a ADR-0021).
-- **Embedded Applications:** los dos nodos pasaron a la versión 1.3.0 del Modest IoT Nano Framework. El Monitor de Ambiente (v1.1.0 y v1.2.0) corrigió las fallas del sensor de calidad de aire, agregó el sensor de luz BH1750, que solo arma la vigilancia de movimiento con la sala a oscuras, y la alarma de intrusión con una sirena y el LED rojo parpadeando, y lee completa la configuración que entrega el Edge. El Monitor de Contenedor (v1.1.0 a v1.2.1) se simula en Wokwi con el lector RFID y el servo, abre y cierra la cerradura con una tarjeta autorizada e indica el acceso concedido o denegado, y enciende el ventilador cuando la temperatura pasa a advertencia o a crítica, primero por PWM con un servo indicador de su velocidad y desde la versión 1.2.0 con el actuador de relé del framework, como en su ejemplo SmartFactoryAlarm.
+- **Embedded Applications:** los dos nodos pasaron a la versión 1.3.0 del Modest IoT Nano Framework. El Monitor de Ambiente (v1.1.0 y v1.2.0) corrigió las fallas del sensor de calidad de aire, agregó el sensor de luz BH1750, que solo arma la vigilancia de movimiento con la sala a oscuras, y la alarma de intrusión con una sirena y el LED rojo parpadeando, y lee completa la configuración que entrega el Edge. El Monitor de Contenedor (v1.1.0 a v1.2.2) se simula en Wokwi con el lector RFID y el servo, abre y cierra la cerradura con una tarjeta autorizada e indica el acceso concedido o denegado, y enciende el ventilador cuando la temperatura pasa a advertencia o a crítica, primero por PWM con un servo indicador de su velocidad y desde la versión 1.2.0 con el actuador de relé del framework, como en su ejemplo SmartFactoryAlarm; la versión 1.2.2 ajusta la pantalla OLED a las franjas de color del panel y muestra completo el identificador del contenedor.
 
-La Landing Page no tuvo cambios en este periodo: sigue publicada la versión 2.0.0 del cierre del Sprint 2. Las siguientes tablas presentan los 272 commits realizados en los repositorios de la organización desde el inicio del Sprint 3 (16 de noviembre de 2026) hasta el 29 de noviembre de 2026, ordenados por fecha, junto con la rama en la que se realizaron: 69 de la Web Application, 18 del Cloud REST API, 43 de la Mobile Application, 71 del Edge API, 29 de la Embedded Application del Monitor de Ambiente y 42 de la Embedded Application del Monitor de Contenedor.
+La Landing Page no tuvo cambios en este periodo: sigue publicada la versión 2.0.0 del cierre del Sprint 2. Las siguientes tablas presentan los 279 commits realizados en los repositorios de la organización desde el inicio del Sprint 3 (16 de noviembre de 2026) hasta su cierre (30 de noviembre de 2026), ordenados por fecha, junto con la rama en la que se realizaron: 69 de la Web Application, 21 del Cloud REST API, 43 de la Mobile Application, 71 del Edge API, 29 de la Embedded Application del Monitor de Ambiente y 46 de la Embedded Application del Monitor de Contenedor.
 
 **Web Application** ([IoTech-2620-8741/qualitrack-web-app](https://github.com/IoTech-2620-8741/qualitrack-web-app))
 
@@ -1100,6 +1100,30 @@ La Landing Page no tuvo cambios en este periodo: sigue publicada la versión 2.0
 <td style="padding: 4px 5px; overflow-wrap: break-word;">chore​(release): prepare v2.2.0</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">—</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">28/11/2026</td>
+</tr>
+<tr>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Io​Tech-2620-8741/​qualitrack-platform</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">fix/​enum-check-constraints</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">53ca69f</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">fix​(shared): create no CHECK constraint on the values of enum columns</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Hibernate wrote every enum column with CHECK (column IN (...)), or BETWEEN 0 AND n for an ordinal, and ddl-auto never updates them. The platform 2.2.0 added DEVIATION_​ALERT_​RECURRED and…</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">30/11/2026</td>
+</tr>
+<tr>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Io​Tech-2620-8741/​qualitrack-platform</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">fix/​enum-check-constraints</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">d6ec387</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">docs​(changelog): record the enum CHECK constraints fix (#52)</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">—</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">30/11/2026</td>
+</tr>
+<tr>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Io​Tech-2620-8741/​qualitrack-platform</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">release/​v2.2.1</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">660ef9b</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">chore​(release): prepare v2.2.1</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">—</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">30/11/2026</td>
 </tr>
 </tbody>
 </table>
@@ -2661,6 +2685,38 @@ La Landing Page no tuvo cambios en este periodo: sigue publicada la versión 2.0
 <td style="padding: 4px 5px; overflow-wrap: break-word;">—</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">28/11/2026</td>
 </tr>
+<tr>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Io​Tech-2620-8741/​qualitrack-embedded-container-monitor</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">feature/​fix-oled-color-layout</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">55c80c5</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">fix​(oled): fit the layout to the SSD1306 panel</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">The top 16 rows of the panel are yellow and the rest blue, so the TEMP line, drawn from row 13, was split between both colors. The header and its separator now stay in rows 0-15 and the data lines…</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">30/11/2026</td>
+</tr>
+<tr>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Io​Tech-2620-8741/​qualitrack-embedded-container-monitor</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">fix/​oled-readability</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">9290380</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">fix​(oled): keep the whole container id and drop the lux unit</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">The header cut the identifier at 13 characters, so ESP32-CTN-MPA1 showed as ESP32-CTN-MPA. It is now shown whole, and the overall state is shortened to WARN or CRIT only when both do not fit in the…</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">30/11/2026</td>
+</tr>
+<tr>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Io​Tech-2620-8741/​qualitrack-embedded-container-monitor</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">fix/​oled-readability</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">d9f07f1</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">docs​(changelog): record the screen fixes of #20 and #21</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">—</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">30/11/2026</td>
+</tr>
+<tr>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Io​Tech-2620-8741/​qualitrack-embedded-container-monitor</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">release/​v1.2.2</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">51adc6c</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">docs​(changelog): release 1.2.2</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">—</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">30/11/2026</td>
+</tr>
 </tbody>
 </table>
 
@@ -2687,9 +2743,9 @@ En el Sprint 3 las suites de pruebas automatizadas crecieron con las funciones d
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Cloud REST API</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;"><a href="https://github.com/IoTech-2620-8741/qualitrack-platform/tree/develop/src/test/java/com/iotech/qualitrack/platform">qualitrack-platform</a></td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">JUnit 5, Spring Boot Test, MockMvc</td>
-<td style="padding: 4px 5px; overflow-wrap: break-word;">46 archivos</td>
-<td style="padding: 4px 5px; overflow-wrap: break-word;">236</td>
-<td style="padding: 4px 5px; overflow-wrap: break-word;">7</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">48 archivos</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">238</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">9</td>
 </tr>
 <tr>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Web Application</td>
@@ -2726,7 +2782,7 @@ En el Sprint 3 las suites de pruebas automatizadas crecieron con las funciones d
 </tbody>
 </table>
 
-Las pruebas nuevas del Cloud REST API verifican con MockMvc y una base de datos de prueba la luminosidad del dispositivo ambiental, la regeneración de la API key de un Edge Gateway, el rechazo con motivo de un Gateway que no puede conectarse, el límite de dispositivos IoT del plan y la recurrencia de las alertas. En el Edge API la mayor parte de las pruebas nuevas cubren el dashboard: la vinculación con Cloud simulado, las sesiones, la protección contra peticiones de otros sitios y el registro de nodos. En la Web Application y la Mobile Application verifican las nuevas vistas y estados, y las correcciones de usabilidad de las evaluaciones heurísticas del AV2. En la Embedded Application del Monitor de Ambiente se agregaron dos suites, LightSensor e IntrusionAlarm, que compilan el sketch real con los fakes del framework y verifican el sensor de luz y la alarma de intrusión sin el ESP32.
+Las pruebas nuevas del Cloud REST API verifican con MockMvc y una base de datos de prueba la luminosidad del dispositivo ambiental, la regeneración de la API key de un Edge Gateway, el rechazo con motivo de un Gateway que no puede conectarse, el límite de dispositivos IoT del plan y la recurrencia de las alertas, y desde la versión 2.2.1 que las columnas de los enums no tengan restricciones CHECK que rechacen sus valores nuevos. En el Edge API la mayor parte de las pruebas nuevas cubren el dashboard: la vinculación con Cloud simulado, las sesiones, la protección contra peticiones de otros sitios y el registro de nodos. En la Web Application y la Mobile Application verifican las nuevas vistas y estados, y las correcciones de usabilidad de las evaluaciones heurísticas del AV2. En la Embedded Application del Monitor de Ambiente se agregaron dos suites, LightSensor e IntrusionAlarm, que compilan el sketch real con los fakes del framework y verifican el sensor de luz y la alarma de intrusión sin el ESP32.
 
 La Embedded Application del Monitor de Contenedor todavía no tiene pruebas automatizadas: cada cambio del sprint se verificó compilando el sketch con arduino-cli y ejecutándolo en la simulación de Wokwi con el lector RFID, el servo y el ventilador.
 
@@ -2773,6 +2829,13 @@ La Embedded Application del Monitor de Contenedor todavía no tiene pruebas auto
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Tracking &amp; Telemetry</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">the environmental device reports luminosity (1)</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">TS103</td>
+</tr>
+<tr>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Enum​Columns​Schema​Tests</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Integración</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Shared</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">enum columns have no check constraint; the enum columns still store their names (2)</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">TS105</td>
 </tr>
 </tbody>
 </table>
@@ -3098,7 +3161,7 @@ La Embedded Application del Monitor de Contenedor todavía no tiene pruebas auto
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra el workflow CI de la versión 1.2.0 en develop, con el job de pruebas en el host (5 suites y 45 pruebas aprobadas) y la compilación del sketch para el ESP32 DevKit v1, ambos aprobados.</p>
 
-Commits relacionados con las pruebas en este sprint (112):
+Commits relacionados con las pruebas en este sprint (113):
 
 **qualitrack-platform**
 
@@ -3180,6 +3243,14 @@ Commits relacionados con las pruebas en este sprint (112):
 <td style="padding: 4px 5px; overflow-wrap: break-word;">fix​(tracking): refuse a profile without thresholds</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Saving an empty set of thresholds created a profile version with none: the devices ignore it and keep applying the previous one, while the cloud evaluated nothing. The thresholds of an environment or…</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">28/11/2026</td>
+</tr>
+<tr>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Io​Tech-2620-8741/​qualitrack-platform</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">fix/​enum-check-constraints</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">53ca69f</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">fix​(shared): create no CHECK constraint on the values of enum columns</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Hibernate wrote every enum column with CHECK (column IN (...)), or BETWEEN 0 AND n for an ordinal, and ddl-auto never updates them. The platform 2.2.0 added DEVIATION_​ALERT_​RECURRED and…</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">30/11/2026</td>
 </tr>
 </tbody>
 </table>
@@ -4215,7 +4286,7 @@ La revisión del sprint verificó estos flujos en un entorno local con los datos
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
-En el Sprint 3 la documentación de los servicios acompañó las funciones del sprint. El Cloud REST API, en su versión 2.2.0, documenta en Swagger UI 134 operaciones: una nueva, la regeneración de la API key de un Edge Gateway, y ocho que cambiaron para la luminosidad del ambiente, la recurrencia de las alertas, el límite de dispositivos IoT del plan y el motivo con el que se rechaza a un Edge Gateway. El Edge API pasó a generar su documento OpenAPI con flask-openapi3 (luolingchun, s.f.) en la TS110: sus siete operaciones se publican con Swagger UI, ReDoc y otros visores en `/openapi/` de cada estación, con sus modelos, ejemplos y respuestas de error; antes solo se describían en el README. El dashboard del Edge (`/dashboard/`) son páginas HTML para los técnicos y no forma parte del contrato con los nodos, por lo que se documenta en el README y en los ADR-0019 a ADR-0021.
+En el Sprint 3 la documentación de los servicios acompañó las funciones del sprint. El Cloud REST API, en su versión 2.2.1, documenta en Swagger UI 134 operaciones: una nueva, la regeneración de la API key de un Edge Gateway, y ocho que cambiaron para la luminosidad del ambiente, la recurrencia de las alertas, el límite de dispositivos IoT del plan y el motivo con el que se rechaza a un Edge Gateway. El Edge API pasó a generar su documento OpenAPI con flask-openapi3 (luolingchun, s.f.) en la TS110: sus siete operaciones se publican con Swagger UI, ReDoc y otros visores en `/openapi/` de cada estación, con sus modelos, ejemplos y respuestas de error; antes solo se describían en el README. El dashboard del Edge (`/dashboard/`) son páginas HTML para los técnicos y no forma parte del contrato con los nodos, por lo que se documenta en el README y en los ADR-0019 a ADR-0021.
 
 - **Documentación desplegada del Cloud REST API (Swagger UI):** [QualiTrack Swagger Documentation](https://iotech-qualitrack-api.wonderfulocean-c1f38f8b.chilecentral.azurecontainerapps.io/swagger-ui/index.html)
 - **Especificación OpenAPI del Cloud REST API:** `/v3/api-docs` del mismo servidor
@@ -4429,7 +4500,7 @@ Las siguientes tablas presentan las operaciones del Cloud REST API que se agrega
 
 <p class="apa-note"><em>Nota.</em> Esta vista evidencia el cuerpo de la solicitud con la calidad de aire, la luminosidad y el movimiento del nodo, generado por flask-openapi3 a partir de los modelos del Edge.</p>
 
-Commits relacionados con la documentación de los servicios en este sprint (36):
+Commits relacionados con la documentación de los servicios en este sprint (37):
 
 **qualitrack-platform**
 
@@ -4479,6 +4550,14 @@ Commits relacionados con la documentación de los servicios en este sprint (36):
 <td style="padding: 4px 5px; overflow-wrap: break-word;">docs​(changelog): record the fixes of the end-to-end test (#49)</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">—</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">28/11/2026</td>
+</tr>
+<tr>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Io​Tech-2620-8741/​qualitrack-platform</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">fix/​enum-check-constraints</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">d6ec387</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">docs​(changelog): record the enum CHECK constraints fix (#52)</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">—</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">30/11/2026</td>
 </tr>
 </tbody>
 </table>
@@ -4790,9 +4869,9 @@ En el Sprint 3 cada producto siguió publicándose de forma automática al integ
 </tr>
 <tr>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Cloud REST API</td>
-<td style="padding: 4px 5px; overflow-wrap: break-word;">v2.2.0</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">v2.2.1</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Azure Container Apps y Azure Database for MySQL</td>
-<td style="padding: 4px 5px; overflow-wrap: break-word;">Workflow <code>Deploy to Azure Container Apps</code> al integrar en <code>main</code> (v2.1.0 a v2.2.0)</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">Workflow <code>Deploy to Azure Container Apps</code> al integrar en <code>main</code> (v2.1.0 a v2.2.1)</td>
 </tr>
 <tr>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Edge Service</td>
@@ -4814,14 +4893,14 @@ En el Sprint 3 cada producto siguió publicándose de forma automática al integ
 </tr>
 <tr>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Embedded Application (Container Monitor)</td>
-<td style="padding: 4px 5px; overflow-wrap: break-word;">v1.2.1</td>
+<td style="padding: 4px 5px; overflow-wrap: break-word;">v1.2.2</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">ESP32 DevKit v1 de cada contenedor; simulación en Wokwi</td>
 <td style="padding: 4px 5px; overflow-wrap: break-word;">Carga del sketch con Arduino IDE o arduino-cli; GitHub Release por versión</td>
 </tr>
 </tbody>
 </table>
 
-**Despliegue del Cloud REST API.** El pipeline del Sprint 1 publicó las versiones 2.1.0, 2.1.1 y 2.2.0. Como la base de datos de producción usa `ddl-auto=none`, antes de publicar la versión 2.2.0 se agregó en ella la columna `deviation_alerts.last_recorded_value`, que guarda el valor de la última desviación de una alerta, con un script que se ejecuta una sola vez y comprueba su resultado.
+**Despliegue del Cloud REST API.** El pipeline del Sprint 1 publicó las versiones 2.1.0, 2.1.1, 2.2.0 y 2.2.1. Como la base de datos de producción usa `ddl-auto=none`, sus cambios se aplicaron con scripts que se ejecutan una sola vez y comprueban su resultado: antes de la versión 2.2.0 se agregó la columna `deviation_alerts.last_recorded_value`, que guarda el valor de la última desviación de una alerta, y antes de la 2.2.1 se eliminaron las restricciones CHECK que Hibernate había creado sobre las columnas de los enums, que rechazaban los eventos de recurrencia de las alertas.
 
 <p class="apa-label">Figura 546</p>
 <p class="apa-title">Workflow de despliegue del Cloud REST API en GitHub Actions</p>
@@ -4830,7 +4909,7 @@ En el Sprint 3 cada producto siguió publicándose de forma automática al integ
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-backend-azure.jpg" alt="Despliegue del Cloud REST API en Azure" width="100%">
 </div>
 
-<p class="apa-note"><em>Nota.</em> Esta evidencia muestra la ejecución que publicó la versión 2.2.0 en Azure Container Apps al integrar su pull request en main, con el resultado Success.</p>
+<p class="apa-note"><em>Nota.</em> Esta evidencia muestra la ejecución que publicó la versión 2.2.1 en Azure Container Apps al integrar su pull request en main, con el resultado Success.</p>
 
 **Despliegue de la Web Application.** Cada versión integrada en `main` se compila con `npm ci && npm run build` y se publica en el sitio `qualitrack-iotech` de Firebase Hosting. En este sprint se publicaron las versiones 2.6.0 a 2.10.1.
 
@@ -4888,7 +4967,7 @@ Una estación que actualiza desde la versión 1.x copia antes los valores de `CL
 2. Copiar `secrets.example.h` como `secrets.h` (ignorado por Git) con la red Wi-Fi, la URL del Edge, el identificador del nodo y la API key que el dashboard del Edge le entregó al registrarlo; en el Monitor de Contenedor, también las etiquetas RFID del personal autorizado.
 3. Compilar y cargar el sketch, y comprobar en el monitor serie que el Edge acepta el nodo y que aplica la versión vigente de su perfil.
 
-En este sprint se publicaron las versiones 1.1.0 y 1.2.0 del Monitor de Ambiente, con el sensor de luz y la alarma de intrusión, y las versiones 1.1.0, 1.2.0 y 1.2.1 del Monitor de Contenedor, con la cerradura RFID y el ventilador por relé; los proyectos de Wokwi se actualizaron con cada versión.
+En este sprint se publicaron las versiones 1.1.0 y 1.2.0 del Monitor de Ambiente, con el sensor de luz y la alarma de intrusión, y las versiones 1.1.0, 1.2.0, 1.2.1 y 1.2.2 del Monitor de Contenedor, con la cerradura RFID, el ventilador por relé y los ajustes de su pantalla OLED; los proyectos de Wokwi se actualizaron con cada versión.
 
 <p class="apa-label">Figura 551</p>
 <p class="apa-title">GitHub Release de la versión 1.2.0 de la Embedded Application del Monitor de Ambiente</p>
@@ -4900,13 +4979,13 @@ En este sprint se publicaron las versiones 1.1.0 y 1.2.0 del Monitor de Ambiente
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra la versión que agrega la alarma de intrusión con la sala a oscuras.</p>
 
 <p class="apa-label">Figura 552</p>
-<p class="apa-title">GitHub Release de la versión 1.2.1 de la Embedded Application del Monitor de Contenedor</p>
+<p class="apa-title">GitHub Release de la versión 1.2.2 de la Embedded Application del Monitor de Contenedor</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-container-release.jpg" alt="GitHub Release v1.2.1 del Monitor de Contenedor" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/deployment-evidence/deploy-container-release.jpg" alt="GitHub Release v1.2.2 del Monitor de Contenedor" width="100%">
 </div>
 
-<p class="apa-note"><em>Nota.</em> Esta evidencia muestra la última versión publicada del firmware, con la cerradura RFID y el ventilador por relé.</p>
+<p class="apa-note"><em>Nota.</em> Esta evidencia muestra la última versión publicada del firmware, con la cerradura RFID, el ventilador por relé y la pantalla OLED ajustada a las franjas de color del panel.</p>
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint
 
