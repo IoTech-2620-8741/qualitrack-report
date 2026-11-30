@@ -185,6 +185,8 @@ En las tres rutas del Edge Gateway, un dispositivo que el Gateway no atiende se 
 - `EnvironmentalProfileUpdatedEventHandler`: publica el cambio de perfil para que Reporting & Audit registre quién
   cambió la configuración.
 
+<div style="page-break-after: always;"></div>
+
 **ACL**
 
 - `TrackingExternalEquipmentService`: consulta Equipment Management para validar la identidad, el tipo y la ubicación
@@ -215,6 +217,8 @@ Compliance & Alerting. Compliance & Alerting y Reporting & Audit leen sus lectur
 
 Se utiliza la vista de Structurizr **`Components-Tracking`**, definida sobre el container `Cloud REST API`.
 
+<div style="page-break-after: always;"></div>
+
 <p class="apa-label">Figura 131</p>
 <p class="apa-title">Tracking & Telemetry Component Diagram</p>
 
@@ -231,15 +235,21 @@ El diagrama de clases muestra `EnvironmentalProfile` como Aggregate Root con sus
 `ActuationRule`, las entidades `Measurement` y `ActuationEvent`, los Value Objects y enumeraciones del contexto, entre
 ellos `MonitoredDevice`, y sus Commands, Queries, eventos e interfaces de repositorio.
 
+<div style="page-break-after: always;"></div>
+
 <p class="apa-label">Figura 132</p>
 <p class="apa-title">Tracking & Telemetry Domain Layer Class Diagram (1/2)</p>
 
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/class-diagrams/tracking-domain-layer-class-diagram-1.png" alt="Tracking & Telemetry Domain Layer Class Diagram (1/2)" width="100%"></p>
 
+<div style="page-break-after: always;"></div>
+
 <p class="apa-label">Figura 133</p>
 <p class="apa-title">Tracking & Telemetry Domain Layer Class Diagram (2/2)</p>
 
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/class-diagrams/tracking-domain-layer-class-diagram-2.png" alt="Tracking & Telemetry Domain Layer Class Diagram (2/2)" width="100%"></p>
+
+<div style="page-break-after: always;"></div>
 
 ##### 4.2.1.6.2. Bounded Context Database Design Diagram.
 
@@ -449,6 +459,8 @@ Queries, eventos e interfaces de repositorio del contexto.
 
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/class-diagrams/ca-domain-layer-class-diagram-1.png" alt="Compliance & Alerting Domain Layer Class Diagram (1/2)" width="100%"></p>
 
+<div style="page-break-after: always;"></div>
+
 <p class="apa-label">Figura 137</p>
 <p class="apa-title">Compliance & Alerting Domain Layer Class Diagram (2/2)</p>
 
@@ -464,6 +476,8 @@ que la originan.
 <p class="apa-title">Compliance & Alerting Database Design Diagram</p>
 
 <p align="center"><img src="https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/IoTech-2620-8741/qualitrack-platform/main/docs/diagrams/ca/ca-database-diagram.puml&fmt=svg&v=5" alt="Compliance & Alerting Database Design Diagram" width="100%"></p>
+
+<div style="page-break-after: always;"></div>
 
 ### 4.2.3. Bounded Context: Equipment Management
 
@@ -626,6 +640,8 @@ Management. Tracking & Telemetry lo consulta para resolver el ambiente de cada d
 IAM para emitir y validar la API key de cada Edge Gateway, y el Edge REST API para conocer sus dispositivos.
 
 Se utiliza la vista de Structurizr **`Components-Equipment`**, definida sobre el container `Cloud REST API`.
+
+<div style="page-break-after: always;"></div>
 
 <p class="apa-label">Figura 139</p>
 <p class="apa-title">Equipment Management Component Diagram</p>

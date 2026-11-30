@@ -15,6 +15,8 @@ donde se usa el prototipo y las interacciones con el prototipo se basan en los U
 
 Link del video: https://bit.ly/4yGwGTr
 
+<div style="page-break-after: always;"></div>
+
 **Prototipo de la aplicación movil**
 
 <p class="apa-label">Figura 306</p>

@@ -45,8 +45,6 @@ a) **Environmental Monitoring and Control**
   <img src="../../assets/img/main-content/chapter-ii/big-picture-event-storming/enviromental-monitoring-control.png" alt="Flow 1" width="100%">
 </div>
 
-<br>
-
 Este flujo representa las actividades relacionadas con el establecimiento y monitoreo de las condiciones ambientales de
 las áreas. El proceso inicia con la participación del Quality Supervisor, quien identifica el área y establece los
 requerimientos y parámetros ambientales que deben cumplirse. Posteriormente, Maintenance interviene para realizar la
@@ -74,8 +72,6 @@ b) **Environmental Deviation Management**
 <div align="center">
   <img src="../../assets/img/main-content/chapter-ii/big-picture-event-storming/enviromental-deviation-management.png" alt="Flow 2" width="100%">
 </div>
-
-<br>
 
 Este flujo representa el proceso que se desarrolla cuando se identifica una condición ambiental fuera de los parámetros
 establecidos. El proceso inicia cuando el Quality Staff detecta una condición fuera de rango y notifica al Quality
@@ -109,9 +105,6 @@ c) **Product Development and Production**
   <img src="../../assets/img/main-content/chapter-ii/big-picture-event-storming/product-development-and-production.png" alt="Flow 2" width="100%">
 </div>
 
-<br>
-
-
 Este flujo representa las actividades relacionadas con la producción y evaluación de un lote. El proceso inicia con el
 Production Staff, quien comienza la producción, identifica el lote, selecciona las materias primas necesarias y realiza
 su dispensación para posteriormente completar la fabricación.
@@ -139,8 +132,6 @@ d) **Raw Material Management**
   <img src="../../assets/img/main-content/chapter-ii/big-picture-event-storming/raw-material-management.png" alt="Flow 2" width="100%">
 </div>
 
-<br>
-
 Este flujo representa el proceso mediante el cual las materias primas son recibidas, identificadas, verificadas y
 almacenadas antes de ser utilizadas en los procesos de producción. El proceso comienza con la participación del
 Supplier, quien proporciona la documentación asociada a la materia prima. Posteriormente, el área de Receiving recibe
@@ -164,15 +155,12 @@ mientras que Ohmar menciona que el certificado de análisis es necesario para re
 
 e) **Quality Records and Audits**
 
-
 <p class="apa-label">Figura 22</p>
 <p class="apa-title">Flujo de Quality Records and Audits</p>
 
 <div align="center">
   <img src="../../assets/img/main-content/chapter-ii/big-picture-event-storming/quality-records-and-audits.png" alt="Flow 2" width="100%">
 </div>
-
-<br>
 
 Este flujo representa las actividades relacionadas con la generación, revisión y consulta de los registros de calidad,
 así como la atención de solicitudes de información durante una auditoría. El proceso inicia con el Quality Staff, quien
@@ -191,8 +179,6 @@ f) **Incoming Inspection and Acceptance**
 <div align="center">
 <img src="../../assets/img/main-content/chapter-ii/big-picture-event-storming/incoming-inspection-and-acceptance.png" alt="Incoming Inspection and Acceptance" width="100%">
 </div>
-
-<br>
 
 Este flujo representa las actividades de verificación técnica que se realizan sobre un material recibido antes de
 habilitarlo para su uso. A diferencia del flujo de gestión de materias primas, centrado en la recepción documental e
@@ -221,8 +207,6 @@ g) **Product Development and Viability**
 <div align="center">
 <img src="../../assets/img/main-content/chapter-ii/big-picture-event-storming/product-development-and-viability.png" alt="Product Development and Viability" width="100%">
 </div>
-
-<br>
 
 Este flujo representa el proceso que antecede a la fabricación de un lote comercial, desde la solicitud de un nuevo
 producto hasta la confirmación de que dicho producto puede ser trasladado a producción. Complementa al flujo de Product
@@ -254,8 +238,6 @@ h) **Distribution and Supply Monitoring**
 <div align="center">
 <img src="../../assets/img/main-content/chapter-ii/big-picture-event-storming/distribution-and-supply-monitoring.png" alt="Product Development and Viability" width="100%">
 </div>
-
-<br>
 
 Este flujo representa las actividades relacionadas con la distribución de los productos liberados y el seguimiento de
 las condiciones y del suministro asociados a dicha distribución.
