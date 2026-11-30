@@ -50,7 +50,15 @@ Alerting utiliza esta información para iniciar y administrar el ciclo de vida d
 
 La alternativa plantea integrar ambas responsabilidades dentro de un único Bounded Context.
 
-<p align="center"><img src="../../assets/img/main-content/chapter-iv/context-mapping/candidate-context-map-1.png" alt="Candidate Context Map 1 - Tracking & Telemetry and Compliance & Alerting" width="100%"></p>
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 123</p>
+<p class="apa-title">Candidate Context Map 1 - Tracking & Telemetry and Compliance & Alerting</p>
+
+<p align="center"><img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/context-mapping/candidate-context-map-1.png" alt="Candidate Context Map 1 - Tracking & Telemetry and Compliance & Alerting"></p>
+
+</div>
+
+<div style="page-break-after: always;"></div>
 
 La principal ventaja de esta alternativa sería reducir las comunicaciones necesarias entre ambos contextos, debido a que
 la detección de una condición ambiental y la gestión de la alerta asociada podrían realizarse dentro del mismo límite.
@@ -75,7 +83,15 @@ Context?
 Esta alternativa se consideró debido a que los procesos de fabricación necesitan conocer las materias primas y
 `RawMaterialBatch` disponibles, además de registrar las cantidades utilizadas durante la producción.
 
-<p align="center"><img src="../../assets/img/main-content/chapter-iv/context-mapping/candidate-context-map-2.png" alt="Candidate Context Map 2 - Inventory Management and Product Batch Management" width="100%"></p>
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 124</p>
+<p class="apa-title">Candidate Context Map 2 - Inventory Management and Product Batch Management</p>
+
+<p align="center"><img style="height: 20cm; width: auto; max-width: 100%;" src="../../assets/img/main-content/chapter-iv/context-mapping/candidate-context-map-2.png" alt="Candidate Context Map 2 - Inventory Management and Product Batch Management"></p>
+
+</div>
+
+<div style="page-break-after: always;"></div>
 
 La integración permitiría simplificar inicialmente determinadas operaciones relacionadas con el consumo de materias
 primas, debido a que el inventario y los lotes fabricados formarían parte del mismo modelo.
@@ -102,7 +118,15 @@ mecanismos de reporting, indicadores, información histórica y auditoría.
 Por ejemplo, Inventory Management podría generar sus propios reportes de inventario, Tracking & Telemetry sus métricas
 históricas y Equipment Management sus propios reportes relacionados con los equipos.
 
-<p align="center"><img src="../../assets/img/main-content/chapter-iv/context-mapping/candidate-context-map-3-part-1.png" alt="Candidate Context Map 3 - Distributed Reporting and Audit" width="100%"><img src="../../assets/img/main-content/chapter-iv/context-mapping/candidate-context-map-3-part-2.png" alt="Candidate Context Map 3 - Distributed Reporting and Audit" width="100%"></p>
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 125</p>
+<p class="apa-title">Candidate Context Map 3: distribución de las capacidades de Reporting & Audit</p>
+
+<p align="center"><img src="../../assets/img/main-content/chapter-iv/context-mapping/candidate-context-map-3-part-1.png" alt="Candidate Context Map 3 - Distributed Reporting and Audit" width="100%"></p>
+
+</div>
+
+<p align="center"><img src="../../assets/img/main-content/chapter-iv/context-mapping/candidate-context-map-3-part-2.png" alt="Candidate Context Map 3 - Distributed Reporting and Audit" width="100%"></p>
 
 La principal ventaja de esta alternativa sería reducir la dependencia hacia un Bounded Context especializado en
 reporting y auditoría.
@@ -122,12 +146,19 @@ independiente.
 Las alternativas fueron comparadas considerando principalmente la cohesión interna de cada contexto, el nivel de
 acoplamiento entre los modelos, la autonomía de los dominios y la posible duplicación de responsabilidades.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
+<p class="apa-label">Tabla 38</p>
+<p class="apa-title">Comparison of Context Mapping Alternatives</p>
+
 | Alternative                                              | Main Advantage                                                                                             | Main Disadvantage                                                                              | Decision     |
 |----------------------------------------------------------|------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|--------------|
 | Tracking & Telemetry + Compliance & Alerting             | Reduce la comunicación necesaria entre la detección de desviaciones y la administración de alertas.        | Mezcla el monitoreo físico con la gestión del ciclo de vida de los incidentes.                 | Rejected     |
 | Inventory Management + Product Batch Management          | Simplifica determinadas operaciones relacionadas con el consumo de materias primas durante la fabricación. | Mezcla las responsabilidades de inventario con las de fabricación y trazabilidad de productos. | Rejected     |
 | Distributed Reporting & Audit                            | Cada contexto puede administrar directamente su propia información analítica.                              | Genera duplicación de capacidades y dificulta la construcción de información consolidada.      | Rejected     |
 | Independent Bounded Contexts with explicit relationships | Mantiene responsabilidades claramente delimitadas, mayor cohesión y autonomía entre los modelos.           | Requiere contratos explícitos de integración entre los diferentes contextos.                   | **Selected** |
+
+</div>
 
 A partir de esta comparación se determinó que mantener los Bounded Contexts independientes y establecer relaciones
 explícitas entre ellos representa la alternativa que mejor conserva los límites del dominio de QualiTrack.
@@ -148,7 +179,15 @@ para colaborar con los demás contextos.
 Las relaciones se representan mediante las direcciones **Upstream (U)** y **Downstream (D)**, junto con los patrones
 **Customer/Supplier** y **Anti-Corruption Layer (ACL)**.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+<p class="apa-label">Figura 126</p>
+<p class="apa-title">Selected Context Map - QualiTrack</p>
+
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/context-mapping/selected-context-map.png" alt="Selected Context Map - QualiTrack" width="100%"></p>
+
+</div>
+
+<div style="page-break-after: always;"></div>
 
 El Context Map seleccionado está conformado por:
 
@@ -379,10 +418,17 @@ otros dominios.
 A partir de las relaciones establecidas se identificaron dos patrones principales de Context Mapping dentro de
 QualiTrack.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
+
+<p class="apa-label">Tabla 39</p>
+<p class="apa-title">Summary of Applied Context Mapping Patterns</p>
+
 | Pattern                         | Relationships                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 |---------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Anti-Corruption Layer (ACL)** | Identity & Access Management → Payments & Subscriptions; Identity & Access Management → Laboratory Management; Inventory Management → Reporting & Audit; Equipment Management → Tracking & Telemetry; Equipment Management → Reporting & Audit; Tracking & Telemetry → Compliance & Alerting; Tracking & Telemetry → Reporting & Audit; Product Batch Management → Compliance & Alerting; Product Batch Management → Reporting & Audit; Compliance & Alerting → Reporting & Audit; Identity & Access Management → Profile Management; Laboratory Management → Profile Management; Profile Management → Compliance & Alerting |
 | **Customer/Supplier**           | Identity & Access Management → Reporting & Audit; Payments & Subscriptions → Laboratory Management; Payments & Subscriptions → Reporting & Audit; Laboratory Management → Equipment Management; Laboratory Management → Tracking & Telemetry; Laboratory Management → Inventory Management; Laboratory Management → Product Batch Management; Inventory Management → Product Batch Management; Inventory Management → Compliance & Alerting; Equipment Management → Product Batch Management; Profile Management → Laboratory Management                                                                                     |
+
+</div>
 
 **Customer/Supplier** se utiliza cuando un contexto Upstream actúa como Supplier de información o capacidades requeridas
 explícitamente por un contexto Downstream que actúa como Customer.
