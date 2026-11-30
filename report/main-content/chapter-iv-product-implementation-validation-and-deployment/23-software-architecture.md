@@ -13,10 +13,13 @@ Diagram, esta vista no se restringe a los elementos conectados directamente con 
 y relaciones del entorno del laboratorio farmacéutico que explican cómo se realiza hoy el control de condiciones
 ambientales y qué dependencias forman parte del panorama operativo, aun cuando no pasen por la plataforma.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
 <p class="apa-label">Figura 127</p>
 <p class="apa-title">C4 - System Landscape</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-iv/c4/c4-system-landscape.png" alt="C4 - System Landscape" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-iv/c4/c4-system-landscape.png" alt="C4 - System Landscape" style="width: 100%; max-height: 15cm; object-fit: contain;"></p>
+
+</div>
 
 ##### Personas del ecosistema:
 
@@ -55,10 +58,13 @@ La vista **System Context** centra la representación en QualiTrack Platform com
 personas y los sistemas externos que mantienen una relación directa con él. Su propósito es delimitar la frontera del
 sistema y las responsabilidades que quedan fuera de ella, sin exponer decisiones de tecnología interna.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
 <p class="apa-label">Figura 128</p>
 <p class="apa-title">C4 - System Context</p>
 
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/c4/c4-system-context.png" alt="C4 - System Context" width="100%"></p>
+
+</div>
 
 **Relaciones con las personas:**
 
@@ -90,10 +96,15 @@ distribución de responsabilidades entre ellas, las decisiones principales de te
 comunicación. Siguiendo la definición de C4, un contenedor es una unidad ejecutable o almacén de datos desplegable por
 separado, no un contenedor de Docker.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
 <p class="apa-label">Figura 129</p>
 <p class="apa-title">C4 - Container</p>
 
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/c4/c4-containers.png" alt="C4 - Container" width="100%"></p>
+
+</div>
+
+<div style="page-break-after: always;"></div>
 
 **Productos web:**
 
@@ -158,10 +169,15 @@ La vista **Deployment** muestra cómo las instancias de los contenedores descrit
 infraestructura de ejecución del entorno **Production**, cubriendo tres planos: la sede farmacéutica del cliente, la
 infraestructura cloud (backend, base de datos y hosting de los productos web) y los dispositivos del usuario.
 
+<div style="page-break-inside: avoid; break-inside: avoid;">
 <p class="apa-label">Figura 130</p>
 <p class="apa-title">C4 - Deployment</p>
 
 <p align="center"><img src="../../assets/img/main-content/chapter-iv/c4/c4-deployment-production.png" alt="C4 - Deployment" width="100%"></p>
+
+</div>
+
+<div style="page-break-after: always;"></div>
 
 **Pharmaceutical Facility** — sede del laboratorio o almacén cliente, sobre red local Ethernet / WiFi:
 

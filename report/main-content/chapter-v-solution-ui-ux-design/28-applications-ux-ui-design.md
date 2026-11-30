@@ -20,6 +20,8 @@ los principales indicadores relacionados con la gestión de calidad farmacéutic
 proporcionar una navegación clara y estructurada para el personal del laboratorio, permitiendo acceder de manera
 eficiente a información sobre trazabilidad, equipos, alertas, telemetría y procesos de calidad.
 
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
 **Dashboard**
 
 **Descripción:** Esquema de media fidelidad del dashboard principal de QualiTrack, diseñado para ofrecer una visión
@@ -31,10 +33,12 @@ equipos, alertas, trazabilidad y procesos de calidad.
 <p class="apa-title">Wireframe de la aplicación web: Dashboard</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-wireframes/dashboard.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-wireframes/dashboard.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Desviaciones Ambientales**
 
@@ -47,10 +51,12 @@ variaciones y posibles desviaciones respecto a los parámetros establecidos.
 <p class="apa-title">Wireframe de la aplicación web: Desviaciones Ambientales</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-wireframes/environmental-deviation.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-wireframes/environmental-deviation.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Lista de equipos**
 
@@ -63,10 +69,12 @@ procesos de calidad y trazabilidad.
 <p class="apa-title">Wireframe de la aplicación web: Lista de equipos</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-wireframes/equipment-list.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-wireframes/equipment-list.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Catálogo de Materias Primas**
 
@@ -79,10 +87,12 @@ dentro de las operaciones del laboratorio.
 <p class="apa-title">Wireframe de la aplicación web: Catálogo de Materias Primas</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-wireframes/raw-material-catalog.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-wireframes/raw-material-catalog.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Productos Farmacéuticos**
 
@@ -95,12 +105,12 @@ seguimiento del proceso productivo y manteniendo la trazabilidad de los insumos 
 <p class="apa-title">Wireframe de la aplicación web: Productos Farmacéuticos</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-wireframes/products.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-wireframes/products.png">
+</div>
 
 </div>
 
-
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Perfil de Usuario**
 
@@ -113,10 +123,12 @@ determinados aspectos de su cuenta.
 <p class="apa-title">Wireframe de la aplicación web: Perfil de Usuario</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-wireframes/profile.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-wireframes/profile.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Perfil del Laboratorio**
 
@@ -129,10 +141,12 @@ información registrada.
 <p class="apa-title">Wireframe de la aplicación web: Perfil del Laboratorio</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-wireframes/laboratory-profile.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-wireframes/laboratory-profile.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Registro de Dispositivos IoT**
 
@@ -145,10 +159,12 @@ monitoreo ambiental y los contenedores inteligentes, que permiten controlar par�
 <p class="apa-title">Wireframe de la aplicación web: Registro de Dispositivos IoT</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-wireframes/register-iot-equipment-environmental-devices-or-containers.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-wireframes/register-iot-equipment-environmental-devices-or-containers.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Lista de Ambientes del Laboratorio**
 
@@ -161,10 +177,12 @@ registro, facilitando su organización y asociación con los procesos de monitor
 <p class="apa-title">Wireframe de la aplicación web: Lista de Ambientes del Laboratorio</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-wireframes/laboratory-environment-list.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-wireframes/laboratory-environment-list.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Planes de Suscripción**
 
@@ -177,10 +195,12 @@ alternativa que mejor se adapte a las necesidades de la organización.
 <p class="apa-title">Wireframe de la aplicación web: Planes de Suscripción</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-wireframes/subscriptions.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-wireframes/subscriptions.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always;"></div>
 
 #### Mobile Application
 
@@ -190,231 +210,286 @@ priorizando la visualización rápida de alertas de stock y el estado de las bá
 información aquí expuesta busca minimizar la carga cognitiva del personal operativo, permitiendo una gestión de
 inventario eficiente y ágil mediante una navegación simplificada.
 
-**Inicio de Sesión**
-
-**Descripción:** Esquema estructural de la pantalla principal de inicio de sesión que define la disposición de campos
-para acceso estándar mediante credenciales o inicio de sesión único (SSO) corporativo.
+<div style="break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 196</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Inicio de Sesión</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-sign-in.png" width="68%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-sign-in.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Inicio de Sesión</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural de la pantalla de inicio de sesión de la aplicación móvil. Define la disposición de los campos de usuario y contraseña, el botón de acceso y la opción de inicio de sesión único (SSO) corporativo, junto con los enlaces para crear una cuenta nueva. Su objetivo es que el personal ingrese a la plataforma en pocos pasos desde el laboratorio o el almacén.</p>
+</div>
 </div>
 
-**Registro de Usuario**
+</div>
 
-**Descripción:** Esquema estructural de la pantalla de registro de nuevos usuarios, definiendo la disposición de campos
-para la creación de credenciales mediante correo.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 197</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Registro de Usuario</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-sign-up.png" width="68%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-sign-up.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Registro de Usuario</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural de la pantalla de registro de nuevos usuarios. Define la disposición de los campos para crear las credenciales de acceso mediante correo electrónico, junto con el botón de registro y el enlace para volver al inicio de sesión. Este esquema sirve de base para los formularios de registro de las cuentas de QA Manager / Supervisor y de Lab Operator.</p>
+</div>
 </div>
 
-**Dashboard de Monitoreo General**
+</div>
 
-**Descripción:** Esquema de la pantalla principal que define la disposición estructural de indicadores de estado de los
-contenedores, ambientes, alertas y metricas.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 198</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Dashboard de Monitoreo General</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-dashboard-part-1.png" width="48%" align="top"><img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-dashboard-part-2.png" width="48%" align="top">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 62%; text-align: center;"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-dashboard-part-1.png"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-dashboard-part-2.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Dashboard de Monitoreo General</strong></p>
+<p><strong>Descripción:</strong> Esquema de la pantalla principal de la aplicación móvil, que se muestra después de iniciar sesión. Define la disposición de los indicadores de estado de los contenedores y ambientes, el resumen de alertas y las métricas operativas del laboratorio. Por su extensión, la pantalla se presenta en dos partes. Su propósito es que el usuario conozca el estado general de la operación de un vistazo.</p>
+</div>
 </div>
 
-**Dashboard Risk Overview**
+</div>
 
-**Descripción:** Esquema de la pantalla extendida de la sección Risk Overview, define la disposición de las alertas
-registradas por los equipos.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 199</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Dashboard Risk Overview</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-dashboard-view-all.png" width="65%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-dashboard-view-all.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Dashboard Risk Overview</strong></p>
+<p><strong>Descripción:</strong> Esquema de la vista extendida de la sección Risk Overview del dashboard. Define la disposición del listado de alertas registradas por los equipos, de modo que cada entrada identifique el equipo de origen y la condición detectada. Esta vista permite revisar con más detalle los riesgos pendientes sin salir del dashboard.</p>
+</div>
 </div>
 
-**Dashboard de telemetría**
+</div>
 
-**Descripción:** Esquema de estructural que define la disposición de las métricas registradas por el equipo
-seleccionado: estado de conexión con su latencia, las anomalías detectadas y la gráfica del perfil de temperatura.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 200</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Dashboard de telemetría</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-telemetry-part-1.png" width="48%" align="top"><img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-telemetry-part-2.png" width="48%" align="top">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 62%; text-align: center;"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-telemetry-part-1.png"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-telemetry-part-2.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Dashboard de telemetría</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural del dashboard de telemetría del equipo seleccionado. Define la disposición del estado de conexión del dispositivo con su latencia, las anomalías detectadas y la gráfica del perfil de temperatura. Por su extensión, la pantalla se presenta en dos partes. Su propósito es que el usuario supervise las condiciones del equipo y detecte variaciones con rapidez.</p>
+</div>
 </div>
 
-**Data Log de telemetria**
+</div>
 
-**Descripción:** Esquema de estructural del registro detallado de lecturas de los sensores, filtrable por equipo y rango
-de fechas, que identifica en cada entrada el parámetro, la fecha y hora.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 201</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Data Log de telemetria</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-telemetry-datalog.png" width="57%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-telemetry-datalog.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Data Log de telemetria</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural del registro detallado de lecturas de los sensores. Define la disposición de los filtros por equipo y rango de fechas y del listado de entradas, en el que cada lectura identifica el parámetro medido, la fecha y la hora. Esta pantalla permite consultar el historial de mediciones y revisar el comportamiento de los equipos en un periodo determinado.</p>
+</div>
 </div>
 
-**Alertas de cumplimiento**
+</div>
 
-**Descripción:** Esquema de estructural del centro de alertas que presenta los indicadores de alertas sin resolver y
-desviaciones críticas, el filtrado de incidentes por estado.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 202</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Alertas de cumplimiento</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-compliance-alerts.png" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-compliance-alerts.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Alertas de cumplimiento</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural del centro de alertas de cumplimiento. Define la disposición de los indicadores de alertas sin resolver y de desviaciones críticas, los filtros para mostrar los incidentes según su estado y el listado de alertas. Esta pantalla concentra los incidentes BPM para que el usuario identifique cuáles requieren atención y les haga seguimiento hasta resolverlos.</p>
+</div>
 </div>
 
-**Alertas críticas y desviaciones**
+</div>
 
-**Descripción:** Esquema estructural de la ventana emergente de alertas críticas que detalla el sensor, la unidad de
-almacenamiento y el lote afectados.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 203</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Alertas críticas y desviaciones</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-compliance-alerts-details.png" width="68%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-compliance-alerts-details.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Alertas críticas y desviaciones</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural de la ventana emergente de alertas críticas. Define la disposición de la información de la desviación, indicando el sensor que la detectó, la unidad de almacenamiento y el lote afectados. Su objetivo es que el usuario identifique de inmediato el origen de una condición que pone en riesgo la calidad del producto y pueda actuar sobre ella.</p>
+</div>
 </div>
 
-**Manejo de lotes**
+</div>
 
-**Descripción:** Esquema de estructural de la lista de lotes de producción que presenta los indicadores de lotes
-liberados, pendientes y rechazados.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 204</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Manejo de lotes</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-batch-management.png" width="56%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-batch-management.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Manejo de lotes</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural de la lista de lotes de producción. Define la disposición de los indicadores de lotes liberados, pendientes y rechazados, seguidos del listado de lotes con su información principal y su estado. Esta pantalla permite al responsable de calidad ubicar rápidamente los lotes que esperan una decisión y acceder a su detalle.</p>
+</div>
 </div>
 
-**Información general de Lote**
+</div>
 
-**Descripción:** Esquema de estructura de la información general de los lotes ya sean pendientes, aceptados o
-rechazados.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 205</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Información general de Lote</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-batch-general-info.png" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-batch-general-info.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Información general de Lote</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural de la ventana de información general de un lote. Define la disposición de los datos principales del lote y se utiliza tanto para los lotes pendientes como para los aceptados o rechazados, variando solo el estado que se muestra. Esta vista permite revisar el lote antes de tomar una decisión de calidad o consultar la que ya se tomó.</p>
+</div>
 </div>
 
-**Materiales del Lote**
+</div>
 
-**Descripción:** Esquema de estructura de los materiales usados para la creación de los lotes.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 206</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Materiales del Lote</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-batch-material-used.png" width="65%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-batch-material-used.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Materiales del Lote</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural de la vista de materiales del lote. Define la disposición del listado de materias primas usadas en la fabricación del lote, de modo que cada material pueda identificarse junto con su información de uso. Esta vista da soporte a la trazabilidad, ya que permite reconstruir qué insumos se emplearon en cada lote producido.</p>
+</div>
 </div>
 
-**Confirmación de Lote**
+</div>
 
-**Descripción:** Esquema de estructura de la pantalla de confirmación o rechazo de los lotes.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 207</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Confirmación de Lote</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-batch-status.png" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-batch-status.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Confirmación de Lote</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural de la pantalla de confirmación o rechazo de un lote. Define la disposición de los campos que el responsable de calidad completa para registrar su decisión, junto con el botón para confirmarla. Esta pantalla deja constancia de la decisión tomada sobre el lote, conforme a lo que exigen las Buenas Prácticas de Manufactura.</p>
+</div>
 </div>
 
-**Manejo de Productos**
+</div>
 
-**Descripción:** Esquema de estructura del catálogo de productos registrados que organiza en una tabla el código, el
-nombre, las especificaciones BPM.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 208</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Manejo de Productos</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-product-management.png" width="53%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-product-management.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Manejo de Productos</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural del catálogo de productos registrados. Define la disposición de la tabla que organiza el código, el nombre y las especificaciones BPM de cada producto, además del acceso para registrar un producto nuevo. Esta pantalla permite consultar desde el dispositivo móvil los productos que se fabrican en el laboratorio.</p>
+</div>
 </div>
 
-**Registro de Productos**
+</div>
 
-**Descripción:** Esquema de estructura del formulario de registro de productos farmacéuticos.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 209</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Registro de Productos</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-product-register.png" width="53%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-product-register.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Registro de Productos</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural del formulario de registro de productos farmacéuticos. Define la disposición de los campos necesarios para describir el producto y sus especificaciones de calidad, junto con el botón de registro. Este formulario permite incorporar nuevos productos al catálogo para luego asociarlos a los lotes de producción.</p>
+</div>
 </div>
 
-**Inventario de Material Primas**
+</div>
 
-**Descripción:** Esquema de estructura del inventario de materias primas que advierte los materiales por debajo del
-umbral mínimo.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 210</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Inventario de Material Primas</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-inventory-management.png" width="61%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-inventory-management.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Inventario de Material Primas</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural del inventario de materias primas. Define la disposición del aviso de materiales por debajo del umbral mínimo y del listado con la información principal de cada materia prima. Esta pantalla ayuda al personal a anticipar la reposición de insumos antes de que su falta afecte la producción.</p>
+</div>
 </div>
 
-**Registro de Materia Prima**
+</div>
 
-**Descripción:** Esquema de estructura del formulario de registro de materias primas.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 211</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Registro de Materia Prima</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-inventory-register.png" width="61%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-inventory-register.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Registro de Materia Prima</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural del formulario de registro de materias primas. Define la disposición de los campos necesarios para identificar el insumo, su proveedor y su stock, junto con el botón de registro. Este formulario permite incorporar materias primas al inventario con la información necesaria para su control y trazabilidad.</p>
+</div>
 </div>
 
-**Facturación de suscripción**
+</div>
 
-**Descripción:** Esquema de estructura de la pantalla de facturación que presenta la suscripción activa con su plan,
-estado y periodo, las opciones para cambiar de plan o cancelarla.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 212</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Facturación de suscripción</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-subscription-payment.png" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-subscription-payment.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Facturación de suscripción</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural de la pantalla de facturación. Define la disposición del resumen de la suscripción activa con su plan, estado y periodo, junto con las opciones para cambiar de plan o cancelarla. Esta pantalla permite al responsable de calidad gestionar la suscripción del laboratorio desde el dispositivo móvil.</p>
+</div>
 </div>
 
-**Planes de suscripción**
+</div>
 
-**Descripción:** Esquema de estructura de la pantalla de planes con facturación mensual que compara los planes
-Enterprise y Standard Lab según su precio.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 213</p>
 <p class="apa-title">Wireframe de la aplicación móvil: Planes de suscripción</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-subscription-plans-part-1.png" width="48%" align="top"><img src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-subscription-plans-part-2.png" width="48%" align="top">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 62%; text-align: center;"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-subscription-plans-part-1.png"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-wireframes/wireframe-subscription-plans-part-2.png"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Planes de suscripción</strong></p>
+<p><strong>Descripción:</strong> Esquema estructural de la pantalla de planes de suscripción con facturación mensual. Define la disposición de las tarjetas que comparan los planes Enterprise y Standard Lab según su precio y sus beneficios. Por su extensión, la pantalla se presenta en dos partes. Esta vista ayuda al usuario a elegir el plan que mejor se adapta a su laboratorio.</p>
 </div>
+</div>
+
+</div>
+
+<div style="page-break-before: always;"></div>
 
 ### 5.4.2. Applications Wireflow Diagrams
 
 Un wireflow o flujo de pantalla es un diagrama donde se reúnen distintos wireframes realizados cuya finalidad es contar
 las metas del usuario (User Goal) con la aplicación y cómo las consiguen.
 
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 1:** Registro de un nuevo usuario y activación de su suscripción
-
-<p class="apa-label">Figura 214</p>
-<p class="apa-title">Task Flow 1: Registro de un nuevo usuario y activación de su suscripción</p>
-
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-1.png" alt="task flow 1" width="100%">
-</div>
 
 #### Pasos del Task Flow 1:
 
@@ -427,31 +502,37 @@ las metas del usuario (User Goal) con la aplicación y cómo las consiguen.
 7. El usuario registra los datos de su laboratorio
 8. El usuario ingresa al Dashboard
 
+<p class="apa-label">Figura 214</p>
+<p class="apa-title">Task Flow 1: Registro de un nuevo usuario y activación de su suscripción</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-1.png" alt="task flow 1">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 1:** Como visitante, quiero crear mi cuenta como QA Manager, activar una suscripción y registrar mi
 laboratorio, para comenzar a utilizar QualiTrack.
-
-<p class="apa-label">Figura 215</p>
-<p class="apa-title">Wireflow del Task Flow 1: Registro de un nuevo usuario y activación de su suscripción</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-1.png"
-    alt="wire-flow-1"/>
-</p>
 
 El visitante ingresa a QualiTrack y crea su cuenta en modo QA Manager / Supervisor con su usuario, correo y contraseña.
 Luego inicia sesión, elige uno de los planes disponibles y completa el pago en Stripe. Con la suscripción activa,
 registra el nombre, RUC, dirección, teléfono y normativas aplicables de su laboratorio, y accede al Dashboard para
 comenzar a configurar la plataforma.
 
+<p class="apa-label">Figura 215</p>
+<p class="apa-title">Wireflow del Task Flow 1: Registro de un nuevo usuario y activación de su suscripción</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-1.png"     alt="wire-flow-1">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 2:** Inicio de sesión y actualización del perfil del laboratorio
-
-<p class="apa-label">Figura 216</p>
-<p class="apa-title">Task Flow 2: Inicio de sesión y actualización del perfil del laboratorio</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-2.png"
-    alt="task-flow-2"/>
-</p>
 
 #### Pasos del Task Flow 2:
 
@@ -464,29 +545,36 @@ comenzar a configurar la plataforma.
 7. El responsable de calidad guarda los cambios
 8. El responsable de calidad visualiza el perfil actualizado
 
+<p class="apa-label">Figura 216</p>
+<p class="apa-title">Task Flow 2: Inicio de sesión y actualización del perfil del laboratorio</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-2.png"     alt="task-flow-2">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 2:** Como responsable de calidad y supervisión, quiero iniciar sesión y mantener actualizados los datos de
 mi laboratorio, para que la información registrada en QualiTrack esté vigente.
-
-<p class="apa-label">Figura 217</p>
-<p class="apa-title">Wireflow del Task Flow 2: Inicio de sesión y actualización del perfil del laboratorio</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-2.png" width="100%">
-</p>
 
 El responsable de calidad inicia sesión con sus credenciales y llega al Dashboard, donde ve el resumen de lotes,
 alertas, materias primas y telemetría. Desde el menú lateral accede al perfil del laboratorio, edita su nombre,
 dirección, teléfono o normativas aplicables, y guarda los cambios para mantener la información vigente.
 
+<p class="apa-label">Figura 217</p>
+<p class="apa-title">Wireflow del Task Flow 2: Inicio de sesión y actualización del perfil del laboratorio</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-2.png">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 3:** Registro de un ambiente
-
-<p class="apa-label">Figura 218</p>
-<p class="apa-title">Task Flow 3: Registro de un ambiente</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-3.png"
-    alt="task-flow-3"/>
-</p>
 
 #### Pasos del Task Flow 3:
 
@@ -497,31 +585,37 @@ dirección, teléfono o normativas aplicables, y guarda los cambios para mantene
 5. El responsable de calidad confirma el registro
 6. El responsable de calidad visualiza el nuevo ambiente en la lista
 
+<p class="apa-label">Figura 218</p>
+<p class="apa-title">Task Flow 3: Registro de un ambiente</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-3.png"     alt="task-flow-3">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 3:** Como responsable de calidad y supervisión, quiero registrar los ambientes de mi laboratorio o almacén
 e indicar su uso, para organizar las zonas que QualiTrack supervisará.
-
-<p class="apa-label">Figura 219</p>
-<p class="apa-title">Wireflow del Task Flow 3: Registro de un ambiente</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-3.png"
-    alt="wire-flow-3"/>
-</p>
 
 El responsable de calidad accede a la sección de Ambientes, que inicialmente no tiene registros, y abre el formulario de
 registro. Ingresa un código único dentro del laboratorio, el nombre y la descripción de la zona, y elige su uso
 principal: producción, laboratorio, almacenamiento de materias primas, almacenamiento de productos u otro. Al confirmar,
 el nuevo ambiente aparece en la lista con su uso identificado.
 
+<p class="apa-label">Figura 219</p>
+<p class="apa-title">Wireflow del Task Flow 3: Registro de un ambiente</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-3.png"     alt="wire-flow-3">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 4:** Actualización de un ambiente y su uso
-
-<p class="apa-label">Figura 220</p>
-<p class="apa-title">Task Flow 4: Actualización de un ambiente y su uso</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-4.png"
-    alt="task-flow-4"/>
-</p>
 
 #### Pasos del Task Flow 4:
 
@@ -533,30 +627,36 @@ el nuevo ambiente aparece en la lista con su uso identificado.
 6. El responsable de calidad elige el nuevo uso del ambiente
 7. El responsable de calidad visualiza el ambiente actualizado
 
+<p class="apa-label">Figura 220</p>
+<p class="apa-title">Task Flow 4: Actualización de un ambiente y su uso</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-4.png"     alt="task-flow-4">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 4:** Como responsable de calidad y supervisión, quiero actualizar la información y el uso de un ambiente,
 para mantener correctamente identificada cada zona.
-
-<p class="apa-label">Figura 221</p>
-<p class="apa-title">Wireflow del Task Flow 4: Actualización de un ambiente y su uso</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-4.png"
-    alt="wire-flow-4"/>
-</p>
 
 El responsable de calidad selecciona un ambiente desde la lista y edita su nombre y descripción, manteniendo su código
 como identificador. Después de guardar, cambia el uso del ambiente directamente desde la lista mediante el selector de
 uso, y el sistema refleja la actualización en la tabla.
 
+<p class="apa-label">Figura 221</p>
+<p class="apa-title">Wireflow del Task Flow 4: Actualización de un ambiente y su uso</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-4.png"     alt="wire-flow-4">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 5:** Registro de personal del laboratorio
-
-<p class="apa-label">Figura 222</p>
-<p class="apa-title">Task Flow 5: Registro de personal del laboratorio</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-5.png"
-    alt="task-flow-5"/>
-</p>
 
 #### Pasos del Task Flow 5:
 
@@ -567,31 +667,37 @@ uso, y el sistema refleja la actualización en la tabla.
 5. El responsable de calidad confirma el registro
 6. El sistema muestra las credenciales temporales del nuevo usuario
 
+<p class="apa-label">Figura 222</p>
+<p class="apa-title">Task Flow 5: Registro de personal del laboratorio</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-5.png"     alt="task-flow-5">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 5:** Como responsable de calidad y supervisión, quiero registrar al personal de mi laboratorio y asignarle
 un tipo de acceso, para que operadores y auditores puedan ingresar a QualiTrack.
-
-<p class="apa-label">Figura 223</p>
-<p class="apa-title">Wireflow del Task Flow 5: Registro de personal del laboratorio</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-5.png"
-    alt="wire-flow-5"/>
-</p>
 
 El responsable de calidad registra a un miembro del personal con su nombre, cargo y correo corporativo, que se convierte
 en su usuario, y define si tendrá acceso como operador o como auditor. La plataforma crea la cuenta y envía las
 credenciales por correo; si el envío falla, muestra una contraseña temporal para entregarla directamente, que el usuario
 deberá cambiar en su primer inicio de sesión.
 
+<p class="apa-label">Figura 223</p>
+<p class="apa-title">Wireflow del Task Flow 5: Registro de personal del laboratorio</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-5.png"     alt="wire-flow-5">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 6:** Supervisión de la telemetría desde la aplicación móvil
-
-<p class="apa-label">Figura 224</p>
-<p class="apa-title">Task Flow 6: Supervisión de la telemetría desde la aplicación móvil</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-6.png"
-    alt="task-flow-6"/>
-</p>
 
 #### Pasos del Task Flow 6:
 
@@ -603,31 +709,37 @@ deberá cambiar en su primer inicio de sesión.
 6. El personal operativo abre el registro de lecturas
 7. El personal operativo filtra las lecturas por equipo y rango de fechas
 
+<p class="apa-label">Figura 224</p>
+<p class="apa-title">Task Flow 6: Supervisión de la telemetría desde la aplicación móvil</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-6.png"     alt="task-flow-6">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 6:** Como personal operativo, quiero revisar desde el móvil las lecturas actuales y el historial de
 mediciones de un área, para verificar si las condiciones son adecuadas.
-
-<p class="apa-label">Figura 225</p>
-<p class="apa-title">Wireflow del Task Flow 6: Supervisión de la telemetría desde la aplicación móvil</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-6.png"
-    alt="wire-flow-6"/>
-</p>
 
 El personal operativo accede a la sección de Telemetría desde el menú de la aplicación móvil, selecciona el área que
 desea supervisar y revisa el estado de conexión, las anomalías detectadas y las lecturas actuales de los sensores. Luego
 consulta el registro de lecturas, donde puede filtrar por equipo y rango de fechas para identificar mediciones fuera de
 los parámetros BPM.
 
+<p class="apa-label">Figura 225</p>
+<p class="apa-title">Wireflow del Task Flow 6: Supervisión de la telemetría desde la aplicación móvil</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-6.png"     alt="wire-flow-6">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 7:** Revisión y resolución de una alerta de desviación
-
-<p class="apa-label">Figura 226</p>
-<p class="apa-title">Task Flow 7: Revisión y resolución de una alerta de desviación</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-7.png"
-    alt="task-flow-7"/>
-</p>
 
 #### Pasos del Task Flow 7:
 
@@ -640,31 +752,37 @@ los parámetros BPM.
 7. El responsable de calidad registra las notas de resolución
 8. El responsable de calidad marca la alerta como resuelta
 
+<p class="apa-label">Figura 226</p>
+<p class="apa-title">Task Flow 7: Revisión y resolución de una alerta de desviación</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-7.png"     alt="task-flow-7">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 7:** Como responsable de calidad y supervisión, quiero revisar una alerta de desviación y registrar su
 resolución desde el móvil, para conservar evidencia de cómo fue atendida.
-
-<p class="apa-label">Figura 227</p>
-<p class="apa-title">Wireflow del Task Flow 7: Revisión y resolución de una alerta de desviación</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-7.png"
-    alt="wire-flow-7"/>
-</p>
 
 El responsable de calidad identifica una alerta crítica desde el Dashboard de la aplicación móvil y revisa su resumen.
 Luego accede a la lista de alertas de cumplimiento, abre el detalle de una desviación sin resolver para revisar su
 severidad, el valor registrado y el umbral permitido, y registra las notas de resolución antes de marcarla como
 resuelta. La alerta pasa al estado resuelta y conserva la evidencia de su atención.
 
+<p class="apa-label">Figura 227</p>
+<p class="apa-title">Wireflow del Task Flow 7: Revisión y resolución de una alerta de desviación</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-7.png"     alt="wire-flow-7">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 8:** Revisión y liberación de un lote de producto
-
-<p class="apa-label">Figura 228</p>
-<p class="apa-title">Task Flow 8: Revisión y liberación de un lote de producto</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-8.png"
-    alt="task-flow-8"/>
-</p>
 
 #### Pasos del Task Flow 8:
 
@@ -677,31 +795,37 @@ resuelta. La alerta pasa al estado resuelta y conserva la evidencia de su atenci
 7. El responsable de calidad ingresa la fecha y las notas de liberación
 8. El responsable de calidad confirma la liberación
 
+<p class="apa-label">Figura 228</p>
+<p class="apa-title">Task Flow 8: Revisión y liberación de un lote de producto</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-8.png"     alt="task-flow-8">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 8:** Como responsable de calidad y supervisión, quiero revisar la información y las materias primas de un
 lote antes de liberarlo, para que la decisión quede sustentada y registrada.
-
-<p class="apa-label">Figura 229</p>
-<p class="apa-title">Wireflow del Task Flow 8: Revisión y liberación de un lote de producto</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-8.png"
-    alt="wire-flow-8"/>
-</p>
 
 El responsable de calidad accede a los lotes de producción y selecciona un lote pendiente de liberación. Revisa su
 información general y el historial de materias primas utilizadas con sus cantidades y fechas de uso. Con esa información
 abre el proceso de liberación, registra la fecha y las notas de verificación de calidad, y confirma la decisión para que
 quede registrada en el lote.
 
+<p class="apa-label">Figura 229</p>
+<p class="apa-title">Wireflow del Task Flow 8: Revisión y liberación de un lote de producto</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-8.png"     alt="wire-flow-8">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 9:** Registro de una materia prima en el inventario
-
-<p class="apa-label">Figura 230</p>
-<p class="apa-title">Task Flow 9: Registro de una materia prima en el inventario</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-9.png"
-    alt="task-flow-9"/>
-</p>
 
 #### Pasos del Task Flow 9:
 
@@ -714,31 +838,37 @@ quede registrada en el lote.
 7. El responsable de calidad confirma el registro
 8. El responsable de calidad visualiza la materia prima en el inventario
 
+<p class="apa-label">Figura 230</p>
+<p class="apa-title">Task Flow 9: Registro de una materia prima en el inventario</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-9.png"     alt="task-flow-9">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 9:** Como responsable de calidad y supervisión, quiero registrar una materia prima con su lote y su stock
 mínimo, para controlar su disponibilidad y saber cuándo reponerla.
-
-<p class="apa-label">Figura 231</p>
-<p class="apa-title">Wireflow del Task Flow 9: Registro de una materia prima en el inventario</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-9.png"
-    alt="wire-flow-9"/>
-</p>
 
 El responsable de calidad accede al inventario de materias primas, donde el sistema advierte cuántos materiales se
 encuentran por debajo del umbral mínimo. Desde allí registra una nueva materia prima con su código interno, proveedor,
 lote del proveedor, fecha de vencimiento, cantidad inicial, unidad de medida y stock mínimo. Al confirmar, el material
 aparece en el inventario con su estado de stock.
 
+<p class="apa-label">Figura 231</p>
+<p class="apa-title">Wireflow del Task Flow 9: Registro de una materia prima en el inventario</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-9.png"     alt="wire-flow-9">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 10:** Registro de cuenta e inicio de sesión desde la aplicación móvil
-
-<p class="apa-label">Figura 232</p>
-<p class="apa-title">Task Flow 10: Registro de cuenta e inicio de sesión desde la aplicación móvil</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-10.png"
-    alt="task-flow-10"/>
-</p>
 
 #### Pasos del Task Flow 10:
 
@@ -751,31 +881,37 @@ aparece en el inventario con su estado de stock.
 7. El usuario inicia sesión con su usuario y contraseña
 8. El usuario ingresa al Dashboard
 
+<p class="apa-label">Figura 232</p>
+<p class="apa-title">Task Flow 10: Registro de cuenta e inicio de sesión desde la aplicación móvil</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-10.png"     alt="task-flow-10">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 10:** Como visitante, quiero crear mi cuenta e iniciar sesión desde la aplicación móvil, para supervisar
 la operación del laboratorio desde cualquier lugar de la planta.
-
-<p class="apa-label">Figura 233</p>
-<p class="apa-title">Wireflow del Task Flow 10: Registro de cuenta e inicio de sesión desde la aplicación móvil</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-10.png"
-    alt="wire-flow-10"/>
-</p>
 
 El visitante accede a la aplicación móvil y, desde la pantalla de inicio de sesión, elige registrarse como QA Manager /
 Supervisor. Ingresa su usuario, define y confirma su contraseña, y crea la cuenta. Luego inicia sesión con sus
 credenciales y accede al Dashboard, donde visualiza el estado operativo del laboratorio. Si el usuario ya está
 registrado o las contraseñas no coinciden, el sistema impide crear la cuenta.
 
+<p class="apa-label">Figura 233</p>
+<p class="apa-title">Wireflow del Task Flow 10: Registro de cuenta e inicio de sesión desde la aplicación móvil</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-10.png"     alt="wire-flow-10">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 11:** Reconocimiento de alertas críticas desde el Dashboard
-
-<p class="apa-label">Figura 234</p>
-<p class="apa-title">Task Flow 11: Reconocimiento de alertas críticas desde el Dashboard</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-11.png"
-    alt="task-flow-11"/>
-</p>
 
 #### Pasos del Task Flow 11:
 
@@ -789,16 +925,19 @@ registrado o las contraseñas no coinciden, el sistema impide crear la cuenta.
 7. El personal operativo inspecciona las demás alertas críticas
 8. El personal operativo cierra la ventana de alertas
 
+<p class="apa-label">Figura 234</p>
+<p class="apa-title">Task Flow 11: Reconocimiento de alertas críticas desde el Dashboard</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-11.png"     alt="task-flow-11">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 11:** Como personal operativo, quiero revisar y reconocer las alertas críticas desde el Dashboard, para
 dejar constancia de que estoy atendiendo las desviaciones detectadas.
-
-<p class="apa-label">Figura 235</p>
-<p class="apa-title">Wireflow del Task Flow 11: Reconocimiento de alertas críticas desde el Dashboard</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-11.png"
-    alt="wire-flow-11"/>
-</p>
 
 El personal operativo identifica en el panel de riesgos del Dashboard que existen alertas críticas y abre la ventana que
 las reúne. En la desviación principal revisa el sensor, la unidad de almacenamiento y el lote afectados, compara el
@@ -806,15 +945,18 @@ valor registrado con el umbral BPM y lee el registro del incidente. Después rec
 su atención e inspecciona las demás alertas críticas. Desde esta ventana también puede abrir la investigación o
 consultar el audit log.
 
+<p class="apa-label">Figura 235</p>
+<p class="apa-title">Wireflow del Task Flow 11: Reconocimiento de alertas críticas desde el Dashboard</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-11.png"     alt="wire-flow-11">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 12:** Rechazo de un lote no conforme
-
-<p class="apa-label">Figura 236</p>
-<p class="apa-title">Task Flow 12: Rechazo de un lote no conforme</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-12.png"
-    alt="task-flow-12"/>
-</p>
 
 #### Pasos del Task Flow 12:
 
@@ -827,31 +969,37 @@ consultar el audit log.
 7. El responsable de calidad confirma el rechazo
 8. El responsable de calidad visualiza el lote con estado rechazado
 
+<p class="apa-label">Figura 236</p>
+<p class="apa-title">Task Flow 12: Rechazo de un lote no conforme</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-12.png"     alt="task-flow-12">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 12:** Como responsable de calidad y supervisión, quiero rechazar un lote no conforme registrando la fecha
 y el motivo, para que la decisión quede sustentada según las Buenas Prácticas de Manufactura.
-
-<p class="apa-label">Figura 237</p>
-<p class="apa-title">Wireflow del Task Flow 12: Rechazo de un lote no conforme</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-12.png"
-    alt="wire-flow-12"/>
-</p>
 
 El responsable de calidad accede a los lotes de producción y revisa el detalle de un lote pendiente de aprobación. Al
 identificar que no cumple los criterios de calidad, selecciona rechazarlo desde su tarjeta y completa el formulario de
 rechazo con la fecha y el motivo regulatorio, que es obligatorio según las BPM. Al confirmar, el lote pasa a estado
 rechazado y conserva las notas que sustentan la decisión.
 
+<p class="apa-label">Figura 237</p>
+<p class="apa-title">Wireflow del Task Flow 12: Rechazo de un lote no conforme</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-12.png"     alt="wire-flow-12">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 13:** Registro de un producto farmacéutico
-
-<p class="apa-label">Figura 238</p>
-<p class="apa-title">Task Flow 13: Registro de un producto farmacéutico</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-13.png"
-    alt="task-flow-13"/>
-</p>
 
 #### Pasos del Task Flow 13:
 
@@ -865,31 +1013,37 @@ rechazado y conserva las notas que sustentan la decisión.
 8. El responsable de calidad confirma el registro
 9. El responsable de calidad visualiza el producto en el catálogo
 
+<p class="apa-label">Figura 238</p>
+<p class="apa-title">Task Flow 13: Registro de un producto farmacéutico</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-13.png"     alt="task-flow-13">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 13:** Como responsable de calidad y supervisión, quiero registrar los productos farmacéuticos con sus
 especificaciones BPM, para asociarlos a los lotes que se fabrican y evaluar su calidad.
-
-<p class="apa-label">Figura 239</p>
-<p class="apa-title">Wireflow del Task Flow 13: Registro de un producto farmacéutico</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-13.png"
-    alt="wire-flow-13"/>
-</p>
 
 El responsable de calidad accede al catálogo de productos farmacéuticos y selecciona registrar uno nuevo. Ingresa su
 código interno, nombre comercial y descripción terapéutica, y define las especificaciones de calidad BPM con los
 criterios de aceptación, los límites y los controles requeridos. Al confirmar, el producto aparece en el catálogo y
 queda disponible para asociarlo a los lotes de producción.
 
+<p class="apa-label">Figura 239</p>
+<p class="apa-title">Wireflow del Task Flow 13: Registro de un producto farmacéutico</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-13.png"     alt="wire-flow-13">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- Task Flow 14:** Gestión de la suscripción y cambio de plan
-
-<p class="apa-label">Figura 240</p>
-<p class="apa-title">Task Flow 14: Gestión de la suscripción y cambio de plan</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-14.png"
-    alt="task-flow-14"/>
-</p>
 
 #### Pasos del Task Flow 14:
 
@@ -902,21 +1056,35 @@ queda disponible para asociarlo a los lotes de producción.
 7. El responsable de calidad compara los planes con facturación mensual y anual
 8. El responsable de calidad selecciona un nuevo plan
 
+<p class="apa-label">Figura 240</p>
+<p class="apa-title">Task Flow 14: Gestión de la suscripción y cambio de plan</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/task-flow-diagrams/task-flow-14.png"     alt="task-flow-14">
+</div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
+
 **- User Goal 14:** Como responsable de calidad y supervisión, quiero revisar mi suscripción y su historial de pagos y
 cambiar de plan cuando lo necesite, para ajustar QualiTrack al tamaño de mi laboratorio.
-
-<p class="apa-label">Figura 241</p>
-<p class="apa-title">Wireflow del Task Flow 14: Gestión de la suscripción y cambio de plan</p>
-
-<p align="center">
-  <img src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-14.png"
-    alt="wire-flow-14"/>
-</p>
 
 El responsable de calidad accede al resumen de facturación, donde revisa el plan contratado, su estado y el periodo
 vigente, consulta el historial de pagos procesados por Stripe y descarga los recibos en PDF. Si necesita más usuarios o
 registros de equipos, selecciona cambiar de plan, compara las opciones con facturación mensual y anual y elige el plan
 que mejor se ajusta a su laboratorio. Desde el mismo resumen también puede cancelar la suscripción.
+
+<p class="apa-label">Figura 241</p>
+<p class="apa-title">Wireflow del Task Flow 14: Gestión de la suscripción y cambio de plan</p>
+
+<div align="center">
+  <img style="width: 100%; max-height: 17cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/wireflow-diagrams/wireflow-14.png"     alt="wire-flow-14">
+</div>
+
+</div>
+
+<div style="page-break-before: always;"></div>
 
 ### 5.4.3. Applications Mock-ups
 
@@ -925,6 +1093,8 @@ que mejor se ajusta a su laboratorio. Desde el mismo resumen también puede canc
 En esta sección se presentarán los mockups de la aplicación web, los cuales corresponden a representaciones de media a
 alta fidelidad de las funcionalidades principales de QualiTrack. Para el diseño de los mockups, se tomó como base la
 estructura y organización visual definida previamente en los wireframes.
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
 
 **Dashboard**
 
@@ -938,10 +1108,12 @@ permitiendo al responsable de calidad consultar rápidamente los principales asp
 <p class="apa-title">Mock-up de la aplicación web: Dashboard</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/dashboard.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/dashboard.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Historial de Alertas**
 
@@ -955,10 +1127,12 @@ alerta para facilitar su seguimiento y revisión.
 <p class="apa-title">Mock-up de la aplicación web: Historial de Alertas</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/alert-history.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/alert-history.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Almacenamiento de Lote en Contenedor**
 
@@ -972,10 +1146,12 @@ laboratorio.
 <p class="apa-title">Mock-up de la aplicación web: Almacenamiento de Lote en Contenedor</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/store-product-batch-in-container.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/store-product-batch-in-container.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Configuración de Parámetros BPM**
 
@@ -988,10 +1164,12 @@ los rangos de referencia para el control y seguimiento de las mediciones para lo
 <p class="apa-title">Mock-up de la aplicación web: Configuración de Parámetros BPM</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/bpm-configuration.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/bpm-configuration.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Registro de Laboratorio**
 
@@ -1004,10 +1182,12 @@ regulaciones aplicables a la organización. Finalmente, incorpora la acción par
 <p class="apa-title">Mock-up de la aplicación web: Registro de Laboratorio</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/create-laboratory.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/create-laboratory.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Creación de Lote de Producción**
 
@@ -1020,10 +1200,12 @@ posteriormente continuar con su seguimiento y gestión dentro del proceso de fab
 <p class="apa-title">Mock-up de la aplicación web: Creación de Lote de Producción</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/create-product-batch.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/create-product-batch.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Generador de Reportes y Documentos**
 
@@ -1036,10 +1218,12 @@ parámetros correspondientes antes de generar o exportar el documento en formato
 <p class="apa-title">Mock-up de la aplicación web: Generador de Reportes y Documentos</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/pdf-report-generator.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/pdf-report-generator.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Indicadores de Desviación**
 
@@ -1054,10 +1238,12 @@ el periodo seleccionado.
 <p class="apa-title">Mock-up de la aplicación web: Indicadores de Desviación</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/deviation-indicators.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/deviation-indicators.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Perfil del Laboratorio**
 
@@ -1070,10 +1256,12 @@ perfil.
 <p class="apa-title">Mock-up de la aplicación web: Perfil del Laboratorio</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/laboratory-profile.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/laboratory-profile.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Ambientes**
 
@@ -1088,10 +1276,12 @@ del laboratorio.
 <p class="apa-title">Mock-up de la aplicación web: Ambientes</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/environment-list.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/environment-list.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Inventario de Materias Primas**
 
@@ -1105,10 +1295,12 @@ facilitando el control y seguimiento de los insumos utilizados en los procesos d
 <p class="apa-title">Mock-up de la aplicación web: Inventario de Materias Primas</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/raw-material-list.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/raw-material-list.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Registro de Personal**
 
@@ -1121,11 +1313,12 @@ de consulta de registros y reportes sin modificarlos.
 <p class="apa-title">Mock-up de la aplicación web: Registro de Personal</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-staff.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-staff.png">
+</div>
 
 </div>
 
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Gestión de Personal**
 
@@ -1138,10 +1331,12 @@ agregar nuevos miembros del personal.
 <p class="apa-title">Mock-up de la aplicación web: Gestión de Personal</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/staff-list.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/staff-list.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Productos Farmacéuticos**
 
@@ -1154,11 +1349,12 @@ acceso a los lotes de producción y el registro de nuevos productos.
 <p class="apa-title">Mock-up de la aplicación web: Productos Farmacéuticos</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/pharmaceutical-product-list.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/pharmaceutical-product-list.png">
+</div>
 
 </div>
 
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Recepciones de Materia Prima**
 
@@ -1171,10 +1367,12 @@ recepciones, editar la materia prima y gestionar el almacenamiento de los lotes 
 <p class="apa-title">Mock-up de la aplicación web: Recepciones de Materia Prima</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/reception-list.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/reception-list.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Catálogo de Equipos y Dispositivos IoT**
 
@@ -1187,10 +1385,12 @@ dispositivos IoT y mantener actualizado su estado.
 <p class="apa-title">Mock-up de la aplicación web: Catálogo de Equipos y Dispositivos IoT</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/device-list.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/device-list.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Monitoreo Ambiental**
 
@@ -1204,10 +1404,12 @@ de las condiciones monitoreadas.
 <p class="apa-title">Mock-up de la aplicación web: Monitoreo Ambiental</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/environmental-monitoring.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/environmental-monitoring.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Movimiento de Materia Prima**
 
@@ -1220,10 +1422,12 @@ control de las cantidades recibidas dentro del inventario.
 <p class="apa-title">Mock-up de la aplicación web: Movimiento de Materia Prima</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/raw-material-movement.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/raw-material-movement.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Registro de Actividad Técnica**
 
@@ -1236,10 +1440,12 @@ registrar los mantenimientos que ellos mismos realizaron, manteniendo la trazabi
 <p class="apa-title">Mock-up de la aplicación web: Registro de Actividad Técnica</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-technical-activity.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-technical-activity.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Registro de Ambiente**
 
@@ -1252,10 +1458,12 @@ dispositivos IoT dentro del laboratorio.
 <p class="apa-title">Mock-up de la aplicación web: Registro de Ambiente</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-environments.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-environments.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Registro de Materia Prima**
 
@@ -1267,10 +1475,12 @@ un control adecuado de las materias primas y facilitar la identificación de aqu
 <p class="apa-title">Mock-up de la aplicación web: Registro de Materia Prima</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-raw-material.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-raw-material.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Registro de Producto Farmacéutico**
 
@@ -1283,10 +1493,12 @@ el producto quede registrado con la información necesaria para su gestión y co
 <p class="apa-title">Mock-up de la aplicación web: Registro de Producto Farmacéutico</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-product.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-product.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Registro de dispositivo IoT**
 
@@ -1298,10 +1510,12 @@ Device para monitorear las condiciones dentro de un contenedor.
 <p class="apa-title">Mock-up de la aplicación web: Registro de dispositivo IoT</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-iot-devices.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/register-iot-devices.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Resumen de los ambientes**
 
@@ -1316,10 +1530,12 @@ calidad del aire, movimiento, humedad, luminosidad y temperatura.
 <p class="apa-title">Mock-up de la aplicación web: Resumen de los ambientes</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/environment-summary.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/environment-summary.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Planes de suscripción**
 
@@ -1327,15 +1543,16 @@ calidad del aire, movimiento, humedad, luminosidad y temperatura.
 necesidades del laboratorio. Presenta cuatro alternativas: Free, Basic, Professional y Enterprise, diferenciadas por
 cantidad de usuarios, dispositivos IoT conectados y funcionalidades disponibles.
 
-
 <p class="apa-label">Figura 266</p>
 <p class="apa-title">Mock-up de la aplicación web: Planes de suscripción</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/subscription.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/subscription.png">
+</div>
 
 </div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Historial de telemetría**
 
@@ -1347,311 +1564,391 @@ para consultar la información.
 <p class="apa-title">Mock-up de la aplicación web: Historial de telemetría</p>
 
 <div align="center">
-
-  <img src="../../assets/img/main-content/chapter-v/web-application-mock-ups/telemetry-history.png" width="100%">
+  <img style="width: 100%; max-height: 16cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/web-application-mock-ups/telemetry-history.png">
+</div>
 
 </div>
 
+<div style="page-break-before: always;"></div>
+
 #### Mobile Application
 
-**Inicio de sesión**
-
-**Descripción:** Pantalla de acceso a la aplicación móvil mediante usuario y contraseña, con enlaces para registrarse
-como QA Manager / Supervisor o como Lab Operator.
+<div style="break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 268</p>
 <p class="apa-title">Pantalla de inicio de sesión de la aplicación móvil</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-login.png" alt="Pantalla de inicio de sesión de la aplicación móvil" width="62%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-login.png" alt="Pantalla de inicio de sesión de la aplicación móvil"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Inicio de sesión</strong></p>
+<p><strong>Descripción:</strong> Pantalla de acceso a la aplicación móvil mediante usuario y contraseña, con enlaces para registrarse como QA Manager / Supervisor o como Lab Operator. Es el punto de entrada a la aplicación y permite que cada usuario acceda a las funciones que le corresponden según su rol.</p>
+</div>
 </div>
 
-**Registro de QA Manager**
+</div>
 
-**Descripción:** Formulario de creación de cuenta para el responsable de la supervisión y liberación de lotes
-farmacéuticos, con usuario, contraseña y confirmación de contraseña.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 269</p>
 <p class="apa-title">Formulario de registro de cuenta QA Manager</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-register-qa-manager.png" alt="Formulario de registro de cuenta QA Manager" width="65%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-register-qa-manager.png" alt="Formulario de registro de cuenta QA Manager"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Registro de QA Manager</strong></p>
+<p><strong>Descripción:</strong> Formulario de creación de cuenta para el responsable de la supervisión y liberación de lotes farmacéuticos, con usuario, contraseña y confirmación de contraseña. Al completar el registro, el usuario accede a las funciones de supervisión, como la revisión de alertas y la aprobación o el rechazo de lotes.</p>
+</div>
 </div>
 
-**Registro de Lab Operator**
+</div>
 
-**Descripción:** Formulario de creación de cuenta para el personal de análisis y ensayos de control en planta, con
-acceso directo al inicio de sesión.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 270</p>
 <p class="apa-title">Formulario de registro de cuenta Lab Operator</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-register-operator.png" alt="Formulario de registro de cuenta Lab Operator" width="65%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-register-operator.png" alt="Formulario de registro de cuenta Lab Operator"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Registro de Lab Operator</strong></p>
+<p><strong>Descripción:</strong> Formulario de creación de cuenta para el personal de análisis y ensayos de control en planta, con acceso directo al inicio de sesión. Este rol está orientado a la operación diaria, como la consulta de la telemetría y el registro de información en planta.</p>
+</div>
 </div>
 
-**Menú de navegación lateral**
+</div>
 
-**Descripción:** Panel de navegación con el perfil del usuario y su planta asignada, los módulos principales de la
-aplicación y el acceso para sincronizar la telemetría.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 271</p>
 <p class="apa-title">Menú lateral con los módulos principales de la aplicación</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-burger-menu.png" alt="Menú lateral con los módulos principales de la aplicación" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-burger-menu.png" alt="Menú lateral con los módulos principales de la aplicación"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Menú de navegación lateral</strong></p>
+<p><strong>Descripción:</strong> Panel de navegación con el perfil del usuario y su planta asignada, los módulos principales de la aplicación y el acceso para sincronizar la telemetría. Desde este menú el usuario se desplaza entre los módulos de la aplicación sin perder de vista la planta en la que trabaja.</p>
+</div>
 </div>
 
-**Dashboard general**
+</div>
 
-**Descripción:** Centro de mando que resume el índice de salud operativa, las métricas de lotes, alertas y materias
-primas, el estado de la telemetría en vivo, la distribución de recursos y los riesgos pendientes.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 272</p>
 <p class="apa-title">Dashboard general con métricas operativas y riesgos</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-general-dashboard-part-1.png" alt="Dashboard general con métricas operativas y riesgos" width="48%" align="top"><img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-general-dashboard-part-2.png" alt="Dashboard general con métricas operativas y riesgos" width="48%" align="top">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 62%; text-align: center;"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-general-dashboard-part-1.png" alt="Dashboard general con métricas operativas y riesgos"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-general-dashboard-part-2.png" alt="Dashboard general con métricas operativas y riesgos"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Dashboard general</strong></p>
+<p><strong>Descripción:</strong> Centro de mando que resume el índice de salud operativa, las métricas de lotes, alertas y materias primas, el estado de la telemetría en vivo, la distribución de recursos y los riesgos pendientes. Por su extensión, la pantalla se presenta en dos partes y ofrece una visión rápida del estado del laboratorio.</p>
+</div>
 </div>
 
-**Alertas críticas del dashboard**
+</div>
 
-**Descripción:** Ventana emergente que lista las alertas críticas recientes y detalla la desviación principal con su
-sensor, lote afectado, valor registrado y umbral BPM, con acciones para investigar, reconocer o consultar el audit log.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 273</p>
 <p class="apa-title">Ventana emergente de alertas críticas y desviaciones</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-general-dashboard-view-all.png" alt="Ventana emergente de alertas críticas y desviaciones" width="65%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-general-dashboard-view-all.png" alt="Ventana emergente de alertas críticas y desviaciones"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Alertas críticas del dashboard</strong></p>
+<p><strong>Descripción:</strong> Ventana emergente que lista las alertas críticas recientes y detalla la desviación principal con su sensor, lote afectado, valor registrado y umbral BPM, con acciones para investigar, reconocer o consultar el audit log. Su objetivo es que el usuario identifique la causa de la desviación y actúe sobre ella de inmediato.</p>
+</div>
 </div>
 
-**Dashboard de telemetría**
+</div>
 
-**Descripción:** Panel de supervisión en tiempo real del área seleccionada, con el estado de conexión, las anomalías
-detectadas, el perfil de temperatura y las lecturas actuales de temperatura, calidad de aire y humedad.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 274</p>
 <p class="apa-title">Dashboard de telemetría en tiempo real</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-telemetry-dashboard-part-1.png" alt="Dashboard de telemetría en tiempo real" width="48%" align="top"><img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-telemetry-dashboard-part-2.png" alt="Dashboard de telemetría en tiempo real" width="48%" align="top">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 62%; text-align: center;"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-telemetry-dashboard-part-1.png" alt="Dashboard de telemetría en tiempo real"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-telemetry-dashboard-part-2.png" alt="Dashboard de telemetría en tiempo real"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Dashboard de telemetría</strong></p>
+<p><strong>Descripción:</strong> Panel de supervisión en tiempo real del área seleccionada, con el estado de conexión, las anomalías detectadas, el perfil de temperatura y las lecturas actuales de temperatura, calidad de aire y humedad. Por su extensión, la pantalla se presenta en dos partes y permite detectar variaciones en las condiciones del área en cuanto ocurren.</p>
+</div>
 </div>
 
-**Data log de telemetría**
+</div>
 
-**Descripción:** Historial de lecturas de los sensores filtrable por equipo y rango de fechas, que distingue las
-mediciones normales de las desviaciones BPM.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 275</p>
 <p class="apa-title">Historial de lecturas de sensores con desviaciones BPM</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-telemetry-datalog.png" alt="Historial de lecturas de sensores con desviaciones BPM" width="57%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-telemetry-datalog.png" alt="Historial de lecturas de sensores con desviaciones BPM"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Data log de telemetría</strong></p>
+<p><strong>Descripción:</strong> Historial de lecturas de los sensores filtrable por equipo y rango de fechas, que distingue las mediciones normales de las desviaciones BPM. Esta pantalla permite revisar el comportamiento de los sensores en un periodo y ubicar con rapidez las lecturas fuera de rango.</p>
+</div>
 </div>
 
-**Alertas de cumplimiento**
+</div>
 
-**Descripción:** Centro de alertas que presenta los incidentes BPM activos por equipo, con indicadores de alertas sin
-resolver y desviaciones críticas, filtros por estado y la opción de reconocer todas las alertas.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 276</p>
 <p class="apa-title">Centro de alertas de cumplimiento BPM</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-compliance-alerts.png" alt="Centro de alertas de cumplimiento BPM" width="47%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-compliance-alerts.png" alt="Centro de alertas de cumplimiento BPM"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Alertas de cumplimiento</strong></p>
+<p><strong>Descripción:</strong> Centro de alertas que presenta los incidentes BPM activos por equipo, con indicadores de alertas sin resolver y desviaciones críticas, filtros por estado y la opción de reconocer todas las alertas. Esta pantalla concentra los incidentes que requieren atención para que el usuario les haga seguimiento hasta su resolución.</p>
+</div>
 </div>
 
-**Detalle de desviación sin resolver**
+</div>
 
-**Descripción:** Ventana de inspección técnica de una alerta pendiente que muestra su severidad, valor registrado,
-umbral y equipo, y solicita notas de resolución para marcarla como resuelta.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 277</p>
 <p class="apa-title">Detalle de una desviación pendiente de resolución</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-compliance-alerts-unresolved.png" alt="Detalle de una desviación pendiente de resolución" width="47%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-compliance-alerts-unresolved.png" alt="Detalle de una desviación pendiente de resolución"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Detalle de desviación sin resolver</strong></p>
+<p><strong>Descripción:</strong> Ventana de inspección técnica de una alerta pendiente que muestra su severidad, valor registrado, umbral y equipo, y solicita notas de resolución para marcarla como resuelta. De esta forma, cada alerta se cierra dejando registro de la acción realizada.</p>
+</div>
 </div>
 
-**Detalle de desviación resuelta**
+</div>
 
-**Descripción:** Ventana de inspección de una alerta ya atendida que conserva las notas de resolución como evidencia de
-la acción correctiva aplicada.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 278</p>
 <p class="apa-title">Detalle de una desviación resuelta con sus notas de resolución</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-compliance-alerts-resolved.png" alt="Detalle de una desviación resuelta con sus notas de resolución" width="53%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-compliance-alerts-resolved.png" alt="Detalle de una desviación resuelta con sus notas de resolución"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Detalle de desviación resuelta</strong></p>
+<p><strong>Descripción:</strong> Ventana de inspección de una alerta ya atendida que conserva las notas de resolución como evidencia de la acción correctiva aplicada. Esta vista permite consultar después cómo se atendió cada desviación, lo que respalda las auditorías de calidad.</p>
+</div>
 </div>
 
-**Lotes de producción**
+</div>
 
-**Descripción:** Listado de lotes con indicadores por estado, búsqueda y filtros, en el que los lotes pendientes pueden
-aprobarse o rechazarse directamente desde su tarjeta.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 279</p>
 <p class="apa-title">Listado de lotes de producción por estado</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches.png" alt="Listado de lotes de producción por estado" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches.png" alt="Listado de lotes de producción por estado"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Lotes de producción</strong></p>
+<p><strong>Descripción:</strong> Listado de lotes con indicadores por estado, búsqueda y filtros, en el que los lotes pendientes pueden aprobarse o rechazarse directamente desde su tarjeta. Esta pantalla agiliza la revisión de los lotes que esperan una decisión de calidad.</p>
+</div>
 </div>
 
-**Detalle de lote pendiente**
+</div>
 
-**Descripción:** Ventana con la información general de un lote en espera de aprobación de QA, incluidas sus notas BPM de
-revisión.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 280</p>
 <p class="apa-title">Detalle de un lote pendiente de aprobación</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-pending.png" alt="Detalle de un lote pendiente de aprobación" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-pending.png" alt="Detalle de un lote pendiente de aprobación"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Detalle de lote pendiente</strong></p>
+<p><strong>Descripción:</strong> Ventana con la información general de un lote en espera de aprobación de QA, incluidas sus notas BPM de revisión. Esta vista permite al responsable de calidad revisar el lote antes de decidir si lo libera o lo rechaza.</p>
+</div>
 </div>
 
-**Detalle de lote liberado**
+</div>
 
-**Descripción:** Ventana con la información general de un lote liberado, que muestra el producto, la cantidad, la fecha
-de inicio y las notas BPM.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 281</p>
 <p class="apa-title">Detalle de un lote liberado</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-release.png" alt="Detalle de un lote liberado" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-release.png" alt="Detalle de un lote liberado"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Detalle de lote liberado</strong></p>
+<p><strong>Descripción:</strong> Ventana con la información general de un lote liberado, que muestra el producto, la cantidad, la fecha de inicio y las notas BPM. Esta vista deja constancia de que el lote cumplió con las verificaciones de calidad requeridas.</p>
+</div>
 </div>
 
-**Detalle de lote rechazado**
+</div>
 
-**Descripción:** Ventana con la información general de un lote rechazado y las notas BPM que sustentan la decisión.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 282</p>
 <p class="apa-title">Detalle de un lote rechazado</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-reject.png" alt="Detalle de un lote rechazado" width="65%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-reject.png" alt="Detalle de un lote rechazado"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Detalle de lote rechazado</strong></p>
+<p><strong>Descripción:</strong> Ventana con la información general de un lote rechazado y las notas BPM que sustentan la decisión. Esta vista conserva la justificación del rechazo como parte del historial del lote.</p>
+</div>
 </div>
 
-**Materias primas utilizadas**
+</div>
 
-**Descripción:** Pestaña del detalle del lote que muestra el historial de materias primas utilizadas con su cantidad y
-fecha de uso, como soporte de la trazabilidad.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 283</p>
 <p class="apa-title">Historial de materias primas utilizadas en el lote</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-materials-used.png" alt="Historial de materias primas utilizadas en el lote" width="65%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-materials-used.png" alt="Historial de materias primas utilizadas en el lote"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Materias primas utilizadas</strong></p>
+<p><strong>Descripción:</strong> Pestaña del detalle del lote que muestra el historial de materias primas utilizadas con su cantidad y fecha de uso, como soporte de la trazabilidad. Gracias a ella, es posible reconstruir qué insumos se emplearon en cada lote producido.</p>
+</div>
 </div>
 
-**Confirmación de liberación de lote**
+</div>
 
-**Descripción:** Formulario del proceso de liberación conforme a BPM que registra la fecha de liberación y las notas de
-verificación de calidad antes de confirmar la decisión.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 284</p>
 <p class="apa-title">Formulario de liberación de lote conforme a BPM</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-confirm-release.png" alt="Formulario de liberación de lote conforme a BPM" width="65%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-confirm-release.png" alt="Formulario de liberación de lote conforme a BPM"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Confirmación de liberación de lote</strong></p>
+<p><strong>Descripción:</strong> Formulario del proceso de liberación conforme a BPM que registra la fecha de liberación y las notas de verificación de calidad antes de confirmar la decisión. La confirmación queda registrada como evidencia de la liberación del lote.</p>
+</div>
 </div>
 
-**Confirmación de rechazo de lote**
+</div>
 
-**Descripción:** Formulario de rechazo de un lote no conforme que exige registrar la fecha y el motivo regulatorio del
-rechazo, obligatorio según las Buenas Prácticas de Manufactura.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 285</p>
 <p class="apa-title">Formulario de rechazo de lote no conforme</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-confirm-reject.png" alt="Formulario de rechazo de lote no conforme" width="68%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-production-batches-confirm-reject.png" alt="Formulario de rechazo de lote no conforme"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Confirmación de rechazo de lote</strong></p>
+<p><strong>Descripción:</strong> Formulario de rechazo de un lote no conforme que exige registrar la fecha y el motivo regulatorio del rechazo, obligatorio según las Buenas Prácticas de Manufactura. Este registro asegura que todo rechazo quede justificado y disponible para su revisión.</p>
+</div>
 </div>
 
-**Catálogo de productos farmacéuticos**
+</div>
 
-**Descripción:** Listado de productos registrados con búsqueda, código, nombre y especificaciones BPM, con acceso para
-registrar un nuevo producto.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 286</p>
 <p class="apa-title">Catálogo de productos farmacéuticos registrados</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-pharmaceutical-product.png" alt="Catálogo de productos farmacéuticos registrados" width="62%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-pharmaceutical-product.png" alt="Catálogo de productos farmacéuticos registrados"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Catálogo de productos farmacéuticos</strong></p>
+<p><strong>Descripción:</strong> Listado de productos registrados con búsqueda, código, nombre y especificaciones BPM, con acceso para registrar un nuevo producto. Esta pantalla permite consultar desde el dispositivo móvil los productos que se fabrican en el laboratorio.</p>
+</div>
 </div>
 
-**Registro de producto farmacéutico**
+</div>
 
-**Descripción:** Formulario para definir un producto con su código interno, nombre comercial, descripción terapéutica y
-especificaciones de calidad BPM.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 287</p>
 <p class="apa-title">Formulario de registro de producto farmacéutico</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-pharmaceutical-register.png" alt="Formulario de registro de producto farmacéutico" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-pharmaceutical-register.png" alt="Formulario de registro de producto farmacéutico"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Registro de producto farmacéutico</strong></p>
+<p><strong>Descripción:</strong> Formulario para definir un producto con su código interno, nombre comercial, descripción terapéutica y especificaciones de calidad BPM. Una vez registrado, el producto queda disponible para asociarlo a nuevos lotes de producción.</p>
+</div>
 </div>
 
-**Inventario de materias primas**
+</div>
 
-**Descripción:** Tabla de materias primas con código interno, proveedor autorizado y stock actual, encabezada por una
-alerta de materiales por debajo del umbral mínimo.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 288</p>
 <p class="apa-title">Inventario de materias primas con alerta de stock bajo</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-inventory-materials.png" alt="Inventario de materias primas con alerta de stock bajo" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-inventory-materials.png" alt="Inventario de materias primas con alerta de stock bajo"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Inventario de materias primas</strong></p>
+<p><strong>Descripción:</strong> Tabla de materias primas con código interno, proveedor autorizado y stock actual, encabezada por una alerta de materiales por debajo del umbral mínimo. Esta pantalla ayuda al personal a anticipar la reposición de insumos antes de que su falta afecte la producción.</p>
+</div>
 </div>
 
-**Registro de materia prima**
+</div>
 
-**Descripción:** Formulario para ingresar una materia prima con su proveedor, lote del proveedor, vencimiento, cantidad
-inicial, unidad de medida y umbral mínimo de stock.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 289</p>
 <p class="apa-title">Formulario de registro de materia prima</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-inventory-register.png" alt="Formulario de registro de materia prima" width="59%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-inventory-register.png" alt="Formulario de registro de materia prima"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Registro de materia prima</strong></p>
+<p><strong>Descripción:</strong> Formulario para ingresar una materia prima con su proveedor, lote del proveedor, vencimiento, cantidad inicial, unidad de medida y umbral mínimo de stock. Esta información permite controlar el stock y mantener la trazabilidad de cada insumo.</p>
+</div>
 </div>
 
-**Planes de suscripción mensual**
+</div>
 
-**Descripción:** Vista comparativa de los planes Enterprise y Standard Lab con facturación mensual, detallando el
-precio, los usuarios, los registros de equipos y los beneficios incluidos.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 290</p>
 <p class="apa-title">Planes de suscripción con facturación mensual</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-subscription-plans-month-part-1.png" alt="Planes de suscripción con facturación mensual" width="48%" align="top"><img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-subscription-plans-month-part-2.png" alt="Planes de suscripción con facturación mensual" width="48%" align="top">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 62%; text-align: center;"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-subscription-plans-month-part-1.png" alt="Planes de suscripción con facturación mensual"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-subscription-plans-month-part-2.png" alt="Planes de suscripción con facturación mensual"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Planes de suscripción mensual</strong></p>
+<p><strong>Descripción:</strong> Vista comparativa de los planes Enterprise y Standard Lab con facturación mensual, detallando el precio, los usuarios, los registros de equipos y los beneficios incluidos. Por su extensión, la pantalla se presenta en dos partes y ayuda al usuario a elegir el plan que mejor se adapta a su laboratorio.</p>
+</div>
 </div>
 
-**Planes de suscripción anual**
+</div>
 
-**Descripción:** Vista de los planes con la facturación anual seleccionada, que aplica el descuento por pago anual y
-actualiza el precio de cada plan.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 291</p>
 <p class="apa-title">Mock-up de la aplicación móvil: Planes de suscripción anual</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-subscription-plans-year-part-1.png" alt="Planes de suscripción con facturación anual" width="48%" align="top"><img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-subscription-plans-year-part-2.png" alt="Planes de suscripción con facturación anual" width="48%" align="top">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 62%; text-align: center;"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-subscription-plans-year-part-1.png" alt="Planes de suscripción con facturación anual"><img style="width: 49%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-subscription-plans-year-part-2.png" alt="Planes de suscripción con facturación anual"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Planes de suscripción anual</strong></p>
+<p><strong>Descripción:</strong> Vista de los planes con la facturación anual seleccionada, que aplica el descuento por pago anual y actualiza el precio de cada plan. Por su extensión, la pantalla se presenta en dos partes y permite comparar el ahorro frente a la facturación mensual.</p>
+</div>
 </div>
 
-**Resumen de facturación**
+</div>
 
-**Descripción:** Pantalla de gestión de la suscripción activa que muestra el plan, su estado y el periodo vigente, junto
-con el historial de pagos procesados por Stripe y la descarga de recibos en PDF.
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 <p class="apa-label">Figura 292</p>
 <p class="apa-title">Resumen de la suscripción activa e historial de pagos</p>
 
-<div align="center">
-  <img src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-subscription-payment.png" alt="Resumen de la suscripción activa e historial de pagos" width="68%">
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="flex: 0 0 48%; text-align: center;"><img style="width: 100%; max-height: 19cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/mobile-application-mock-ups/mock-up-subscription-payment.png" alt="Resumen de la suscripción activa e historial de pagos"></div>
+<div style="flex: 1; text-align: left;">
+<p><strong>Resumen de facturación</strong></p>
+<p><strong>Descripción:</strong> Pantalla de gestión de la suscripción activa que muestra el plan, su estado y el periodo vigente, junto con el historial de pagos procesados por Stripe y la descarga de recibos en PDF. Esta pantalla permite al responsable de calidad gestionar la suscripción del laboratorio desde el dispositivo móvil.</p>
 </div>
+</div>
+
+</div>
+
+<div style="page-break-before: always;"></div>
 
 ### 5.4.4. Applications User Flow Diagrams.
 
@@ -1662,7 +1959,7 @@ correctamente la operación, y un Unhappy Path, que representa situaciones alter
 datos inválidos o condiciones que impiden continuar con el proceso. De esta manera, los diagramas permiten visualizar
 tanto el recorrido exitoso como los posibles escenarios de excepción durante la interacción con la aplicación.
 
----
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 #### User Flow 1: Registro y configuración inicial / User Registration & Initial Setup
 
@@ -1689,8 +1986,12 @@ QualiTrack.
 <p class="apa-title">User Flow 1 (Registro y configuración inicial): Happy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/register-user.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/register-user.png" alt="Planes de suscripción con facturación anual">
 </div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Unhappy Path**
 
@@ -1698,15 +1999,16 @@ El usuario intenta registrarse utilizando un nombre de usuario o correo electró
 El sistema valida los datos y detecta que el usuario o correo electrónico ya existe. Por ello, bloquea el registro y
 muestra el mensaje: “The username or the e-mail is already registered.”
 
-
 <p class="apa-label">Figura 294</p>
 <p class="apa-title">User Flow 1 (Registro y configuración inicial): Unhappy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-user-error.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-user-error.png" alt="Planes de suscripción con facturación anual">
 </div>
 
----
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 #### User Flow 2: Gestión de Productos Farmacéuticos / Pharmaceutical Product Management
 
@@ -1733,9 +2035,12 @@ Si la validación es exitosa, el producto es registrado y aparece en el listado 
 <p class="apa-title">User Flow 2 (Gestión de Productos Farmacéuticos): Happy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/register-products-requires-environment-first.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/register-products-requires-environment-first.png" alt="Planes de suscripción con facturación anual">
 </div>
 
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Unhappy Path**
 
@@ -1747,10 +2052,12 @@ Supervisor debe corregir la información del producto.
 <p class="apa-title">User Flow 2 (Gestión de Productos Farmacéuticos): Unhappy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-user-error.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-user-error.png" alt="Planes de suscripción con facturación anual">
 </div>
 
----
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 #### User Flow 3: Gestión de Lotes de Producción / Production Batch Management
 
@@ -1777,8 +2084,12 @@ registrada en el detalle del lote, permitiendo mantener la trazabilidad de los m
 <p class="apa-title">User Flow 3 (Gestión de Lotes de Producción): Happy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/associate-raw-materials-to-batch.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/associate-raw-materials-to-batch.png" alt="Planes de suscripción con facturación anual">
 </div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Unhappy Path**
 
@@ -1791,10 +2102,12 @@ corregida.
 <p class="apa-title">User Flow 3 (Gestión de Lotes de Producción): Unhappy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-product-batch.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-product-batch.png" alt="Planes de suscripción con facturación anual">
 </div>
 
----
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 #### User Flow 4: Gestión de Personal / Staff Management
 
@@ -1823,8 +2136,12 @@ vuelve al listado de Staff, donde aparece el nuevo trabajador registrado.
 <p class="apa-title">User Flow 4 (Gestión de Personal): Happy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/register-staff.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/register-staff.png" alt="Planes de suscripción con facturación anual">
 </div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Unhappy Path**
 
@@ -1838,10 +2155,12 @@ El registro no se completa. El supervisor debe ingresar un correo diferente y vo
 <p class="apa-title">User Flow 4 (Gestión de Personal): Unhappy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-staff-without-sale-error.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-staff-without-sale-error.png" alt="Planes de suscripción con facturación anual">
 </div>
 
----
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 #### User Flow 5: Gestión de Materias Primas / Raw Material Management
 
@@ -1875,8 +2194,12 @@ El registro no se completa. El administrador debe modificar el código e intenta
 <p class="apa-title">User Flow 5 (Gestión de Materias Primas): Happy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/associate-raw-materials-to-batch.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/associate-raw-materials-to-batch.png" alt="Planes de suscripción con facturación anual">
 </div>
+
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Unhappy Path**
 
@@ -1890,10 +2213,12 @@ El registro no se completa. El administrador debe modificar el código e intenta
 <p class="apa-title">User Flow 5 (Gestión de Materias Primas): Unhappy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-raw-material-error.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-raw-material-error.png" alt="Planes de suscripción con facturación anual">
 </div>
 
----
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 #### User Flow 6: Gestión de Ambientes / Environment Management
 
@@ -1920,9 +2245,12 @@ previamente, el ambiente se registra correctamente y aparece en el listado de En
 <p class="apa-title">User Flow 6 (Gestión de Ambientes): Happy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/register-environments.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/happy-path/register-environments.png" alt="Planes de suscripción con facturación anual">
 </div>
 
+</div>
+
+<div style="page-break-before: always; break-inside: avoid; page-break-inside: avoid;">
 
 **Unhappy Path**
 
@@ -1934,5 +2262,7 @@ El supervisor debe corregir los datos ingresados y volver a seleccionar Register
 <p class="apa-title">User Flow 6 (Gestión de Ambientes): Unhappy Path</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-environment-error.png" alt="Planes de suscripción con facturación anual" width="100%">
+  <img style="width: 100%; max-height: 15cm; object-fit: contain;" src="../../assets/img/main-content/chapter-v/user-flow-diagrams/unhappy-path/register-environment-error.png" alt="Planes de suscripción con facturación anual">
+</div>
+
 </div>
