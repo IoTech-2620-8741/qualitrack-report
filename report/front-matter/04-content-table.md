@@ -185,6 +185,7 @@
             - [6.2.3.4. Development Evidence for Sprint Review](docs/chapter-vi.md#6234-development-evidence-for-sprint-review)
             - [6.2.3.5. Testing Suite Evidence for Sprint Review](docs/chapter-vi.md#6235-testing-suite-evidence-for-sprint-review)
             - [6.2.3.6. Execution Evidence for Sprint Review](docs/chapter-vi.md#6236-execution-evidence-for-sprint-review)
+            - [6.2.3.7. Services Documentation Evidence for Sprint Review](docs/chapter-vi.md#6237-services-documentation-evidence-for-sprint-review)
     - [6.3. Validation Interviews](docs/chapter-vi.md#63-validation-interviews)
         - [6.3.1. Diseño de Entrevista](docs/chapter-vi.md#631-diseño-de-entrevista)
         - [6.3.2 Registro de Entrevista](docs/chapter-vi.md#632-registro-de-entrevista)

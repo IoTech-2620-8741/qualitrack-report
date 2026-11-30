@@ -6080,3 +6080,114 @@ La revisión del sprint verificó estos flujos en un entorno local con los datos
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/web-dashboard-plan-iot.jpg" alt="Web Application - IoT devices of the plan" width="100%">
   <p><em>Figura: Uso de dispositivos IoT del plan. Esta vista evidencia en el panel de control que el laboratorio usa los 5 dispositivos IoT que permite el plan Standard Lab y el aviso para cambiar de plan antes de registrar otro.</em></p>
 </div>
+
+#### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+En el Sprint 3 la documentación de los servicios acompañó las funciones del sprint. El Cloud REST API, en su versión 2.2.0, documenta en Swagger UI 134 operaciones: una nueva, la regeneración de la API key de un Edge Gateway, y ocho que cambiaron para la luminosidad del ambiente, la recurrencia de las alertas, el límite de dispositivos IoT del plan y el motivo con el que se rechaza a un Edge Gateway. El Edge API pasó a generar su documento OpenAPI con flask-openapi3 (TS110): sus siete operaciones se publican con Swagger UI, ReDoc y otros visores en `/openapi/` de cada estación, con sus modelos, ejemplos y respuestas de error; antes solo se describían en el README. El dashboard del Edge (`/dashboard/`) son páginas HTML para los técnicos y no forma parte del contrato con los nodos, por lo que se documenta en el README y en los ADR-0019 a ADR-0021.
+
+- **Documentación desplegada del Cloud REST API (Swagger UI):** [QualiTrack Swagger Documentation](https://iotech-qualitrack-api.wonderfulocean-c1f38f8b.chilecentral.azurecontainerapps.io/swagger-ui/index.html)
+- **Especificación OpenAPI del Cloud REST API:** `/v3/api-docs` del mismo servidor
+- **Repositorio del Cloud REST API:** [IoTech-2620-8741/qualitrack-platform](https://github.com/IoTech-2620-8741/qualitrack-platform)
+- **Documentación del Edge API:** `/openapi/swagger` y `/openapi/openapi.json` de cada estación; [README](https://github.com/IoTech-2620-8741/qualitrack-edge-service#readme) y [Architecture Decision Records](https://github.com/IoTech-2620-8741/qualitrack-edge-service/blob/develop/docs/adrs.md)
+- **Repositorio del Edge API:** [IoTech-2620-8741/qualitrack-edge-service](https://github.com/IoTech-2620-8741/qualitrack-edge-service)
+
+Las siguientes tablas presentan las operaciones del Cloud REST API que se agregaron o cambiaron en el sprint, por Bounded Context, con su verbo HTTP, la sintaxis de llamada, sus parámetros y los códigos de respuesta (con el recurso devuelto en las respuestas exitosas). Las rutas parten de `/api/v1`.
+
+**Edge Gateways**
+
+| Endpoint | Acción | Parámetros | Respuestas |
+|----------|--------|------------|------------|
+| **POST** /​laboratories/​{laboratory​Id}/​edge-gateways/​{equipment​Id}/​api-key/​rotations | Replace Edge Gateway API key *(nuevo: devuelve la nueva API key una sola vez y anula la anterior)* | laboratory​Id (path), equipment​Id (path) | 201 (Issued​Edge​Gateway​Api​Key), 401, 403, 404, 409 |
+| **GET** /​edge-gateways/​{device​Id}/​iot-devices | Get Edge Gateway IoT devices *(cambio: 403 con el motivo si el Gateway no está operativo o no está ubicado)* | X-API-Key (header), device​Id (path) | 200 (Edge​Gateway​Iot​Device[]), 401, 403 |
+| **POST** /​edge-gateways/​{gateway​Id}/​iot-devices/​{iot​Device​Id}/​telemetry-measurements | Record IoT telemetry from an Edge Gateway *(cambio: acepta LUMINOSITY del dispositivo ambiental)* | X-API-Key (header), gateway​Id (path), iot​Device​Id (path), body: Record​Measurement​Request | 201 (Measurement), 200 (Measurement), 400, 401, 403 |
+
+**Equipment Management**
+
+| Endpoint | Acción | Parámetros | Respuestas |
+|----------|--------|------------|------------|
+| **POST** /​laboratories/​{laboratory​Id}/​devices/​environmental-devices | Register an environmental device *(cambio: 409 cuando el plan activo no permite otro dispositivo IoT)* | laboratory​Id (path), body: Register​Iot​Device​Request | 201 (Equipment​Response), 400, 403, 409 |
+| **POST** /​laboratories/​{laboratory​Id}/​devices/​container-monitors | Register a container monitor *(cambio: 409 cuando el plan activo no permite otro dispositivo IoT)* | laboratory​Id (path), body: Register​Iot​Device​Request | 201 (Equipment​Response), 400, 403, 409 |
+
+**Tracking & Telemetry**
+
+| Endpoint | Acción | Parámetros | Respuestas |
+|----------|--------|------------|------------|
+| **PUT** /​laboratories/​{laboratory​Id}/​environments/​{environment​Id}/​environmental-profile/​thresholds | Save the thresholds of the environment *(cambio: acepta umbrales de LUMINOSITY y rechaza un perfil sin umbrales con 400)* | laboratory​Id (path), environment​Id (path), body: Update​Thresholds​Request | 200 (Environmental​Profile), 400, 403 |
+
+**Compliance & Alerting**
+
+| Endpoint | Acción | Parámetros | Respuestas |
+|----------|--------|------------|------------|
+| **GET** /​deviation-alerts/​{alert​Id} | Get a deviation alert *(cambio: lastRecordedValue, el valor de la última desviación)* | alert​Id (path) | 200 (Deviation​Alert​Detail​Response), 403, 404 |
+| **GET** /​laboratories/​{laboratory​Id}/​environments/​{environment​Id}/​deviation-alerts | Get the deviation alerts of an environment *(cambio: lastRecordedValue de cada alerta)* | laboratory​Id (path), environment​Id (path), status (query, opcional), severity (query, opcional), device​Id (query, opcional), active (query, opcional) | 200 (Deviation​Alert​Response[]), 400, 403, 404 |
+| **GET** /​users/​me/​notifications | Get the notifications of the authenticated user *(cambio: avisos ALERT_RECURRED de las alertas que recurren)* | unread (query, opcional), limit (query, opcional) | 200 (Notification[]), 400 |
+
+**Edge API.** La siguiente tabla presenta las siete operaciones del documento OpenAPI del Edge API 2.0.0. Todas, salvo `/api/v1/health` y el registro de prueba `/api/v1/devices/enroll`, piden la API key del nodo en el encabezado `X-API-Key` o como token Bearer, declarados como esquemas de seguridad del documento.
+
+| Endpoint | Acción | Parámetros | Respuestas |
+|----------|--------|------------|------------|
+| **POST** /​api/​v1/​auth/​sign-in | Authenticate a registered device *(documentado en OpenAPI)* | body: Sign​In​Request | 200 (Sign​In​Response), 400, 401, 415 |
+| **GET** /​api/​v1/​configurations/​{device_​id} | Read the configuration for a device *(documentado en OpenAPI)* | device_​id (path) | 200 (Configuration​Response), 400, 401, 404 |
+| **POST** /​api/​v1/​control/​actuation-events | Submit an actuation event *(documentado en OpenAPI)* | body: Actuation​Event​Request | 200 (Actuation​Event​Response), 201 (Actuation​Event​Response), 400, 401, 403, 409, 415 |
+| **POST** /​api/​v1/​devices/​enroll | Enroll a device from the cached cloud registry *(documentado en OpenAPI)* | body: Enroll​Device​Request | 201 (Enroll​Response), 400, 403, 409, 415 |
+| **GET** /​api/​v1/​health | Check Edge health *(cambio: cloud_sync.linked, degraded mientras el Edge no está vinculado)* | — | 200 (Health​Response), 503 |
+| **POST** /​api/​v1/​monitoring/​container-readings | Submit container-monitor readings *(documentado en OpenAPI)* | body: Container​Reading​Request | 200 (Readings​Response), 201 (Readings​Response), 400, 401, 403, 409, 415 |
+| **POST** /​api/​v1/​monitoring/​environment-readings | Submit environmental readings *(cambio: luminosity del dispositivo ambiental)* | body: Environment​Reading​Request | 200 (Readings​Response), 201 (Readings​Response), 400, 401, 403, 409, 415 |
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/services-documentation/swagger-cloud-rotation.jpg" alt="Swagger UI - Edge Gateway API key rotation" width="100%">
+  <p><em>Figura: Regeneración de la API key de un Edge Gateway en la documentación desplegada del Cloud REST API. Esta vista evidencia la operación nueva del sprint con su descripción, sus parámetros de ruta y la respuesta 201 con la nueva API key, que se devuelve una sola vez.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/services-documentation/swagger-edge-environment-readings.jpg" alt="Swagger UI - Edge environment readings" width="100%">
+  <p><em>Figura: Lecturas del dispositivo ambiental en la documentación OpenAPI del Edge API. Esta vista evidencia el cuerpo de la solicitud con la calidad de aire, la luminosidad y el movimiento del nodo, generado por flask-openapi3 a partir de los modelos del Edge.</em></p>
+</div>
+
+Commits relacionados con la documentación de los servicios en este sprint (36):
+
+**qualitrack-platform**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| Io​Tech-2620-8741/​qualitrack-platform | feature/​tracking | d6b111e | docs​(tracking): document luminosity in the environment telemetry | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-platform | feature/​tracking | 2a2d7fb | docs​(changelog): record #43 | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-platform | fix/​backend-review | 81e9b65 | docs​(changelog): record #46 | — | 26/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-platform | fix/​e2e-findings | a3682ec | docs​(changelog): record the fixes of the end-to-end test (#49) | — | 28/11/2026 |
+
+**qualitrack-edge-service**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​environment-luminosity | 7a93dfb | docs​(tracking): document luminosity in the environment readings | — | 22/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | eaae261 | chore​(requirements): add flask-openapi for enhanced API documentation | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | e7f9a39 | feat​(api): integrate flask-openapi for IAM route documentation | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | 0255b04 | feat​(api): update health check route to use flask-openapi for improved documentation | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | c1e10ad | refactor​(api): refactor device enrollment route to use flask-openapi for improved API documentation | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | 10bf650 | feat​(api): enhance tracking routes with flask-openapi tags for improved documentation | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | aff1b37 | feat​(api): migrate Flask app to use Open​API for enhanced API structure and documentation | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | 40f46b8 | chore​(deps): update flask-openapi to version 4.2.0 in requirements.txt | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | d428cfc | feat​(api): update Open​API integration with security schemes and enhanced documentation options | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | b1d3596 | feat​(app): update Open​API integration with security schemes and enhanced documentation options | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | dd34d4b | feat​(service): implement sign-in endpoint with request validation and error handling | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | f32689d | feat​(service): implement health check endpoint with detailed response model | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | abbc2cc | feat​(service): enhance device enrollment endpoint with improved request and response models | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | 2e8ce76 | feat​(service): implement endpoints for environmental and container readings, and actuation events | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | ae3c5b9 | feat​(service): enhance telemetry request models and improve validation for environmental and container readings | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | dfe7913 | feat​(service): improve request validation and error handling for device enrollment and sign-in endpoints | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | e4e2e18 | feat​(app): add validation error callback to keep the error contract | Replace the default 422 of flask_​openapi3 with the project's 400/​401 responses per bounded context. Add docstrings to the new helpers. | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | bf3b4f3 | fix​(iam): show sign-in request body in Swagger | Declare the typed body parameter so flask_​openapi3 documents and validates it. Move the 415 check to a before_​request hook and add docstrings. | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | e7b0c81 | fix​(sync): show enroll request body in Swagger | Declare the typed body parameter, remove manual JSON parsing, move the 415 check to a before_​request hook and add docstrings. | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​flask-openapi | 7af3400 | fix​(tracking): show telemetry request bodies in Swagger | Declare the typed body parameter in the three POST endpoints, remove the manual _​parse helper, move the 415 check to a before_​request hook and add docstrings. | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | fix/​flask-openapi-review | af98903 | fix​(sync): answer the enrollment with its typed errors and keep no-store | The enrollment caught every exception and guessed the status from the message or from the cached registry: a cached node of another type, without environment or not operational got 409 instead of… | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | fix/​flask-openapi-review | 5587a2b | fix​(app): document the validation errors as 400 instead of 422 | The validation callback never answers 422, but flask-openapi3 documented a 422 response on every route. validation_​error_​status=400 keeps the routes' own 400 schema. The imports are grouped and split… | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | fix/​flask-openapi-review | 20078d7 | docs​(interfaces): restore the story references of the routes | The routes keep the names the Requirements Traceability Matrix cites (sign_​in_​device, check_​health) and their docstrings name the stories (TS53-TS59), ADR-0017 and ADR-0018 again; flask-openapi3… | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | fix/​flask-openapi-review | 48b936b | docs: document the Open​API viewers and the APIBlueprints | The README lists flask-openapi3 and where the Open​API document and its viewers are served; the class diagram shows the APIBlueprints and create_​app returning Open​API. | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | fix/​flask-openapi-review | 1feb17a | docs​(changelog): record the Open​API document of the routes (#42, #45) | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | release/​v1.1.0 | 699d3c6 | docs​(changelog): release 1.1.0 | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | fix/​gateway-refusal-reason | fb57709 | docs​(readme): regenerate a lost API key and the 403 of a Gateway that cannot connect | — | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | fix/​gateway-refusal-reason | c89c26b | docs​(changelog): record the reason of a refused Gateway (#48) | — | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | release/​v1.1.1 | cf65948 | docs​(changelog): release 1.1.1 | — | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 01be7cb | docs​(changelog): order the unreleased sections as Keep a Changelog | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | a3176cf | docs​(adr): record the link of the Edge from the dashboard | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | af0a843 | docs​(adr): record the HTTPS dashboard behind Caddy | — | 29/11/2026 |
