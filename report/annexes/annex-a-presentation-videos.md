@@ -6,7 +6,7 @@
   Registro de las exposiciones realizadas hasta el hito AV1.
 </p>
 
-<p class="apa-label">Tabla 133</p>
+<p class="apa-label">Tabla 161</p>
 <p class="apa-title">Registro de exposiciones</p>
 
 <table border="1" cellpadding="4" cellspacing="0" style="display: table !important; width: 100% !important; max-width: 100% !important;">

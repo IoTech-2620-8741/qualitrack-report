@@ -96,7 +96,7 @@ y el costo del dispositivo) quedan por validar con laboratorios reales.
 
 <div align="center">
   <a href="https://shorturl.at/vze0n">
-    <p class="apa-label">Figura 553</p>
+    <p class="apa-label">Figura 592</p>
     <p class="apa-title">Video About-the-Team de IoTech</p>
 
     <img src="../assets/img/end-of-report/video-about-the-team.jpg" alt="Video About-the-Team de IoTech" width="100%">
