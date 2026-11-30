@@ -178,6 +178,16 @@
             - [6.2.2.7. Services Documentation Evidence for Sprint Review](docs/chapter-vi.md#6227-services-documentation-evidence-for-sprint-review)
             - [6.2.2.8. Software Deployment Evidence for Sprint Review](docs/chapter-vi.md#6228-software-deployment-evidence-for-sprint-review)
             - [6.2.2.9. Team Collaboration Insights during Sprint](docs/chapter-vi.md#6229-team-collaboration-insights-during-sprint)
+        - [6.2.3. Sprint 3](docs/chapter-vi.md#623-sprint-3)
+            - [6.2.3.1. Sprint Planning 3](docs/chapter-vi.md#6231-sprint-planning-3)
+            - [6.2.3.2. Aspect Leaders and Collaborators](docs/chapter-vi.md#6232-aspect-leaders-and-collaborators)
+            - [6.2.3.3. Sprint Backlog 3](docs/chapter-vi.md#6233-sprint-backlog-3)
+            - [6.2.3.4. Development Evidence for Sprint Review](docs/chapter-vi.md#6234-development-evidence-for-sprint-review)
+            - [6.2.3.5. Testing Suite Evidence for Sprint Review](docs/chapter-vi.md#6235-testing-suite-evidence-for-sprint-review)
+            - [6.2.3.6. Execution Evidence for Sprint Review](docs/chapter-vi.md#6236-execution-evidence-for-sprint-review)
+            - [6.2.3.7. Services Documentation Evidence for Sprint Review](docs/chapter-vi.md#6237-services-documentation-evidence-for-sprint-review)
+            - [6.2.3.8. Software Deployment Evidence for Sprint Review](docs/chapter-vi.md#6238-software-deployment-evidence-for-sprint-review)
+            - [6.2.3.9. Team Collaboration Insights during Sprint](docs/chapter-vi.md#6239-team-collaboration-insights-during-sprint)
     - [6.3. Validation Interviews](docs/chapter-vi.md#63-validation-interviews)
         - [6.3.1. Diseño de Entrevista](docs/chapter-vi.md#631-diseño-de-entrevista)
         - [6.3.2 Registro de Entrevista](docs/chapter-vi.md#632-registro-de-entrevista)
@@ -188,8 +198,9 @@
 
 - [Conclusiones](../end-of-report/98-conclusions.md#conclusiones)
     - [Conclusiones y recomendaciones](../end-of-report/98-conclusions.md#conclusiones-y-recomendaciones)
+    - [Recomendaciones](../end-of-report/98-conclusions.md#recomendaciones)
     - [Video About-the-Team](../end-of-report/98-conclusions.md#video-about-the-team)
 
-- [Referencias](../end-of-report/99-bibliography.md#referencias)
+- [Bibliografía](../end-of-report/99-bibliography.md#bibliografía)
 
 - [Anexos](../annexes/annex-c-about-the-team-and-product-videos.md#anexos)

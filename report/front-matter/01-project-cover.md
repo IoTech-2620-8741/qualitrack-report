@@ -94,7 +94,7 @@ Proyecto
 
 **Período 202620**
 
-**Noviembre 2026**
+**Diciembre 2026**
 
 </div>
 </div>

@@ -177,3 +177,47 @@ El siguiente gráfico muestra la ramificación del repositorio durante la fase A
 <p align="center"><img src="../assets/img/front-matter/network-graph-insights-av2.png" alt="Network Graph AV2" width="100%"></p>
 
 *Figura: Network Graph del repositorio qualitrack-report durante el AV2.*
+
+<div style="page-break-after: always;"></div>
+
+### Reporte de colaboración de la entrega del TB2
+
+Durante esta cuarta y última etapa de elaboración del informe, correspondiente al TB2, el equipo IoTech completó el Capítulo VI con el Sprint 3: su planificación, el Sprint Backlog del nuevo tablero de Jira con tareas de 4 a 8 horas y las evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue y colaboración de los productos, incluido el despliegue del Edge Service 2.0.0 con su dashboard. Además, agregó al Capítulo III las historias de las funciones del sprint, actualizó los Capítulos IV y V según lo implementado, amplió las entrevistas de validación, numeró y tituló en formato APA las figuras y tablas del informe, reescribió las conclusiones como un solo conjunto alineado con las hipótesis del Lean UX Process y actualizó la sección Student Outcome, la bibliografía con sus citas en el texto y la carátula.
+
+El trabajo se realizó de manera iterativa, evidenciado en los commits del repositorio, donde cada integrante contribuyó en distintas secciones mediante ramas de feature que se integran en develop con pull requests.
+
+**Billy Jake Ruiz Madrid**
+
+Billy documentó el Sprint 3 en el Capítulo VI, desde el Sprint Planning 3 y el Sprint Backlog del nuevo tablero de Jira hasta las evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue y colaboración, incluidas las capturas de un entorno local con los dispositivos simulados en Wokwi. Agregó al Capítulo III las 16 historias de las funciones del sprint, actualizó el Tactical-Level Domain-Driven Design del Capítulo IV y el diseño de los dispositivos IoT del Capítulo V (el ventilador del Monitor de Contenedor y la alarma de intrusión del Monitor de Ambiente), y escribió la sección Student Outcome del TB2, las conclusiones y recomendaciones alineadas con las hipótesis del Lean UX Process y la bibliografía con sus citas en el texto.
+
+**Vitaly Baca Camargo Arturo**
+
+Vitaly registró en la sección Validation Interviews la entrevista de validación con Mario Baca, supervisor de productos farmacéuticos en un centro de diagnóstico de São Paulo, con su percepción de los dispositivos, de la aplicación web y de la aplicación móvil.
+
+**Fabrizio Alexander Cutiri Agüero**
+
+Fabrizio reemplazó el control del ventilador del Monitor de Contenedor por el actuador de relé del framework y corrigió el manejo de las fallas del sensor de calidad de aire del Monitor de Ambiente, con sus pruebas; este trabajo se documenta en las evidencias del Sprint 3 del Capítulo VI.
+
+**Dyron Huapaya Galindo**
+
+Dyron cerró el AV2 con la versión 3.0.0 del informe, registrada en el README y en el historial de versiones, y redujo el tamaño de las capturas de las evaluaciones según heurísticas, que ocupaban demasiado espacio en el PDF. Además, corrigió en la Web Application y la Mobile Application la mayoría de los problemas de esas evaluaciones y desarrolló el dashboard del Edge Service servido por HTTPS; este trabajo se documenta en las evidencias del Sprint 3 del Capítulo VI.
+
+**Henry Jaredt Montes Ramos**
+
+Henry participó en el Sprint Planning 3 del Capítulo VI como líder del aspecto Laboratory Management en la matriz Aspect Leaders and Collaborators del sprint.
+
+**Yaku Mateo Guzmán Cabrejos**
+
+Yaku participó en el Sprint Planning 3 del Capítulo VI como líder del aspecto Equipment Management en la matriz Aspect Leaders and Collaborators del sprint.
+
+**Giovany Smith Torres Apolinario**
+
+Giovany agregó el sensor de luz BH1750 al Monitor de Ambiente, con la luminosidad del ambiente en el Edge Service y la simulación del sensor en Wokwi; este trabajo se documenta en las evidencias del Sprint 3 del Capítulo VI.
+
+**Franco Mauricio López Roman**
+
+Franco actualizó en la sección Validation Interviews los resúmenes de las entrevistas con César y Liz, profesionales del área de calidad farmacéutica y de un almacén hospitalario, con su percepción de los dispositivos y de las aplicaciones, en lugar del resumen de sus entrevistas del Capítulo II.
+
+**Adrian Alonso Quiroz Caceres**
+
+Adrian numeró y tituló en formato APA las figuras y tablas de todo el informe, con un script que mantiene su numeración en orden, reformateó la lista de referencias y las citas de DIGEMID, y evitó que las figuras y tablas del Capítulo II se corten entre páginas.

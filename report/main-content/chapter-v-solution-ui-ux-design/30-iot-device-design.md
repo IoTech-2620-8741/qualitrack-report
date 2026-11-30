@@ -7,7 +7,7 @@ luz), de ejecutar acciones automáticas sobre los contenedores (ventilación y a
 accesos mediante RFID. La solución está compuesta por dos nodos con ESP32 (**Monitor de Ambiente** y **Monitor de
 Contenedor**) y un **Edge**, una Raspberry Pi 4 que recibe los datos de los nodos y los reenvía a la nube.
 
-Para el diseño metodológico se adopta el enfoque de los 12 pasos propuesto por Balestrieri et al. (2021), aplicado **al
+Para el diseño metodológico se adopta el enfoque de los 12 pasos propuesto por Balestrieri et al. (2018), aplicado **al
 conjunto de la solución IoT**. Las decisiones se relacionan con la arquitectura de información (estados `NORMAL`,
 `WARNING` y `CRITICAL`, perfil ambiental, alertas por incidente y estado de conexión *Requiere revisión*) y con la guía
 de estilos para las interfaces físicas de los dispositivos IoT (colores, patrones de LED, sonidos y pantalla OLED).
@@ -115,13 +115,13 @@ de estilos para las interfaces físicas de los dispositivos IoT (colores, patron
 
 | Parámetro Físico          | Modelo de Componente                                              | Justificación e Integración Técnica                                                                                                                                                                                                     |
 |---------------------------|-------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Movimiento**            | Sensor PIR HC-SR501                                               | Salida digital con alcance de 3 a 7 m y consumo en reposo de microamperios. Se conecta a un GPIO del ESP32.                                                                                                                             |
-| **Calidad de aire**       | Módulo MQ-135                                                     | Salida analógica sensible a amoníaco, benceno y otros gases. Su salida llega a 5 V, por lo que se reduce con un divisor resistivo (2.2 kΩ y 3.3 kΩ a tierra, ≈ 3.0 V) antes del ADC del ESP32. Requiere precalentamiento y calibración. |
-| **Temperatura y humedad** | Sensor digital DHT22                                              | Salida de un solo hilo con exactitud de ±0.5 °C y ±2 % HR, suficiente para los rangos de un contenedor, incluida la cadena de frío. Se alimenta con 3.3 V, el nivel de los GPIO del ESP32.                                              |
-| **Luz**                   | Sensor BH1750                                                     | Salida digital I2C con resolución de 1 lux, adecuada para detectar aperturas o exposición a luz en el contenedor.                                                                                                                       |
-| **Identificación**        | Lector RFID RC522                                                 | Lee etiquetas de 13.56 MHz a corta distancia por SPI. Permite controlar quién abre cada contenedor.                                                                                                                                     |
-| **Interfaz Local**        | Pantalla OLED SSD1306, LED RGB y buzzer                           | La OLED muestra el estado y los valores en el contenedor. El LED RGB de cada nodo comunica el estado de un vistazo y el buzzer refuerza las alertas.                                                                                    |
-| **Actuación**             | Servos SG90 (cierre e indicador) y ventilador de 5 V con transistor 2N2222 | El servo de cierre abre o cierra el contenedor. El ventilador se maneja con PWM a través del transistor (resistencia de base de 1 kΩ), ya que el pin no puede alimentarlo directamente: gira a media velocidad en ventilación y a velocidad completa en enfriamiento, y un diodo 1N4007 protege al transistor cuando se detiene. El servo indicador muestra esa velocidad. |
+| **Movimiento**            | Sensor PIR HC-SR501 (Ada, 2025)                                               | Salida digital con alcance de 3 a 7 m y consumo en reposo de microamperios. Se conecta a un GPIO del ESP32.                                                                                                                             |
+| **Calidad de aire**       | Módulo MQ-135 (Hanwei Electronics, s.f.)                                                     | Salida analógica sensible a amoníaco, benceno y otros gases. Su salida llega a 5 V, por lo que se reduce con un divisor resistivo (2.2 kΩ y 3.3 kΩ a tierra, ≈ 3.0 V) antes del ADC del ESP32. Requiere precalentamiento y calibración. |
+| **Temperatura y humedad** | Sensor digital DHT22 (Aosong Electronics, s.f.)                                              | Salida de un solo hilo con exactitud de ±0.5 °C y ±2 % HR, suficiente para los rangos de un contenedor, incluida la cadena de frío. Se alimenta con 3.3 V, el nivel de los GPIO del ESP32.                                              |
+| **Luz**                   | Sensor BH1750 (ROHM Semiconductor, 2011)                                                     | Salida digital I2C con resolución de 1 lux, adecuada para detectar aperturas o exposición a luz en el contenedor.                                                                                                                       |
+| **Identificación**        | Lector RFID RC522 (NXP Semiconductors, 2016)                                                 | Lee etiquetas de 13.56 MHz a corta distancia por SPI. Permite controlar quién abre cada contenedor.                                                                                                                                     |
+| **Interfaz Local**        | Pantalla OLED SSD1306 (Solomon Systech, 2008), LED RGB y buzzer                           | La OLED muestra el estado y los valores en el contenedor. El LED RGB de cada nodo comunica el estado de un vistazo y el buzzer refuerza las alertas.                                                                                    |
+| **Actuación**             | Servos SG90 de cierre e indicador (Tower Pro, s.f.) y ventilador de 5 V con transistor 2N2222 | El servo de cierre abre o cierra el contenedor. El ventilador se maneja con PWM a través del transistor (resistencia de base de 1 kΩ), ya que el pin no puede alimentarlo directamente: gira a media velocidad en ventilación y a velocidad completa en enfriamiento, y un diodo 1N4007 protege al transistor cuando se detiene. El servo indicador muestra esa velocidad. |
 
 #### Paso 9: Elección del microcontrolador y transceptores de radio del dispositivo
 
@@ -130,8 +130,8 @@ de estilos para las interfaces físicas de los dispositivos IoT (colores, patron
 
 | Rol en la Red                           | Modelo de Hardware     | Transceptor Integrado           | Justificación Metodológica                                                                                                                                                                                    |
 |-----------------------------------------|------------------------|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Nodo Sensor (Ambiente y Contenedor)** | ESP32 DevKit           | Wi-Fi 2.4 GHz (802.11 b/g/n)    | SoC de 32 bits de doble núcleo con radio integrado, ADC de 12 bits y buses I2C, SPI, PWM y de un solo hilo. Sus 520 KB de SRAM permiten ejecutar a la vez el stack Wi-Fi, las lecturas y la lógica de reglas. |
-| **Concentrador (Edge)**                 | Raspberry Pi 4 Model B | Wi-Fi de doble banda + Ethernet | Computadora de placa única de 1.5 GHz (ARM Cortex-A72) con capacidad para ejecutar el servicio Edge, recibir varios nodos en paralelo, guardar lecturas pendientes y reenviarlas por HTTPS a la nube.         |
+| **Nodo Sensor (Ambiente y Contenedor)** | ESP32 DevKit (Espressif Systems, 2026a, 2026b)           | Wi-Fi 2.4 GHz (802.11 b/g/n)    | SoC de 32 bits de doble núcleo con radio integrado, ADC de 12 bits y buses I2C, SPI, PWM y de un solo hilo. Sus 520 KB de SRAM permiten ejecutar a la vez el stack Wi-Fi, las lecturas y la lógica de reglas. |
+| **Concentrador (Edge)**                 | Raspberry Pi 4 Model B (Raspberry Pi Ltd., 2026) | Wi-Fi de doble banda + Ethernet | Computadora de placa única de 1.5 GHz (ARM Cortex-A72) con capacidad para ejecutar el servicio Edge, recibir varios nodos en paralelo, guardar lecturas pendientes y reenviarlas por HTTPS a la nube.         |
 
 #### Paso 10: Definición de los algoritmos de procesamiento de datos
 
@@ -199,7 +199,7 @@ componentes utilizados y cómo se conectan con el ESP32 de cada nodo.
 
 **Diseño del circuito:**
 
-En la siguiente imagen, elaborada en Cirkit Designer, se muestran los dos nodos de la solución. A la izquierda, el
+En la siguiente imagen, elaborada en Cirkit Designer (Cirkit Design LLC, s.f.), se muestran los dos nodos de la solución. A la izquierda, el
 **Monitor de Ambiente** (PIR, MQ-135, buzzer y LED RGB). A la derecha, el **Monitor de Contenedor** (OLED, BH1750,
 RC522, DHT, servo, ventilador con transistor, LED RGB y buzzer).
 
@@ -391,7 +391,7 @@ El diseño pasó por dos iteraciones:
   sola entrada USB-C (2 A); el ventilador se conmuta con un transistor 2N2222 en lugar de relés; el servo SG90 traba la
   puerta en lugar de mover una compuerta; y el panel del marco incorpora la pantalla OLED, el lector RFID y el buzzer.
   El enfriamiento se representa con la ventilación del gabinete, lo que simplifica la alimentación y deja un prototipo
-  que se puede armar y simular en Wokwi.
+  que se puede armar y simular en Wokwi (Wokwi, s.f.-b).
 
 <p class="apa-label">Figura 315</p>
 <p class="apa-title">Plano general del Monitor de Contenedor, prototipo v2</p>

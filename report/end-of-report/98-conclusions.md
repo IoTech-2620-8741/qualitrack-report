@@ -1,54 +1,102 @@
 # Conclusiones
 ## Conclusiones y recomendaciones
 
-**AV1:**
+QualiTrack se planteó para cerrar la brecha descrita en el Lean UX Problem Statement (sección 1.2.2.1): en los
+laboratorios y almacenes farmacéuticos, el monitoreo de las condiciones ambientales, la detección de una desviación, la
+respuesta ante ella y su registro ocurren en procesos separados, lo que alarga el tiempo entre la aparición de una
+condición irregular y la acción que la atiende. Al cierre del proyecto, la solución integra en un solo flujo dos
+dispositivos IoT, el Edge Service de la estación local, el Cloud REST API y las aplicaciones web y móvil, construidos
+en tres sprints y publicados en su versión final. Las conclusiones se presentan según las ocho hipótesis de la sección
+1.2.2.3, con lo que se construyó para cada una y la evidencia obtenida; las recomendaciones recogen lo que todavía falta
+validar.
 
- Durante esta primera etapa se logró consolidar una base sólida para **QualiTrack**, integrando la investigación de usuarios con los artefactos de UX, el diseño del dominio mediante **Ubiquitous Language y Event Storming**, la definición de **Bounded Contexts** y su representación mediante **C4**, además de un **Product Backlog trazable y priorizado**. Este trabajo permitió relacionar las necesidades del sector farmacéutico con funcionalidades concretas de monitoreo IoT, trazabilidad, inventario y control de desviaciones, estableciendo una arquitectura y una planificación coherentes para continuar con el desarrollo de la solución.
+**Hipótesis 1 — Dispositivo IoT de monitoreo ambiental.** Se construyeron dos dispositivos sobre ESP32 y el ModestIoT
+Nano Framework: el Monitor de Ambiente mide la temperatura, la humedad, la calidad del aire, la luminosidad y el
+movimiento, y el Monitor de Contenedor mide la temperatura, la humedad y la luminosidad y registra con su lector RFID
+quién lo abre. Ambos envían sus lecturas sin intervención del personal y se comprobaron en simulación con Wokwi, de
+punta a punta hasta la Web Application. En la entrevista de validación, el analista de control de calidad valoró saber
+en pocos segundos si el laboratorio está bien y consideró que la plataforma le ahorraría tiempo frente a sus formatos
+físicos y archivos Excel, lo que apoya la hipótesis. La reducción de los registros manuales todavía debe medirse con
+los dispositivos físicos en un laboratorio.
 
-**TB1:**
+**Hipótesis 2 — Control automático mediante actuadores.** Ante una desviación, los dispositivos actúan sin esperar a
+una persona: el Monitor de Contenedor enciende su ventilador en ventilación o en enfriamiento según la severidad,
+cambia el color de su LED y hace sonar su buzzer en estado crítico, y el Monitor de Ambiente activa una alarma de
+intrusión cuando detecta movimiento con la sala a oscuras. Cada acción se envía al Edge con la métrica y el estado que
+la causaron. Lo más importante por aprender, según el Lean UX Canvas, era si los usuarios confían en que el dispositivo
+actúe solo: el analista entrevistado no manifestó incomodidad con ninguna acción automática y valoró que los equipos
+corrijan el problema de forma autónoma, por lo que la aceptación de la hipótesis quedó validada. El tiempo de primera
+respuesta aún debe medirse en un piloto.
 
-En esta etapa el diseño de QualiTrack se trasladó a productos desplegados. El **Capítulo V** definió la guía de estilos para la web, el móvil y los dispositivos IoT, la arquitectura de información, el diseño de la Landing Page y de las aplicaciones (wireframes, wireflows, mock-ups, user flows y prototipos) y el diseño de los dispositivos IoT con el enfoque de 12 pasos: un **Monitor de Ambiente** y un **Monitor de Contenedor** basados en ESP32, conectados a un **Edge** en Raspberry Pi 4 que conserva las lecturas cuando no hay conexión a Internet. El **Capítulo VI** documentó la configuración del entorno, GitFlow, Conventional Commits, las convenciones de código y la configuración de despliegue.
+**Hipótesis 3 — Procesamiento local de reglas.** Las reglas se evalúan en el propio microcontrolador con el RulesEngine
+del framework y los umbrales del perfil que el nodo lee del Edge, con histéresis para no alternar de estado en el borde
+de un límite. Si el Edge no responde o el nodo aún no tiene su perfil, sigue evaluando las lecturas y actuando con su
+perfil por defecto, de modo que la detección y la primera respuesta no dependen de la red. La hipótesis se cumple en la
+simulación; falta comprobarla ante interrupciones reales de la conexión.
 
-En el **Sprint 1** el equipo completó 101 User Stories (190 Story Points) y 182 tareas. Se publicó la **Landing Page** en GitHub Pages y la **Web Application** en Firebase Hosting, integrada con el **RESTful API** desplegado en Azure Container Apps con su base de datos en Azure Database for MySQL, documentado con Swagger y desplegado de forma continua con GitHub Actions. Con ello, los responsables de calidad, operarios y auditores ya pueden registrar su laboratorio, supervisar las condiciones ambientales, controlar materiales y lotes y atender alertas desde una aplicación desplegada, lo que confirma la viabilidad de la arquitectura definida en el Capítulo IV.
+**Hipótesis 4 — Edge Service con almacenamiento temporal.** El Edge Service de la estación local guarda en SQLite cada
+lectura y cada acción de los nodos y las sincroniza con el Cloud REST API; mientras la nube no las acepta, las conserva
+y vuelve a enviarlas. Esto se observó en las pruebas del Sprint 3: cuando la nube rechazó por un error las lecturas que
+causaban la recurrencia de una alerta, el Edge las mantuvo pendientes y las reenvió sin perder datos hasta que el error
+se corrigió. Desde su versión 2.0.0, el Edge también sigue recibiendo y guardando las lecturas mientras espera su
+vinculación con el Gateway, lo que sostiene la hipótesis.
 
-**AV2:**
+**Hipótesis 5 — Configuración de parámetros y respuestas automáticas.** Los responsables de calidad definen desde la
+Web Application los umbrales de cada ambiente, incluida la luminosidad, y las reglas de actuación de sus dispositivos en
+perfiles versionados, además de los parámetros BPM de los equipos de proceso. Los nodos leen del Edge la versión
+vigente de su perfil y la aplican sin cambiar su firmware. En la entrevista de validación, el analista se sintió seguro
+configurando por sí mismo los perfiles ambientales, lo que apoya la hipótesis.
 
-En esta etapa QualiTrack incorporó la capa IoT y conectó sus aplicaciones a servicios reales. En el **Sprint 2** el equipo completó 115 User Stories (219 Story Points) y 521 tareas, organizando el trabajo por Bounded Context. Se desarrollaron las **Embedded Applications** del **Monitor de Ambiente** y del **Monitor de Contenedor** sobre el ModestIoT Nano Framework, simuladas en Wokwi, que reaccionan localmente ante una desviación y envían sus lecturas al **Edge Service**, preparado para la estación local con Docker Compose. El Edge autentica a cada dispositivo con su propia API key, le entrega su perfil y sincroniza las lecturas con el **Cloud REST API**, desplegado en Azure con todos los Bounded Contexts del negocio. Sobre esos servicios se publicaron la **Web Application** 2.5.0 en Firebase Hosting y la primera versión estable de la **Mobile Application**, distribuida con Firebase App Distribution, y cinco de los productos cuentan con suites de pruebas automatizadas que se ejecutan en GitHub Actions, con más de 1 400 pruebas.
+**Hipótesis 6 — Monitoreo web con historial y alertas.** La Web Application reúne el estado actual de cada ambiente y
+contenedor, con sus lecturas, su luminosidad y el estado de su cerradura, junto con el historial de mediciones, las
+alertas con su recurrencia y las acciones ejecutadas por los dispositivos. El analista entrevistado iniciaría su turno
+revisando solo el dashboard, entendió sin explicación el gráfico de desviaciones y prefirió el gráfico de picos para
+ubicar la fecha exacta en que una variable salió de especificación. Las evaluaciones según heurísticas encontraron 14
+problemas de usabilidad en la aplicación web, y la mayoría se corrigió en el Sprint 3. La hipótesis se considera
+validada.
 
-La solución también se contrastó con usuarios. La entrevista de validación con un analista de control de calidad confirmó que el mayor valor percibido es tener la información a la mano para decidir con rapidez, y señaló como oportunidades la capacidad del contenedor, las alertas por color y el gráfico de picos en los reportes. Las evaluaciones heurísticas identificaron 14 problemas en la aplicación web y 11 en la aplicación móvil, y el **Capítulo V** se actualizó con el diseño de los dispositivos tal como se construyeron. Con ello se obtuvo la primera versión integrada de QualiTrack; queda pendiente comprobarla con los dispositivos físicos, ya que en este sprint los nodos se validaron en simulación.
+**Hipótesis 7 — Aplicación móvil y notificaciones.** La Mobile Application muestra en su inicio las alertas y los
+dispositivos en línea, la telemetría de cada dispositivo frente a su rango y el detalle de cada alerta, y se distribuye
+con Firebase App Distribution. La respuesta del analista fue favorable: reemplazaría con ella la pantalla fija de la que
+hoy depende y la usaría fuera del horario laboral para monitorear cada cierto tiempo. Sin embargo, las notificaciones
+push de las desviaciones (TS85 y US87) no se completaron, por lo que la hipótesis está validada solo en parte: el acceso
+remoto al estado de las áreas se logró, pero la atención oportuna de una alerta sin abrir la aplicación todavía no.
 
- ## Recomendaciones
+**Hipótesis 8 — Trazabilidad y reportes ambientales.** QualiTrack conserva en orden cronológico las mediciones, las
+desviaciones, las alertas y sus recurrencias, las acciones automáticas, las atenciones del personal y los registros de
+auditoría, y el generador de reportes los reúne en reportes PDF. El analista consideró completo el historial de alertas
+y señaló que, ante una auditoría, presentaría el reporte PDF impreso, lo que apoya la hipótesis.
 
-**AV1:**
+En conjunto, de los tres criterios de éxito del Problem Statement, el primero, que una desviación active una respuesta
+automática sin intervención manual, se comprobó en la simulación. Los otros dos, que el personal deje los registros
+manuales y consulte el historial directamente desde QualiTrack, dependen de un piloto con los dispositivos físicos. Del
+mismo modo, los Business Outcome Assumptions de la sección 1.2.2.2 (los clientes piloto, la conversión a la suscripción
+y el costo del dispositivo) quedan por validar con laboratorios reales.
 
- - Mantener una **trazabilidad clara y consistente** entre la investigación, los artefactos de UX, los Bounded Contexts, la arquitectura C4 y el Product Backlog.
-- Mantener actualizado el **Product Backlog** conforme se obtengan nuevos resultados de validaciones con usuarios y decisiones técnicas.
-- Continuar utilizando **Event Storming y Domain-Driven Design** para validar y ajustar los Bounded Contexts conforme evolucione el proyecto.
-- Asegurar que la arquitectura C4 y los componentes técnicos mantengan coherencia con la separación de dominios definida previamente.
-- Priorizar en la siguiente etapa el desarrollo del **Landing Page y los principales flujos del frontend**, comenzando por funcionalidades de alto valor y con menores dependencias.
-- Realizar una revisión integral de consistencia antes de la entrega final, verificando que los capítulos de investigación, dominio, arquitectura y backlog estén correctamente relacionados.
+## Recomendaciones
 
-**TB1:**
-
-- Implementar en el Sprint 2 el **Edge API** (Flask, Peewee y SQLite) y las **Embedded Applications** de los dos dispositivos, junto con el prototipo físico, para que la telemetría que hoy consume la Web Application provenga de los dispositivos IoT.
-- Desplegar la primera versión de la **aplicación móvil** con los flujos ya diseñados en el Capítulo V.
-- Incorporar **pruebas automatizadas** de la Web Application, que en el Sprint 1 se verificó de forma manual, para complementar la suite del RESTful API.
-- Realizar las **entrevistas de validación** y las evaluaciones heurísticas con usuarios de ambos segmentos, y ajustar el Product Backlog según sus resultados.
-- Mantener alineados el diseño (Capítulos IV y V) y la implementación a medida que se agreguen el Edge, los dispositivos y la aplicación móvil.
-
-**AV2:**
-
-- Construir el **prototipo físico** de los dos dispositivos e instalar el Edge Service en la Raspberry Pi 4 para comprobar el flujo completo con dispositivos reales, desde la lectura del sensor hasta la Web Application y la Mobile Application.
-- Corregir los problemas de severidad 3 de las **evaluaciones heurísticas** (cuatro en la aplicación web y uno en la móvil) y unificar los nombres de los estados y acciones entre ambas aplicaciones.
-- Completar las **entrevistas de validación** con el personal operativo de laboratorios y almacenes, y validar con usuarios la capacidad del contenedor, las alertas por color y el gráfico de picos en los reportes.
-- Agregar pruebas automatizadas a la Embedded Application del **Monitor de Contenedor**, como las del Monitor de Ambiente, y pruebas de aceptación de las User Stories.
-- Mantener alineados el diseño de los Capítulos IV y V, la implementación y los contratos entre los dispositivos, el Edge y la nube durante el Sprint 3.
+- **Piloto con dispositivos físicos (hipótesis 1 a 4):** construir los dos dispositivos e instalar el Edge Service en
+  una Raspberry Pi 4 en un laboratorio piloto, para medir la reducción de los registros manuales, el tiempo de primera
+  respuesta y el comportamiento de los nodos y del Edge ante interrupciones reales de la red.
+- **Notificaciones push (hipótesis 7):** completar TS85 y US87 y validar con responsables de calidad que la notificación
+  de una desviación les llegue a tiempo cuando no están en el laboratorio.
+- **Sugerencias de la validación (hipótesis 6 y 8):** diferenciar por colores en los gráficos cuándo una variable se
+  acerca a su límite y cuándo sale de especificación, e incluir el gráfico de picos en los reportes PDF, como propuso el
+  analista entrevistado.
+- **Capacidad del contenedor (hipótesis 1):** revisar las dimensiones del Monitor de Contenedor frente a los volúmenes de
+  un lote farmacéutico, la principal inquietud de la entrevista de validación.
+- **Usabilidad (hipótesis 6 y 7):** corregir los problemas pendientes de las evaluaciones según heurísticas, como la
+  edición de los parámetros BPM en la aplicación web y el orden de las alertas en la aplicación móvil.
+- **Más validación (todas las hipótesis):** ampliar las entrevistas de validación a más usuarios de ambos segmentos, en
+  especial al personal operativo, y validar con un auditor el reporte PDF como evidencia de cumplimiento BPM.
+- **Modelo de negocio:** contrastar en los pilotos los Business Outcome Assumptions, en especial la conversión de los
+  pilotos a la suscripción mensual y el costo del dispositivo por área de S/ 300 o menos.
 
 ## Video About-the-Team
 
 <div align="center">
   <a href="https://shorturl.at/vze0n">
-    <p class="apa-label">Figura 553</p>
+    <p class="apa-label">Figura 592</p>
     <p class="apa-title">Video About-the-Team de IoTech</p>
 
     <img src="../assets/img/end-of-report/video-about-the-team.jpg" alt="Video About-the-Team de IoTech" width="100%">
