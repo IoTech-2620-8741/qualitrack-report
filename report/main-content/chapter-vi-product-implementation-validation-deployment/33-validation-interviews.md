@@ -359,19 +359,18 @@ Finalmente, destacó que ambas aplicaciones son intuitivas y visuales, y se sent
         </tr>
         <tr>
             <td>Duración de la entrevista<br></td>
-            <td>24:40 min</td>
+            <td>23:40 min</td>
         </tr>
         <tr>
             <td>Resumen</td>
             <td>
-                Liz Aliaga, de 45 años y 20 años de experiencia en sector farmacéutico, trabaja en un hospital público de Jesús María, Lima, a cargo de 1,900 medicamentos. Sus tres responsabilidades principales son: velar que el paciente reciba medicamentos efectivos y seguros, mantener medicamentos en condiciones adecuadas según normativa regulatoria, garantizar correcta administración como bienes del Estado. A diferencia de laboratorios de producción, no recibe materias primas sino medicamentos terminados con certificado. Los medicamentos llegan por licitación y compras institucionales a través de 26 farmacias del hospital. Utiliza computadoras, tablas de control, termómetros, hidroxicóticos y cadenas de frío. Comunica por correos electrónicos y teléfono (WhatsApp no oficial). Reporta no tener dificultades ni frustraciones.
-                Cada medicamento ingresa con documentación completa: ficha técnica, buenas prácticas de manufactura, certificados del país de origen, registro de Dijaní, y controles de la empresa productora. Liz verifica cumplimiento de todos requisitos según normativa. Para diferenciar recepciones del mismo medicamento, utiliza sistema "FIFO Peso": si recibe lote hoy, es el primero a distribuir; si llega otro mañana, entra en segundo lugar. Información de proveedor, fechas y estado viene determinada por procesos de compra y licitación donde se especifica cuándo ingresa, qué documentación trae y qué requisitos cumple. Todos los productos tienen mismos requisitos estandarizados.
-                Liz realiza checklist riguroso: si encuentra envase dañado, caja humedecida, blisters con comprimidos partidos o con cambio de color, devuelve todo el lote. Para cantidades grandes, utiliza sistemas de muestreo: toma una cajita de cada lado. Si identifica problema, devuelve toda remesa. Medicamentos rechazados se registran en libro con lote, fecha y código. Si proveedor reenvía, debe ser con otro lote diferente, también registrado. Garantiza trazabilidad completa: problema con lote específico nunca vuelve a ser aceptado.
-                Información de medicamentos consultada frecuentemente: estabilidad, protección de luz, cadena de frío. Valida detalles como "si producto es oxidado, solo reconstituyese en cloruro para mantener estabilidad". Como usuario del hospital, no necesita conocer toda cadena de personal de producción. Lo que valida es información en documentos y caja: farmacéutico que produjo y director técnico que aseguró calidad. En plantas de producción: químicos farmacéuticos certifican insumos, producción, control de calidad, más director técnico.
-                Características adicionales:
-                - Utiliza computadoras, laptops corporativas con windows 11, celular android y tablets
-                - Navegador preferido: Microsoft Edge
-                - Canales de comunicación: microsoft temas y outlook corporativo
+                Durante la sesión, se presentaron los componentes principales de la solución QualiTrack a Liz, profesional que trabaja en un hospital y maneja el almacenamiento y la trazabilidad de medicamentos terminados, para validar el contenedor, el monitor de ambiente y la plataforma web. La entrevista, dirigida por Franco López, tuvo como objetivo recoger su opinión sobre la pertinencia de los dispositivos y el valor de las funcionalidades. La versión móvil no pudo evaluarse por problemas durante la demostración.
+
+En la evaluación de los dispositivos, la entrevistada preguntó para qué producto y rango de temperatura (2 a 8 °C) se diseñó el contenedor y en qué tipo de almacén se usaría. Consideró que no le serviría para el almacén de su hospital, que maneja unos 1.500 ítems, pero sí como dispensador pequeño o en una clínica. Del monitor de ambiente indicó que cumple los criterios y que es útil en áreas de poca circulación, como las de refrigeración de vacunas o reactivos, pero no en entornos institucionales con mucha gente, donde el sensor de movimiento se activaría todo el tiempo.
+
+Respecto a la plataforma web, señaló que el dashboard le da la información que necesita y que la trazabilidad cumple lo que requiere un almacén. Sobre las alertas, indicó que todas son prioridad y que la temperatura y la humedad deberían mostrarse relacionadas. Consideró que la solución sería más útil en almacenes sin personal, como los de aduanas, o con un personal de guardia que reciba las alertas.
+
+Finalmente, como principal oportunidad de mejora señaló el aspecto visual: lo vio muy estandarizado y genérico, y recomendó añadir elementos propios que le den personalidad. Definir el público objetivo de cada dispositivo, ampliar el contenedor para hospitales grandes, relacionar temperatura y humedad en las alertas y personalizar el diseño se identificaron como las principales oportunidades de mejora.
            </td>
         </tr>
     </tbody>
