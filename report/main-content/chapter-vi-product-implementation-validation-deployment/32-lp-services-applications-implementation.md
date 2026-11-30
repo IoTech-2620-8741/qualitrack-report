@@ -6007,3 +6007,76 @@ Commits relacionados con las pruebas en este sprint (112):
 | Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | feature/​framework-1.3.0 | 90f3c8c | test: build the host tests against the framework 1.3.0 | run_​all.sh downloads the framework v1.3.0 and also links Json​Telemetry​Writer, Json​Parser and Diagnostics​Telemetry​Package, which Device and Http​Gateway​Client need since 1.2.0. The fake Arduino.h of… | 25/11/2026 |
 | Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | fix/​long-edge-configuration | d594d41 | test​(edge-configuration): apply a configuration longer than the response buffer of the framework | — | 27/11/2026 |
 | Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | feature/​motion-siren | 11deccf | feat​(alarm): sound a siren and blink the LED red on a motion in the dark | A motion in the dark now starts an intrusion alarm instead of a single 3 k​Hz beep: the buzzer sounds a fire-truck siren (600 to 1500 Hz and back every two seconds, in 100 ms steps) and the RGB LED… | 28/11/2026 |
+
+#### 6.2.3.6. Execution Evidence for Sprint Review
+
+En este sprint QualiTrack completó el flujo de punta a punta de sus dispositivos. El Monitor de Ambiente mide la luz de la sala y, con la luz apagada, envía el movimiento al Edge y activa la alarma de intrusión; el Monitor de Contenedor abre su cerradura solo con una tarjeta RFID autorizada y avisa cada apertura y cierre. El Edge Service, en su versión 2.0.0, se vincula con su Edge Gateway y registra sus nodos desde un dashboard, sin editar su configuración. La Web Application, en su versión 2.10.1, muestra la luminosidad de cada ambiente, el estado de la cerradura de cada contenedor, la recurrencia de las alertas y el uso de dispositivos IoT del plan.
+
+La revisión del sprint verificó estos flujos en un entorno local con los datos del laboratorio de demostración SENKA LAB: el Cloud REST API 2.2.0 sobre una copia de su base de datos, la Web Application 2.10.1, el Edge Service 2.0.0 y los dos nodos ESP32 simulados en Wokwi, conectados al Edge como en una estación real. Las capturas siguientes muestran ese recorrido: la vinculación del Edge, la configuración de la luminosidad, la apertura de un contenedor con la tarjeta RFID, la alerta de luminosidad que recurre y el movimiento detectado con la sala a oscuras.
+
+- **Landing Page:** [https://iotech-2620-8741.github.io/qualitrack-website/](https://iotech-2620-8741.github.io/qualitrack-website/)
+- **Web Application:** [https://qualitrack-iotech.web.app](https://qualitrack-iotech.web.app)
+- **Cloud REST API (Swagger UI):** [QualiTrack Swagger Documentation](https://iotech-qualitrack-api.wonderfulocean-c1f38f8b.chilecentral.azurecontainerapps.io/swagger-ui/index.html)
+- **Mobile Application:** [IoTech-2620-8741/qualitrack-mobile-application](https://github.com/IoTech-2620-8741/qualitrack-mobile-application)
+- **Edge Service:** [IoTech-2620-8741/qualitrack-edge-service](https://github.com/IoTech-2620-8741/qualitrack-edge-service)
+- **Embedded Application del Monitor de Ambiente:** [IoTech-2620-8741/qualitrack-embedded-environment-monitor](https://github.com/IoTech-2620-8741/qualitrack-embedded-environment-monitor) · [proyecto en Wokwi](https://wokwi.com/projects/480697842499374081)
+- **Embedded Application del Monitor de Contenedor:** [IoTech-2620-8741/qualitrack-embedded-container-monitor](https://github.com/IoTech-2620-8741/qualitrack-embedded-container-monitor) · [proyecto en Wokwi](https://wokwi.com/projects/480802699328400385)
+
+**Edge Service**
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/edge-dashboard-sign-in.jpg" alt="Edge Service - Dashboard sign in" width="100%">
+  <p><em>Figura: Inicio de sesión del dashboard del Edge. Esta vista evidencia que el técnico de la estación vincula el Edge, y luego inicia sesión, con el DEVICE ID y la API KEY de su Edge Gateway, que el Edge valida con Cloud antes de guardarlos.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/edge-dashboard-status-unregistered.jpg" alt="Edge Service - Nodes to register" width="100%">
+  <p><em>Figura: Estado del Edge recién vinculado. Esta vista evidencia el Edge Gateway EDGE-001 vinculado, su salud, la hora de la última sincronización y los dos nodos que Cloud le asigna en el ambiente ALM-MP-01, listos para registrarse desde el dashboard.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/edge-dashboard-status.jpg" alt="Edge Service - Registered nodes" width="100%">
+  <p><em>Figura: Nodos registrados en el Edge. Esta vista evidencia el Monitor de Contenedor y el Monitor de Ambiente registrados en el Edge, que desde ese momento autentican sus lecturas con su propia API key.</em></p>
+</div>
+
+**Web Application**
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/web-edge-gateway-api-key.jpg" alt="Web Application - Edge Gateway API key" width="100%">
+  <p><em>Figura: Detalle de un Edge Gateway. Esta vista evidencia la API key ya generada del Edge Gateway y la opción de regenerarla cuando la estación la pierde, solo para el responsable de calidad y supervisión.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/web-environment-luminosity-profile.jpg" alt="Web Application - Luminosity thresholds" width="100%">
+  <p><em>Figura: Perfil ambiental del almacén de materias primas. Esta vista evidencia el rango de luminosidad configurado junto a la calidad de aire (normal hasta 300 lux y crítico desde 500 lux), que el Edge entrega al dispositivo ambiental en la versión 2 del perfil.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/web-monitoring-lock-open.jpg" alt="Web Application - Monitoring with an open container" width="100%">
+  <p><em>Figura: Monitoreo del almacén de materias primas. Esta vista evidencia la luminosidad del ambiente en estado crítico (716,7 lux) junto a la calidad de aire, y el aviso que nombra los contenedores abiertos sobre la lista de contenedores.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/web-monitoring-container-open.jpg" alt="Web Application - Container opened with an RFID tag" width="100%">
+  <p><em>Figura: Contenedor abierto con una tarjeta RFID. Esta vista evidencia la cerradura del Contenedor MP-A1 abierta con una tarjeta RFID y desde cuándo, la etiqueta leída (DE:AD:BE:EF) y la apertura del servo como última acción automática.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/web-alert-recurrence.jpg" alt="Web Application - Recurring alert" width="100%">
+  <p><em>Figura: Alerta de luminosidad que recurre. Esta vista evidencia la alerta abierta por la luminosidad del ambiente, que volvió a la normalidad y se desvió otra vez: el detalle muestra la última desviación (735 lux) y las dos desviaciones del incidente.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/web-history-luminosity.jpg" alt="Web Application - Luminosity history" width="100%">
+  <p><em>Figura: Historial de la luminosidad del ambiente. Esta vista evidencia las lecturas del dispositivo ambiental frente a los límites normal y crítico: la luz sobre el límite crítico, su regreso a la normalidad, la nueva desviación que hizo recurrir la alerta y la sala a oscuras.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/web-monitoring-intrusion.jpg" alt="Web Application - Motion in the dark" width="100%">
+  <p><em>Figura: Movimiento detectado con la sala a oscuras. Esta vista evidencia la luminosidad en 0 lux y el movimiento que el Monitor de Ambiente envió al activar la alarma de intrusión, mientras el resumen indica que todos los contenedores están cerrados.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/execution-evidence/web-dashboard-plan-iot.jpg" alt="Web Application - IoT devices of the plan" width="100%">
+  <p><em>Figura: Uso de dispositivos IoT del plan. Esta vista evidencia en el panel de control que el laboratorio usa los 5 dispositivos IoT que permite el plan Standard Lab y el aviso para cambiar de plan antes de registrar otro.</em></p>
+</div>
