@@ -4,7 +4,7 @@
   A continuación se listan los enlaces correspondientes a los recursos disponibles del proyecto QualiTrack, incluyendo los despliegues de la Landing Page, la aplicación frontend, la API backend y los repositorios del proyecto.
 </p>
 
-<p class="apa-label">Tabla 162</p>
+<p class="apa-label">Tabla 161</p>
 <p class="apa-title">Enlaces a los recursos del proyecto</p>
 
 <table border="1" cellpadding="4" cellspacing="0" style="display: table !important; width: 100% !important; max-width: 100% !important;">
