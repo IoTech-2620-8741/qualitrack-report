@@ -4991,7 +4991,7 @@ En este sprint se publicaron las versiones 1.1.0 y 1.2.0 del Monitor de Ambiente
 
 Durante el Sprint 3 el equipo mantuvo GitFlow y Conventional Commits: cada funcionalidad se desarrolló en una rama `feature/*` o `fix/*` creada desde `develop` y se integró mediante un pull request con las pruebas de integración continua aprobadas, y cada versión pasó a `main` con una rama `release/*`, su etiqueta y su GitHub Release, para luego sincronizarse con `develop`. Las revisiones de los pull requests de cada integrante se resolvieron en ramas `fix/*` propias del revisor sobre la rama revisada, de modo que los cambios de cada autor conservan su autoría. Cada Bounded Context mantuvo a su responsable del Sprint 2 en todos los productos donde aparece.
 
-Las siguientes capturas muestran, para cada repositorio con cambios en el sprint, los contribuidores de GitHub Insights en el periodo del sprint (16 al 30 de noviembre de 2026), que cuenta los commits integrados en `main` sin los commits de merge, y el Network graph, que muestra las ramas de trabajo que se integran en `develop` y las versiones que pasan a `main`. La Landing Page no tuvo commits en el sprint.
+Las siguientes capturas muestran, para cada repositorio con cambios en el sprint, los contribuidores de GitHub Insights desde la semana en que empezó el sprint, la del 15 de noviembre, hasta su cierre el 30 de noviembre de 2026 (GitHub agrupa los commits por semanas que empiezan en domingo), que cuenta los commits integrados en `main` sin los commits de merge, y el Network graph, que muestra las ramas de trabajo que se integran en `develop` y las versiones que pasan a `main`. La Landing Page no tuvo commits en el sprint.
 
 **Web Application** ([IoTech-2620-8741/qualitrack-web-app](https://github.com/IoTech-2620-8741/qualitrack-web-app))
 
@@ -5002,7 +5002,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-web-app.jpg" alt="GitHub Contributors - Web Application" width="100%">
 </div>
 
-<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
+<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
 
 <p class="apa-label">Figura 554</p>
 <p class="apa-title">Network graph del repositorio de la Web Application</p>
@@ -5022,7 +5022,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-platform.jpg" alt="GitHub Contributors - Cloud REST API (Backend)" width="100%">
 </div>
 
-<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
+<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
 
 <p class="apa-label">Figura 556</p>
 <p class="apa-title">Network graph del repositorio del Cloud REST API</p>
@@ -5042,7 +5042,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-mobile-application.jpg" alt="GitHub Contributors - Mobile Application" width="100%">
 </div>
 
-<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
+<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
 
 <p class="apa-label">Figura 558</p>
 <p class="apa-title">Network graph del repositorio de la Mobile Application</p>
@@ -5062,7 +5062,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-edge-service.jpg" alt="GitHub Contributors - Edge API (Edge Service)" width="100%">
 </div>
 
-<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
+<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
 
 <p class="apa-label">Figura 560</p>
 <p class="apa-title">Network graph del repositorio del Edge Service</p>
@@ -5082,7 +5082,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-environment-monitor.jpg" alt="GitHub Contributors - Embedded Application (Environment Monitor)" width="100%">
 </div>
 
-<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
+<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
 
 <p class="apa-label">Figura 562</p>
 <p class="apa-title">Network graph del repositorio de la Embedded Application del Monitor de Ambiente</p>
@@ -5102,7 +5102,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
   <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-container-monitor-1.jpg" alt="GitHub Contributors - Embedded Application (Container Monitor)" width="100%">
 </div>
 
-<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main entre el 16 y el 30 de noviembre de 2026 y los integrantes con más commits.</p>
+<p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes con más commits.</p>
 
 <p class="apa-label">Figura 564</p>
 <p class="apa-title">Contribuidores del repositorio de la Embedded Application del Monitor de Contenedor en GitHub Insights durante el Sprint 3 (continuación)</p>
