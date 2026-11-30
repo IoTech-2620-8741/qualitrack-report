@@ -1,84 +1,13 @@
-# Anexos
-
-<h4>Anexo A: Videos de Exposiciones</h4>
-<p>
-  Registro de las exposiciones realizadas hasta el hito AV1.
-</p>
-
-<table border="1" cellpadding="4" cellspacing="0">
-  <thead>
-    <tr>
-      <th>Entrega / Hito</th>
-      <th>Plataforma</th>
-      <th>URL</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="2"><strong>Video de Exposición AV1</strong></td>
-      <td>YouTube</td>
-      <td>
-        <a href="https://shorturl.at/B7bAy">
-          [https://shorturl.at/B7bAy]
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>Microsoft Stream</td>
-      <td>
-        <a href="https://shorturl.at/Wf2BE">
-          [https://shorturl.at/Wf2BE]
-        </a>
-      </td>
-    </tr>
-  </tbody>
-<tbody>
-    <tr>
-      <td rowspan="2"><strong>Video de Exposición TB1</strong></td>
-      <td>YouTube</td>
-      <td>
-        <a href="https://shorturl.at/J09d6">
-          [https://shorturl.at/J09d6]
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>Microsoft Stream</td>
-      <td>
-        <a href="https://shorturl.at/7Rnxw">
-          [https://shorturl.at/7Rnxw]
-        </a>
-      </td>
-    </tr>
-  </tbody>
-<tbody>
-    <tr>
-      <td rowspan="2"><strong>Video de Exposición AV2</strong></td>
-      <td>YouTube</td>
-      <td>
-        <a href="https://shorturl.at/1vcJK">
-          [https://shorturl.at/1vcJK]
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>Microsoft Stream</td>
-      <td>
-        <a href="https://shorturl.at/fCfe6">
-          [https://shorturl.at/fCfe6]
-        </a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4>Anexo B: Enlaces de Despliegue y Repositorios</h4>
+## Anexo B: Enlaces de Despliegue y Repositorios
 
 <p>
   A continuación se listan los enlaces correspondientes a los recursos disponibles del proyecto QualiTrack, incluyendo los despliegues de la Landing Page, la aplicación frontend, la API backend y los repositorios del proyecto.
 </p>
 
-<table border="1" cellpadding="4" cellspacing="0">
+<p class="apa-label">Tabla 162</p>
+<p class="apa-title">Enlaces a los recursos del proyecto</p>
+
+<table border="1" cellpadding="4" cellspacing="0" style="display: table !important; width: 100% !important; max-width: 100% !important;">
   <thead>
     <tr>
       <th>Recurso</th>
@@ -171,42 +100,6 @@
       <td>
         <a href="https://github.com/IoTech-2620-8741/qualitrack-embedded-container-monitor">
           https://github.com/IoTech-2620-8741/qualitrack-embedded-container-monitor
-        </a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4>Anexo C: Videos About-the-Team y About-the-Product</h4>
-
-<p>
-  Videos de presentación del equipo IoTech y del producto QualiTrack.
-</p>
-
-<table border="1" cellpadding="4" cellspacing="0">
-  <thead>
-    <tr>
-      <th>Video</th>
-      <th>Plataforma</th>
-      <th>URL</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Video About-the-Team</strong></td>
-      <td>YouTube</td>
-      <td>
-        <a href="https://shorturl.at/vze0n">
-          https://shorturl.at/vze0n
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Video About-the-Product</strong></td>
-      <td>YouTube</td>
-      <td>
-        <a href="https://shorturl.at/FzLPB">
-          https://shorturl.at/FzLPB
         </a>
       </td>
     </tr>

@@ -4,8 +4,6 @@
 
 **Link del repositorio del Informe:** [https://github.com/IoTech-2620-8741/qualitrack-report](https://github.com/IoTech-2620-8741/qualitrack-report)
 
----
-
 ### Reporte de colaboración de la entrega del AV1
 
 Durante esta primera etapa de elaboración del informe, el equipo IoTech centró sus esfuerzos en la construcción progresiva del documento del proyecto QualiTrack, abarcando la definición del problema, la investigación con usuarios (análisis de competidores, entrevistas y needfinding), el diseño de la solución (Big Picture Event Storming, Ubiquitous Language, User Stories, Impact Mapping y Product Backlog) y la documentación de la arquitectura (Domain-Driven Design a nivel estratégico y táctico, incluyendo el Context Mapping y la definición de los Bounded Contexts).
@@ -27,6 +25,8 @@ Fabrizio asumió la responsabilidad de elaborar y mantener actualizado el Produc
 **Dyron Huapaya Galindo**
 
 Dyron tuvo a su cargo la organización y estructuración del reporte del proyecto, manteniendo al día el contenido, el historial de versiones y las distintas secciones documentales. A la par, guió el desarrollo del Design-Level EventStorming, incorporando Domain Events, Commands, Policies, Actors y Read Models, y aportó en el User Journey Mapping y el User Task Matrix durante el Needfinding.
+
+<div style="page-break-after: always;"></div>
 
 **Henry Jaredt Montes Ramos**
 
@@ -62,8 +62,6 @@ del equipo.
 
 <div style="page-break-after: always;"></div>
 
----
-
 ### Reporte de colaboración de la entrega del TB1
 
 Durante esta segunda etapa de elaboración del informe, el equio IoTech centro su tiempo en realizar las correcciones en las secciones anteriores y en realizar los avances del capitulo 5 y 6. Estos avances incluyen la guia de estilos para desarrollo UX y UI, reportes de la arquitectura de información de Qualitrack, diseños del Landing Page y Web Application, diseño de nuestros nodos/dispositivos IoT, convenciones para el desarrollo de software y reporte del primer sprint realizado junto con los reportes de avances y reportes de despliegue del producto.
@@ -85,6 +83,8 @@ Fabrizio actualizó el Product Backlog y su evidencia en Jira, corrigiendo la pr
 **Dyron Huapaya Galindo**
 
 Dyron mantuvo la estructura y el historial de versiones del reporte, integró los capítulos y los ajustes de formato para el PDF, y actualizó la sección de conclusiones, recomendaciones y bibliografía. Además, incorporó los Domain Message Flows con Domain Storytelling, completó el Design-Level EventStorming con sus Commands, Policies, Actors y Read Models, y corrigió los User Journey Maps del Needfinding. En los Capítulos V y VI, estructuró las secciones de UX/UI, IoT Device Design y arquitectura de información, y documentó paso a paso el despliegue del backend con su base de datos y del frontend del Sprint 1 en Azure.
+
+<div style="page-break-after: always;"></div>
 
 **Henry Jaredt Montes Ramos**
 
@@ -121,8 +121,6 @@ El siguiente gráfico muestra la ramificación del repositorio durante la fase T
 *Figura: Network Graph del repositorio qualitrack-report durante el TB1.*
 
 <div style="page-break-after: always;"></div>
-
----
 
 ### Reporte de colaboración de la entrega del AV2
 
@@ -180,4 +178,46 @@ El siguiente gráfico muestra la ramificación del repositorio durante la fase A
 
 *Figura: Network Graph del repositorio qualitrack-report durante el AV2.*
 
----
+<div style="page-break-after: always;"></div>
+
+### Reporte de colaboración de la entrega del TB2
+
+Durante esta cuarta y última etapa de elaboración del informe, correspondiente al TB2, el equipo IoTech completó el Capítulo VI con el Sprint 3: su planificación, el Sprint Backlog del nuevo tablero de Jira con tareas de 4 a 8 horas y las evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue y colaboración de los productos, incluido el despliegue del Edge Service 2.0.0 con su dashboard. Además, agregó al Capítulo III las historias de las funciones del sprint, actualizó los Capítulos IV y V según lo implementado, amplió las entrevistas de validación, numeró y tituló en formato APA las figuras y tablas del informe, reescribió las conclusiones como un solo conjunto alineado con las hipótesis del Lean UX Process y actualizó la sección Student Outcome, la bibliografía con sus citas en el texto y la carátula.
+
+El trabajo se realizó de manera iterativa, evidenciado en los commits del repositorio, donde cada integrante contribuyó en distintas secciones mediante ramas de feature que se integran en develop con pull requests.
+
+**Billy Jake Ruiz Madrid**
+
+Billy documentó el Sprint 3 en el Capítulo VI, desde el Sprint Planning 3 y el Sprint Backlog del nuevo tablero de Jira hasta las evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue y colaboración, incluidas las capturas de un entorno local con los dispositivos simulados en Wokwi. Agregó al Capítulo III las 16 historias de las funciones del sprint, actualizó el Tactical-Level Domain-Driven Design del Capítulo IV y el diseño de los dispositivos IoT del Capítulo V (el ventilador del Monitor de Contenedor y la alarma de intrusión del Monitor de Ambiente), y escribió la sección Student Outcome del TB2, las conclusiones y recomendaciones alineadas con las hipótesis del Lean UX Process y la bibliografía con sus citas en el texto.
+
+**Vitaly Baca Camargo Arturo**
+
+Vitaly registró en la sección Validation Interviews la entrevista de validación con Mario Baca, supervisor de productos farmacéuticos en un centro de diagnóstico de São Paulo, con su percepción de los dispositivos, de la aplicación web y de la aplicación móvil.
+
+**Fabrizio Alexander Cutiri Agüero**
+
+Fabrizio reemplazó el control del ventilador del Monitor de Contenedor por el actuador de relé del framework y corrigió el manejo de las fallas del sensor de calidad de aire del Monitor de Ambiente, con sus pruebas; este trabajo se documenta en las evidencias del Sprint 3 del Capítulo VI.
+
+**Dyron Huapaya Galindo**
+
+Dyron cerró el AV2 con la versión 3.0.0 del informe, registrada en el README y en el historial de versiones, y redujo el tamaño de las capturas de las evaluaciones según heurísticas, que ocupaban demasiado espacio en el PDF. Además, corrigió en la Web Application y la Mobile Application la mayoría de los problemas de esas evaluaciones y desarrolló el dashboard del Edge Service servido por HTTPS; este trabajo se documenta en las evidencias del Sprint 3 del Capítulo VI.
+
+**Henry Jaredt Montes Ramos**
+
+Henry participó en el Sprint Planning 3 del Capítulo VI como líder del aspecto Laboratory Management en la matriz Aspect Leaders and Collaborators del sprint.
+
+**Yaku Mateo Guzmán Cabrejos**
+
+Yaku participó en el Sprint Planning 3 del Capítulo VI como líder del aspecto Equipment Management en la matriz Aspect Leaders and Collaborators del sprint.
+
+**Giovany Smith Torres Apolinario**
+
+Giovany agregó el sensor de luz BH1750 al Monitor de Ambiente, con la luminosidad del ambiente en el Edge Service y la simulación del sensor en Wokwi; este trabajo se documenta en las evidencias del Sprint 3 del Capítulo VI.
+
+**Franco Mauricio López Roman**
+
+Franco actualizó en la sección Validation Interviews los resúmenes de las entrevistas con César y Liz, profesionales del área de calidad farmacéutica y de un almacén hospitalario, con su percepción de los dispositivos y de las aplicaciones, en lugar del resumen de sus entrevistas del Capítulo II.
+
+**Adrian Alonso Quiroz Caceres**
+
+Adrian numeró y tituló en formato APA las figuras y tablas de todo el informe, con un script que mantiene su numeración en orden, reformateó la lista de referencias y las citas de DIGEMID, y evitó que las figuras y tablas del Capítulo II se corten entre páginas.

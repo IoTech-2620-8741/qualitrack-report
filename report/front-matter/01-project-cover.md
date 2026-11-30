@@ -7,6 +7,13 @@
   img, tr { page-break-inside: avoid; break-inside: avoid; }
   thead { display: table-header-group; }
   .cover table { margin-left: auto !important; margin-right: auto !important; }
+
+  @page {
+    @bottom-right {
+      content: counter(page);
+      font-size: 10pt;
+    }
+  }
 </style>
 
 <div class="cover">
@@ -87,7 +94,7 @@ Proyecto
 
 **Período 202620**
 
-**Noviembre 2026**
+**Diciembre 2026**
 
 </div>
 </div>
