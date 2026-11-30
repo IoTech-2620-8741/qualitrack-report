@@ -5762,3 +5762,248 @@ La Landing Page no tuvo cambios en este periodo: sigue publicada la versión 2.0
 | Io​Tech-2620-8741/​qualitrack-embedded-container-monitor | release/​v1.2.0 | 4ef47c7 | docs​(changelog): close the lock 2 minutes after the last tag in 1.2.0 | — | 27/11/2026 |
 | Io​Tech-2620-8741/​qualitrack-embedded-container-monitor | feature/​license-product-name | 4ee11d0 | docs​(license): name the Container Monitor as the software product | LICENSE.md was copied from the Environment Monitor and kept its product name. | 28/11/2026 |
 | Io​Tech-2620-8741/​qualitrack-embedded-container-monitor | release/​v1.2.1 | bbb191c | docs​(changelog): release 1.2.1 | — | 28/11/2026 |
+
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review
+
+En el Sprint 3 las suites de pruebas automatizadas crecieron con las funciones del sprint y se siguen ejecutando en GitHub Actions en cada pull request hacia develop y main, de modo que ningún cambio se integra si alguna prueba falla. Al cierre del sprint las cinco suites se encuentran aprobadas:
+
+| Producto | Repositorio | Herramientas | Archivos de prueba | Pruebas ejecutadas en CI | Pruebas nuevas en el sprint |
+|----------|-------------|--------------|--------------------|--------------------------|-----------------------------|
+| Cloud REST API | [qualitrack-platform](https://github.com/IoTech-2620-8741/qualitrack-platform/tree/develop/src/test/java/com/iotech/qualitrack/platform) | JUnit 5, Spring Boot Test, MockMvc | 46 archivos | 236 | 7 |
+| Web Application | [qualitrack-web-app](https://github.com/IoTech-2620-8741/qualitrack-web-app/tree/develop/src/app) | Vitest con Angular TestBed | 138 archivos `.spec.ts` | 964 | 94 |
+| Mobile Application | [qualitrack-mobile-application](https://github.com/IoTech-2620-8741/qualitrack-mobile-application/tree/develop/test) | flutter_test, bloc_test | 24 archivos | 311 | 137 |
+| Edge API | [qualitrack-edge-service](https://github.com/IoTech-2620-8741/qualitrack-edge-service/tree/develop/tests) | unittest de Python | 21 módulos | 222 | 95 |
+| Embedded Application (Environment Monitor) | [qualitrack-embedded-environment-monitor](https://github.com/IoTech-2620-8741/qualitrack-embedded-environment-monitor/tree/develop/tests) | Pruebas en el host con g++ y fakes del Modest IoT Nano Framework | 5 suites | 45 | 22 |
+
+Las pruebas nuevas del Cloud REST API verifican con MockMvc y una base de datos de prueba la luminosidad del dispositivo ambiental, la regeneración de la API key de un Edge Gateway, el rechazo con motivo de un Gateway que no puede conectarse, el límite de dispositivos IoT del plan y la recurrencia de las alertas. En el Edge API la mayor parte de las pruebas nuevas cubren el dashboard: la vinculación con Cloud simulado, las sesiones, la protección contra peticiones de otros sitios y el registro de nodos. En la Web Application y la Mobile Application verifican las nuevas vistas y estados, y las correcciones de usabilidad de las evaluaciones heurísticas del AV2. En la Embedded Application del Monitor de Ambiente se agregaron dos suites, LightSensor e IntrusionAlarm, que compilan el sketch real con los fakes del framework y verifican el sensor de luz y la alarma de intrusión sin el ESP32.
+
+La Embedded Application del Monitor de Contenedor todavía no tiene pruebas automatizadas: cada cambio del sprint se verificó compilando el sketch con arduino-cli y ejecutándolo en la simulación de Wokwi con el lector RFID, el servo y el ventilador.
+
+**Cloud REST API.** La siguiente tabla relaciona cada clase de prueba que cambió en el sprint con su tipo, su Bounded Context, los comportamientos nuevos que verifica (con el número de métodos de prueba) y las historias del sprint que soporta.
+
+| Clase de prueba | Tipo | Bounded Context | Comportamientos nuevos verificados (métodos de prueba) | Historias relacionadas |
+|-----------------|------|-----------------|---------------------------------------------------------|------------------------|
+| Ca​Command​Service​Impl​Test | Unitaria | Compliance & Alerting | a deviation after the condition normalized recurs the alert with its own value; a worse deviation after the condition normalized only escalates the alert (2) | TS105 |
+| Equipment​Integration​Tests | Integración | Equipment Management | the plan limits the iot devices of the laboratory; edge gateway key is replaced and a gateway in maintenance is told why it cannot connect; edge gateway synchronizes the luminosity of the environmental device (3) | TS103, TS104, TS106 |
+| Environmental​Profile​Tests | Unitaria | Tracking & Telemetry | the luminosity is the only metric both devices report (1) | TS103 |
+| Tracking​Integration​Tests | Integración | Tracking & Telemetry | the environmental device reports luminosity (1) | TS103 |
+
+**Edge API.** Cada módulo de prueba simula los nodos o Cloud según el caso, con una base SQLite temporal. La siguiente tabla relaciona los módulos que cambiaron en el sprint con los comportamientos nuevos que verifican y sus historias.
+
+| Módulo de prueba | Comportamientos nuevos verificados (pruebas) | Historias relacionadas |
+|------------------|----------------------------------------------|------------------------|
+| test_​api | documents every route of the edge; documents the validation errors as 400 not 422; documents the allowed device types of the enrollment (3) | TS110 |
+| test_​cli | cloud sync asks to link the edge first (1) | TS108 |
+| test_​cloud_​http | the environmental device reports what the cloud accepts (1) | TS107 |
+| test_​cloud_​session | tells the reason the cloud gives for a refused gateway; an unlinked session sends nothing; sets and clears the credentials; (+2 más) (5) | TS104, TS108 |
+| test_​config | dashboard port defaults to 8000 and must be valid; production needs a dashboard port apart from port (2) | TS108 |
+| test_​dashboard_​access | a session expires after 30 idle minutes; a session ends after 8 hours even when used; the first sign in links the edge; (+7 más) (10) | TS108 |
+| test_​dashboard_​web | first visit asks to link the edge; links the edge and signs in; in development a plain http sign in gets a cookie without secure; (+17 más) (20) | TS108, TS109 |
+| test_​health | is degraded while the edge is not linked; an enabled edge starts unlinked (2) | TS108 |
+| test_​sync_​boundary | no context depends on the dashboard; the dashboard uses no infrastructure of other contexts; the dashboard reaches other contexts only from its integration layer (3) | TS108 |
+| test_​sync_​link | a link accepts only its own credentials; a link needs its device id and api key; the api key stays out of the repr; (+16 más) (19) | TS108 |
+| test_​sync_​registry | skips the cycle while the edge is not linked; a failing link check skips the cycle without raising; stops the cycle once the edge is unlinked; (+3 más) (6) | TS61–TS64, TS109 |
+| test_​tracking_​domain | both node types report the luminosity (1) | TS107 |
+| test_​tracking_​telemetry | environment readings carry the luminosity of the room (1) | TS107 |
+
+**Web Application.** Las pruebas se agrupan por Bounded Context, siguiendo la estructura de carpetas de la aplicación. La tabla cuenta los archivos de prueba agregados o modificados en el sprint y sus pruebas nuevas.
+
+| Bounded Context | Archivos | Pruebas nuevas | Comportamientos verificados (ejemplos) | Historias relacionadas |
+|-----------------|----------|----------------|----------------------------------------|------------------------|
+| Tracking & Telemetry | 6 | 31 | reads the lock of a container from the actions of the last 7 days; keeps the last action of the last 24 hours; does not know the lock of a container that is not reporting; (+28 más) | US109, US110 |
+| Equipment Management | 7 | 31 | keeps the latest profile when an earlier one answers late; drops the error of an earlier profile load that fails late; drops a late profile error once another equipment is opened; (+28 más) | US111, TS106 y mejoras de US48–US59 |
+| Laboratory Management | 4 | 17 | reads the profile with its photo, without the photo when there is none or it fails; downloads each photo of a list once and releases them when another person signs in; tries a failed photo again on the next view; (+14 más) | US108 |
+| Reporting & Audit | 3 | 5 | shows the IoT devices against the allowance of the plan; warns when the laboratory reached the IoT devices its plan allows; never warns for a plan without limit; (+2 más) | TS106 y mejoras de US98–US105 |
+| Compliance & Alerting | 2 | 4 | is the value and time of the latest deviation of an incident with several; does not exist for a single deviation or an alert stored without that value; shows the latest deviation of an incident with several; (+1 más) | US112 |
+| Product Batch Management | 5 | 3 | names the batch in the title and in the confirm button; on /batches/new opens the last environment used and registers the batch in the chosen product; offers New Batch to the people who register batches, also when there are none yet | Mejoras de US75–US86 |
+| Inventory Management | 1 | 1 | explains what each stock column counts | Mejoras de US37–US47 |
+
+**Mobile Application.** Las pruebas siguen las capas de la aplicación Flutter. La tabla relaciona los archivos que cambiaron en el sprint con los comportamientos nuevos que verifican.
+
+| Archivo de prueba | Capa | Comportamientos nuevos verificados (pruebas) | Historias relacionadas |
+|-------------------|------|----------------------------------------------|------------------------|
+| application/​use_​cases_​test.dart | application | loadAlertThresholds gives every alert the range of its metric, reading each device once (1) | US112 |
+| infrastructure/​infrastructure_​test.dart | infrastructure | requests a password recovery code without the token; resets the password with the code (2) | US113 |
+| presentation/​bloc_​test.dart | presentation | asks for the code, then resets the password; stays on the step and shows the error when the code is wrong; a variable narrows the alerts and their counts; (+4 más) (7) | US112, US113 |
+| widget/​widgets_​test.dart | widget | offers to recover the password and opens the recovery screen; asks for the account and sends it; says neutrally where the code went and asks for its 6 digits; (+18 más) (21) | US113 y mejoras de usabilidad |
+| presentation/​telemetry_​dashboard_​test.dart | presentation | a device that requires review says what to check; switches between the current readings and their live stream; offers no switch when no reading can be charted; (+2 más) (5) | Mejoras de US60–US74 |
+| presentation/​range_​bar_​test.dart | presentation | places the zones from critical to normal and back, and the value among them; keeps a value beyond the critical bound on the bar, in its last zone; starts at zero when there is no lower bound and the value is not negative; (+4 más) (7) | Mejoras de US60–US74 |
+| presentation/​equipment_​detail_​test.dart | presentation | shows how long ago a device last communicated; a device that never communicated still says so; the Spanish maintenance tab is short enough not to be cut; (+1 más) (4) | Mejoras de US58 |
+| presentation/​equipment_​list_​test.dart | presentation | filters from the summary card on a small phone; names a known equipment type in Spanish (2) | Mejoras de US48–US59 |
+| presentation/​inventory_​screen_​test.dart | presentation | filters the stock from the summary card; opens the filter from a labeled button above the list and leaves no FAB; screen readers can choose a filter in the sheet; (+5 más) (8) | Mejoras de US37–US47 |
+| presentation/​batch_​list_​test.dart | presentation | shows the quantity unit "units" in Spanish, in the singular for one; the Spanish search hint fits its field; the filter sheet filters by status and lists each count (3) | Mejoras de US75–US86 |
+| widget/​home_​layout_​test.dart | widget | calls the pending and in-progress batches open, not awaiting QA; the open batches take one line in Spanish; says what to check for the devices that require review; (+5 más) (8) | Mejoras de usabilidad |
+
+**Embedded Application (Environment Monitor).** Cada suite es un programa que compila el sketch con los fakes del framework y se ejecuta en el host. Las suites LightSensor e IntrusionAlarm son nuevas en el sprint; EdgeConfiguration agregó la lectura de una configuración larga del Edge.
+
+| Suite | Comportamientos verificados (pruebas) | Historias relacionadas |
+|-------|---------------------------------------|------------------------|
+| LightSensor | the luminosity is sent with the air quality; the luminosity is the average of the last ten samples; motion readings do not carry the luminosity; (+7 más) (10) | MS17, MS18 |
+| IntrusionAlarm | the siren wails like a fire truck; the led blinks red until the motion ends; the alarm outlasts the lights; (+2 más) (5) | MS18 |
+| EdgeConfiguration | setup sends the api key as a bearer token; sign in posts the device id; a rejected sign in is retried every thirty seconds; (+7 más) (10) | MS15 |
+| EdgeReadings | calibration sends the first reading; a change of state is sent at once; the air quality is sent every minute; (+6 más) (9) | MS02, MS05, MS17 |
+| AirQualityAlarm | calibration turns the led from blue to green; air quality is not classified during calibration; warning turns the led yellow with a single beep; (+8 más) (11) | MS01, MS03, MS04, MS16 |
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/testing-evidence/backend-tests-ci.jpg" alt="Pruebas de Cloud REST API en GitHub Actions" width="100%">
+  <p><em>Figura: Ejecución de la suite del Cloud REST API en GitHub Actions. Esta evidencia muestra el workflow de integración continua del pull request de la versión 2.2.0, que ejecuta con Maven las 236 pruebas unitarias y de integración, todas aprobadas.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/testing-evidence/web-tests-ci.jpg" alt="Pruebas de Web Application en GitHub Actions" width="100%">
+  <p><em>Figura: Ejecución de la suite de la Web Application en GitHub Actions. Esta evidencia muestra los 138 archivos y las 964 pruebas de Vitest aprobados antes de compilar la versión 2.10.1.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/testing-evidence/mobile-tests-ci.jpg" alt="Pruebas de Mobile Application en GitHub Actions" width="100%">
+  <p><em>Figura: Ejecución de la suite de la Mobile Application en GitHub Actions. Esta evidencia muestra las 311 pruebas de Flutter aprobadas en el pull request de la versión 1.2.0, después del análisis estático con flutter analyze.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/testing-evidence/edge-tests-ci.jpg" alt="Pruebas de Edge API en GitHub Actions" width="100%">
+  <p><em>Figura: Ejecución de la suite del Edge API en GitHub Actions. Esta evidencia muestra las 222 pruebas de unittest aprobadas en el pull request de la versión 2.0.0 y, en la lista de jobs, la prueba del despliegue con Docker Compose y Caddy (docker) y la imagen para la Raspberry Pi 4 (docker-arm64) también aprobadas.</em></p>
+</div>
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/testing-evidence/embedded-tests-ci.jpg" alt="Pruebas de Embedded Application del Monitor de Ambiente en GitHub Actions" width="100%">
+  <p><em>Figura: Ejecución de la suite de la Embedded Application del Monitor de Ambiente en GitHub Actions. Esta evidencia muestra el workflow CI de la versión 1.2.0 en develop, con el job de pruebas en el host (5 suites y 45 pruebas aprobadas) y la compilación del sketch para el ESP32 DevKit v1, ambos aprobados.</em></p>
+</div>
+
+Commits relacionados con las pruebas en este sprint (112):
+
+**qualitrack-platform**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| Io​Tech-2620-8741/​qualitrack-platform | feature/​tracking | 56fe713 | test​(tracking): cover the luminosity of the environmental device | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-platform | feature/​tracking | 5951a05 | test​(tracking): cover the luminosity synchronized by an edge gateway | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-platform | feature/​tracking | a54ae6b | test​(tracking): cover the luminosity rules of the container monitor | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-platform | fix/​backend-review | c5f0997 | fix​(ra): list the raw material usages in the audit log of a batch | — | 26/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-platform | fix/​e2e-findings | e9ddb68 | feat​(ca): notify an alert that deviates again after its condition returned to normal | A new deviation joined the open alert without any notice when the condition had already returned to normal, and the alert kept showing the value it was opened with. The deviation now recurs the… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-platform | fix/​e2e-findings | 829db19 | fix​(iam): tell a Gateway with a valid key why it cannot connect | A Gateway in maintenance, out of service, inactive or without an environment got 401 Invalid Edge Gateway credentials, although its key was right. The API key filter now answers 403… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-platform | fix/​e2e-findings | b3ef588 | feat​(equipment): limit the Io​T devices of a laboratory to its plan | The plan equipment allowance (Standard Lab: 5, Enterprise: unlimited) was shown but never applied. Registering an environmental device or a container monitor beyond the allowance of the active plan… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-platform | fix/​e2e-findings | 980a518 | fix​(tracking): refuse a profile without thresholds | Saving an empty set of thresholds created a profile version with none: the devices ignore it and keep applying the previous one, while the cloud evaluated nothing. The thresholds of an environment or… | 28/11/2026 |
+
+**qualitrack-web-app**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​batch-create-and-review | c43b6ed | feat​(batches): add New Batch action to production batches header | Production Batches offers New Batch to operators and quality managers, also when the laboratory has no batches yet. It opens /​batches/​new, the same form as from a product, which here also asks for… | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​batch-create-and-review | 79c3306 | feat​(batches): confirm release and rejection in a dialog naming the batch | Neither a release nor a rejection can be undone, so before sending it the form asks on a dialog titled with the batch number, which also shows the product and the quantity; the confirm button names… | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​bpm-parameter-form | 6ebb06a | feat​(bpm-config): suggest monitored variables and autofill their unit | The parameter name offers the variables Quali​Track monitors (temperature, humidity, air quality and luminosity) in the language of the user, and picking one fills in its unit, so the same variable is… | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​bpm-parameter-form | 8d476aa | feat​(bpm-config): show equipment name in parameter form | The form names the equipment whose range is being set, with its model and serial number, and its back link names it too; opened directly, it loads the equipment. | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment-forms | eaf7737 | fix​(equipment): accept MAC addresses and reject malformed ones in device registration | The serial number of an Io​T device refused a MAC address such as 24:6F:28:AA:10:01, the example of the field itself, and took a malformed one such as 20.7B.30.33.Z5.99 as a serial number. A… | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment-forms | e800805 | feat​(equipment): ask for the environment when registering equipment | Like the Io​T device and Edge Gateway forms, the equipment form offers the environment where the equipment is installed, optional, and locates it right after registering it. If locating fails, the… | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment-forms | 2b1bed2 | fix​(equipment): preselect the current environment in the location form | The location form of the equipment detail started empty although the equipment was already in an environment; it now starts on that environment, and stays on the new one after a move. | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment-forms | b737558 | fix​(equipment): explain what is missing on Move and Register change | Move and Register change were disabled without saying why. They stay usable and say what is missing: an environment, an environment other than the current one, or the new status. The environment… | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​hints-and-layout | d49d3f5 | fix​(ra): tell what is missing before generating and label the preview action | Generate PDF and the preview stayed disabled until a batch, an equipment or a period was chosen, without saying so. A line beside them now says which one is missing. The preview was an icon whose… | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​hints-and-layout | eca1d91 | feat​(inventory): explain usable stock and physical balance columns | Each stock column of the raw material table has a help button whose tooltip says what it counts: the usable stock is the remaining balance of released receipts that have not expired, and the physical… | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​hints-and-layout | 908546e | fix​(laboratory): show staff emails under the name and rename Add Staff | At 1024 px the email column was so narrow that emails broke in the middle of a name (andrea.salaza /​ r@senkalab.te /​ st). The email now goes under the name, wrapping only before its @, which frees a… | 16/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment-monitoring-thresholds | 81d76c3 | feat​(tracking): open environmental profiles on the environment of the link | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment-monitoring-thresholds | e445b4f | feat​(equipment): read the monitoring profile of Io​T devices | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment-monitoring-thresholds | 472c576 | feat​(equipment): show monitoring thresholds instead of BPM limits on Io​T devices | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment-monitoring-thresholds | 4db8838 | fix​(bpm-config): stop suggesting monitored variables as process parameters | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment-monitoring-thresholds | 1183839 | fix​(bpm-config): point Io​T devices to their thresholds instead of the form | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment-monitoring-thresholds | 92dd3ac | fix​(equipment): show not configured only for a device without a profile | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment | 3de2abc | fix​(equipment): clear the BPM limits of the previous equipment while the next ones load | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment | 18ecfb4 | fix​(equipment): read the thresholds of a moved device before its maintenance history | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment | 773f95c | fix​(equipment): drop a late profile error once another equipment is open | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment | 153f637 | fix​(equipment): say when an environmental profile has no thresholds | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment | 4c4483b | fix​(bpm-config): show the form only once the equipment is known | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment | b4ea524 | test​(equipment): check the status and message of a failed profile read | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​equipment | 4ba69bd | test​(tracking): pin the preferred environment when a link is outside the laboratory | — | 23/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​environment-luminosity | 841e428 | feat​(tracking): configure and chart the luminosity of the environment | The environmental device reports the luminosity of the room since the platform 2.1.0 and the Environment Monitor 1.1.0. Each metric of the catalog now lists every device type that reports it, so the… | 26/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​environment-luminosity | c8f3b15 | feat​(tracking): show the luminosity of the room on the environment card | The environment card of the monitoring view lists its readings like the container cards, so it shows the latest luminosity next to the air quality, and drops a duplicated documentation block of the… | 26/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​monitoring-layout | 35308a8 | feat​(tracking): lay the monitoring cards out without empty space | Each container monitor becomes a full-width row whose readings, RFID tag and last action sit side by side instead of five stacked boxes, and the readings of the last row grow to fill the width at any… | 26/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | fix/​e2e-findings | d24d981 | feat​(ca): show an alert that deviates again and its latest deviation | The platform notifies ALERT_​RECURRED when the condition of an open alert had returned to normal and deviated again, and returns the value of the latest deviation (last​Recorded​Value). The bell tells… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | fix/​e2e-findings | dae0301 | feat​(equipment): regenerate the API key of an Edge Gateway | A key was generated only once, so a station that lost it needed a new Gateway. The detail of a Gateway that already has a key offers to regenerate it: after a confirmation that the current key stops… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | fix/​e2e-findings | 7db72f6 | feat​(ra): show the Io​T devices of the laboratory against its plan | The platform refuses an Io​T device beyond the allowance of the plan (Standard Lab: 5). The subscription card of the dashboard shows the Io​T devices against that allowance ("6 of 5") and warns when no… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | fix/​e2e-findings | 564f15b | fix​(tracking): do not save a profile without thresholds | Saving the thresholds with no metric enabled created a profile version without thresholds, which the devices ignore. The editor now asks for at least one metric, and the platform refuses an empty set… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​container-lock-state | 1081300 | feat​(tracking): read the lock of a container from its servo actions | Container​Lock tells whether the lock is open, closed or unknown from the last SERVO_​OPEN or SERVO_​CLOSE the node executed, what opened it (an RFID tag or a rule) and a movement that failed after it… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​container-lock-state | 19f2d45 | feat​(tracking): show whether each container is open in the monitoring view | Each container card shows its lock from the actions of the last 7 days, so a fan action after an opening no longer hides it, and the open containers and the unknown locks are named above them. The… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​staff-detail | 81e430f | feat​(laboratory): show the photo of each staff member beside their name | A new staff avatar shows the photo of the member, or their initials when there is none. The profile store downloads each photo once per session and releases them when another person signs in. Only… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​staff-detail | d434576 | feat​(laboratory): gather profile and activity in the staff detail | - The staff detail shows the photo, name, job title and e-mail, the access, status and activity summary, the profile for the quality manager, and the activity history, instead of linking to two other… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​staff-detail | fc75286 | test​(routes): expect the staff profile and activity to open the staff detail | The former addresses of the profile and the activity of a staff member now redirect to their detail in Laboratory; the spec loads the profile routes to check it. | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​staff-detail-boundaries | 119fb5f | refactor​(laboratory): read the profile and activity of the staff through its own layers | The staff detail read the profile and photo through the Profile store and the activity through the Reporting & Audit store, and the staff list used an avatar of Profile, which broke the rule that a… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-web-app | feature/​staff-detail-boundaries | 7e166d7 | refactor​(profile,ra): remove the staff profile and activity left without use | With the staff detail reading them through Laboratory, nothing used the staff profile and photo of the Profile store and API, nor the staff activity of the Reporting & Audit store, its audit log call… | 28/11/2026 |
+
+**qualitrack-mobile-application**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​refactor-telemetry | cb41ab1 | feat​(tracking): choose the device from a card and show the readings with their range | — | 17/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​refactor-lecture-card | dd4be3c | refactor​(common): share the range bar of the readings | — | 17/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​refactor-lecture-card | 5540801 | feat​(compliance): draw each alert against the range of its device's profile | — | 17/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​refactor-lecture-card | 20a2ab9 | refactor​(command-center): draw the home alerts with the shared range bar | — | 17/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​refactor-telemetry-section-into-switches | 1b9da33 | feat​(tracking): switch between the current readings and the live stream | — | 18/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​refactor-telemetry-section-into-switches | 373dbb7 | fix​(command-center): name the icons of the home view switch | — | 18/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​compliance-alerts-filters | 609d754 | feat​(compliance): filter the alerts by variable | — | 18/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​alert-recurrence | 29e42c6 | feat​(compliance): tell an alert that deviates again and its latest deviation | The platform 2.2.0 notifies ALERT_​RECURRED when the condition of an open alert had returned to normal and deviated again, and returns the value of the latest deviation (last​Recorded​Value). The… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​alert-recurrence | d073083 | feat​(compliance): filter the alerts by luminosity | The variable filter of the alerts offered air quality, humidity and temperature only, so the luminosity alerts of the containers, and of the environment since the platform 2.1.0, could not be… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​alert-recurrence | bdb4721 | test​(i18n): check the placeholders with a string the app uses | — | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​inventory-material-names | 348d465 | fix​(inventory): give the material name two lines and put the stock badge under the code | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​alerts-clarity | 7d592e1 | fix​(compliance): name the date of the alert detail header and show how long the alert is open | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​alerts-clarity | e769d91 | fix​(compliance): say what the deviations count of an alert card counts | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​alerts-clarity | 19eb400 | fix​(compliance): give the location of an alert card two lines | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​alerts-clarity | ed41968 | fix​(compliance): show the latest deviation of an alert only in its technical inspection | Since 1.1.0 the technical inspection shows the latest deviation of an incident with its value and time, so the header no longer repeats its date: it keeps how long an open alert has been open. The… | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​alert-vocabulary | a110dbb | fix​(i18n): name the alert states and actions as Quali​Track Web does | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​review-state-clarity | 4ba8680 | fix​(command-center): call the pending and in-progress batches open instead of awaiting QA | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​review-state-clarity | 7c6cef4 | fix​(command-center): say what to check for the devices that require review | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​review-state-clarity | 047fac4 | fix​(tracking): say what to check when a device requires review | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​review-state-clarity | 8bb7f91 | fix​(equipment): show how long ago a device last communicated | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​review-state-clarity | 78cc369 | fix​(command-center): keep the whole review hint with large text | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​translated-values | fc2359e | fix​(i18n): show the quantity unit "units" in the language of the app | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​translated-values | cad451b | fix​(equipment): name the known equipment types in the language of the app | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​translated-values | a55574d | fix​(inventory): show each stock quantity whole in Spanish | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​filter-button | 2566310 | feat​(common): open the list filters from a labeled button in the summary card | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​filter-button | e44ff5f | fix​(common): let screen readers choose a filter in the sheet | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​filter-button | 60ff4a0 | fix​(common): show the whole filter name beside the Filter button | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​shorter-texts | 0efbe74 | fix​(i18n): shorten the Spanish batch search hint and maintenance tab | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​password-recovery | 2111026 | feat​(iam): request a password recovery code and reset the password through the API | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-mobile-application | feature/​password-recovery | c4f32f2 | feat​(iam): recover the password from the sign-in screen | — | 24/11/2026 |
+
+**qualitrack-edge-service**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​environment-luminosity | 9f5c6b4 | test​(tracking): cover the luminosity of the environmental device | — | 22/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​environment-luminosity | 0162b88 | test​(sync): apply the metric rule of the cloud in the fake cloud | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​environment-luminosity | ed32bd5 | fix​(tracking): reject a luminosity that is not a number | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​environment-luminosity | 396fb51 | refactor​(tracking): keep device_​types as the only rule of who reports a metric | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​environment-luminosity | 9890646 | test​(tracking): cover an action caused by the luminosity | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​environment-luminosity | 2c1d6ca | test​(sync): send every metric of the environmental device in the synchronization test | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​tracking | e755faa | test​(tracking): check that an invalid reading stores nothing | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​tracking | 07aebaf | test​(sync): check that the Edge reports only what the cloud accepts | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​tracking | 8993e3d | fix​(tracking): reject a negative luminosity of the environmental device | — | 24/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | fix/​flask-openapi-review | af98903 | fix​(sync): answer the enrollment with its typed errors and keep no-store | The enrollment caught every exception and guessed the status from the message or from the cached registry: a cached node of another type, without environment or not operational got 409 instead of… | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | fix/​flask-openapi-review | 5587a2b | fix​(app): document the validation errors as 400 instead of 422 | The validation callback never answers 422, but flask-openapi3 documented a 422 response on every route. validation_​error_​status=400 keeps the routes' own 400 schema. The imports are grouped and split… | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | fix/​gateway-refusal-reason | 5300d51 | fix​(shared): log the reason the cloud gives for a refused Gateway | The platform answers 403 with the reason when a Gateway with a valid key may not connect (in maintenance, out of service, inactive or not placed in an environment). The cloud session now adds that… | 28/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 87ccba5 | feat​(shared): let the cloud session take, drop and report the Gateway credentials | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | fde5386 | feat​(shared): wait for the Gateway link before synchronizing and report it | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 570fe79 | fix​(shared): keep the synchronization thread alive when the link check fails | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 0e8a28c | feat​(shared)!: start the Edge without the credentials of its Gateway | BREAKING CHANGE: CLOUD_​DEVICE_​ID and CLOUD_​API_​KEY are no longer read; link the Edge Gateway in the dashboard. | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | f5d7c02 | feat​(sync): keep the link of the Edge with its Gateway | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | c5d2d89 | feat​(sync): link the Edge with its Gateway and drop the link the cloud rejects | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | ec68807 | feat​(dashboard): sign in operators with the credentials of the Gateway | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | f6173eb | fix​(dashboard): never bring back a session that was signed out | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 533f78d | feat​(dashboard): link the Edge and sign in from a single page | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 2cb4bac | fix​(dashboard): let browsers send the origin of the dashboard forms | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 0cd21c4 | feat​(dashboard): register the nodes and unlink the Edge from the dashboard | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 13b8dda | fix​(sync): stop sending the key of a link that another process dropped | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 41034ee | fix​(dashboard): never bring back the sessions of a dropped link | — | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 874be21 | refactor​(dashboard): reach Sync and IAM only through anti-corruption layers | The dashboard imported the application services and errors of Sync and the Device​Type of Tracking, and its web layer took the services of IAM, Sync and Shared from app.extensions, against rule E3 of… | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 38288b5 | fix​(dashboard): keep no API KEY in the sessions | Each operator session kept the DEVICE ID and the API KEY of the Gateway in memory only to check, on every request, that the link had not changed. The moment of the link already tells it: Sync gives… | 29/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-edge-service | feature/​dashboard-sync-shared | 63ac516 | fix​(dashboard): let the session cookie work over plain HTTP in development | The session cookie was always Secure, so in development, where the dashboard answers over plain HTTP on the address of the station, the browser dropped it and the operator could not sign in except on… | 29/11/2026 |
+
+**qualitrack-embedded-environment-monitor**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | feature/​light-sensor | 21d595d | test​(sensors): cover the luminosity, the BH1750 faults and the motion watch | — | 22/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | feature/​light-sensor | 2be815f | test​(sensors): cover the luminosity, the BH1750 faults and the motion watch | — | 22/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | feature/​air-quality-sensor | 30d6463 | test​(air-quality-sensor): add air quality sensor fault and recovery coverage | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | feature/​air-quality-sensor | 676ba7f | test​(air-quality): verify air quality reporting during sensor faults | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | feature/​air-quality-sensor | aad6371 | test​(air-quality): verify air quality alarm handling during sensor faults | — | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | feature/​framework-1.3.0 | 90f3c8c | test: build the host tests against the framework 1.3.0 | run_​all.sh downloads the framework v1.3.0 and also links Json​Telemetry​Writer, Json​Parser and Diagnostics​Telemetry​Package, which Device and Http​Gateway​Client need since 1.2.0. The fake Arduino.h of… | 25/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | fix/​long-edge-configuration | d594d41 | test​(edge-configuration): apply a configuration longer than the response buffer of the framework | — | 27/11/2026 |
+| Io​Tech-2620-8741/​qualitrack-embedded-environment-monitor | feature/​motion-siren | 11deccf | feat​(alarm): sound a siren and blink the LED red on a motion in the dark | A motion in the dark now starts an intrusion alarm instead of a single 3 k​Hz beep: the buzzer sounds a fire-truck siren (600 to 1500 Hz and back every two seconds, in 100 ms steps) and the RGB LED… | 28/11/2026 |
