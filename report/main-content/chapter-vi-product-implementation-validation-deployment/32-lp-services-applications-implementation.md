@@ -5203,3 +5203,94 @@ Durante el Sprint 2 el equipo mantuvo GitFlow y Conventional Commits, y reforzó
   <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-network-embedded-container-monitor.jpg" alt="GitHub Network graph - Embedded Application (Container Monitor)" width="100%">
   <p><em>Figura: Network graph del repositorio de la Embedded Application del Monitor de Contenedor. Esta evidencia muestra el flujo de GitFlow en los commits más recientes: las ramas de trabajo que se integran en develop y las versiones que pasan de develop a main.</em></p>
 </div>
+
+### 6.2.3. Sprint 3
+
+En esta sección se detalla el proceso de trabajo realizado por el equipo durante el tercer y último sprint del proyecto QualiTrack.
+
+Este sprint se centra en llevar QualiTrack a su versión final. Para ello se completan las funciones de los dispositivos (la luminosidad y la alarma de intrusión del Monitor de Ambiente y la cerradura con RFID del Monitor de Contenedor), se reemplaza la configuración manual del Edge por un dashboard para los técnicos de la estación, se muestran en la Web Application y la Mobile Application el estado de las cerraduras, la luminosidad de los ambientes y la recurrencia de las alertas, y se cierran las historias que quedaban en el Product Backlog: la sincronización entre el Edge y Cloud, los reportes, los avisos y las notificaciones push.
+
+El trabajo mantiene la organización por bounded context del Sprint 2: cada integrante sigue a cargo de su contexto en todos los productos donde aparece (backend, web, móvil, edge o embedded).
+
+#### 6.2.3.1. Sprint Planning 3
+
+La reunión de Sprint Planning 3 se realizó al cierre del Sprint 2, después de la entrega del AV2, con la participación de los nueve integrantes del equipo. El equipo revisó la calificación y las observaciones del AV2 y, a partir de ellas, acordó qué cambiar en la forma de trabajo y qué historias completar en el último sprint.
+
+En la siguiente tabla se resumen los datos de la reunión, el resumen del sprint anterior, el objetivo del Sprint 3 y los story points comprometidos.
+
+<table>
+<tr>
+<td>Sprint #</td>
+<td>Sprint 3</td>
+</tr>
+<tr>
+<td colspan="2"><strong>Sprint Planning Background</strong></td>
+</tr>
+<tr>
+<td>Date</td>
+<td>2026-11-16</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>05:00 PM (GMT-5)</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>Modalidad remota mediante la plataforma Discord</td>
+</tr>
+<tr>
+<td>Prepared By</td>
+<td>Ruiz Madrid, Billy Jake</td>
+</tr>
+<tr>
+<td>Attendees (to planning meeting)</td>
+<td>Baca Camargo, Vitaly Arturo / Cutiri Agüero, Fabrizio Alexander / Guzmán Cabrejos, Yaku Mateo / Huapaya Galindo, Dyron / Lopez Roman, Franco Mauricio / Montes Ramos, Henry Jaredt / Ruiz Madrid, Billy Jake / Torres Apolinario, Giovany Smith / Quiroz Caceres, Adrian Alonso</td>
+</tr>
+<tr>
+<td>Sprint 2 Review Summary</td>
+<td>In Sprint 2 the team completed all 115 planned stories (219 story points) and 521 tasks. The Cloud REST API with the business bounded contexts was deployed on Azure, the Edge API was released as a Docker Compose service for the local station, the Embedded Apps of the Environment Monitor and the Container Monitor ran on the Modest IoT Nano Framework in Wokwi, the first version of the Mobile App was distributed with Firebase App Distribution, and the Web App and the Landing Page moved to new versions connected to the real services.
+
+The AV2 delivery was graded 17.5 out of 20. The deployed Landing Page, Web App and IoT applications, the collaboration evidence, the validation interviews and both videos met every criterion. The instructor pointed out that the tasks of the sprint backlog were not all estimated between 4 and 8 hours, that some errors and missing artifacts flagged in earlier deliveries persisted, and that the report still had structure, spelling and grammar errors.</td>
+</tr>
+<tr>
+<td>Sprint 2 Retrospective Summary</td>
+<td>What went well: organizing the work by bounded context, so that each owner connected their context from the device to the apps; publishing every product with its tag and GitHub Release; and checking the whole flow with the devices simulated in Wokwi before the review.
+
+
+
+
+What to improve: the tasks were estimated below the 4 to 8 hours each one should take, some observations of earlier deliveries were not fixed, the physical prototype of the devices was not built, the Container Monitor had no automated tests, and the report was not proofread before the delivery.
+
+
+
+
+Actions for Sprint 3: split every story into tasks of 4 to 8 hours and keep their status up to date on the board; go through the observations of the earlier deliveries before closing the sprint; build the physical prototype and run the full flow with real devices; add automated tests to the Container Monitor; and proofread every section of the report before the final delivery.</td>
+</tr>
+<tr>
+<td colspan="2"><strong>Sprint Goal & User Stories</strong></td>
+</tr>
+<tr>
+<td>Sprint 3 Goal</td>
+<td>
+Our focus is on releasing the final version of QualiTrack as a complete IoT solution: the Environment Monitor measures the light of the room and sounds an intrusion alarm, the Container Monitor opens only with an authorized RFID tag, technicians link the Edge and register its nodes from a dashboard served over HTTPS, and the Web App and the Mobile App show the luminosity of each environment, the state of each container lock and the recurrence of alerts, with push notifications of deviations.
+
+
+
+
+We believe it delivers to quality managers a timely warning, even away from the laboratory, when a container is left open, someone enters a dark room or a deviation comes back, and to technicians a local station they can set up without editing its settings or running commands.
+
+
+
+
+This will be confirmed when a motion in a dark room, the opening of a container with an RFID tag and an out-of-range reading taken by the devices reach the Edge, are synchronized with the cloud and are shown in the Web App and as a push notification in the Mobile App, and when a technician links a new Edge and registers its nodes only from the dashboard.
+</td>
+</tr>
+<tr>
+<td>Sprint 3 Velocity</td>
+<td>86</td>
+</tr>
+<tr>
+<td>Sum of Story Points</td>
+<td>86</td>
+</tr>
+</table>

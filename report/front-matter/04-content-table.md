@@ -178,6 +178,8 @@
             - [6.2.2.7. Services Documentation Evidence for Sprint Review](docs/chapter-vi.md#6227-services-documentation-evidence-for-sprint-review)
             - [6.2.2.8. Software Deployment Evidence for Sprint Review](docs/chapter-vi.md#6228-software-deployment-evidence-for-sprint-review)
             - [6.2.2.9. Team Collaboration Insights during Sprint](docs/chapter-vi.md#6229-team-collaboration-insights-during-sprint)
+        - [6.2.3. Sprint 3](docs/chapter-vi.md#623-sprint-3)
+            - [6.2.3.1. Sprint Planning 3](docs/chapter-vi.md#6231-sprint-planning-3)
     - [6.3. Validation Interviews](docs/chapter-vi.md#63-validation-interviews)
         - [6.3.1. Diseño de Entrevista](docs/chapter-vi.md#631-diseño-de-entrevista)
         - [6.3.2 Registro de Entrevista](docs/chapter-vi.md#632-registro-de-entrevista)
