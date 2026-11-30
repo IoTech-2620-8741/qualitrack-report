@@ -196,11 +196,11 @@
             - [6.3.3.2. Evaluación a la aplicación móvil](docs/chapter-vi.md#6332-evaluación-a-la-aplicación-móvil)
     - [6.4 Video About-The-Product](docs/chapter-vi.md#64-video-about-the-product)
 
-- [Conclusiones](../end-of-report/97-conclusions.md#conclusiones)
-    - [Conclusiones y recomendaciones](../end-of-report/97-conclusions.md#conclusiones-y-recomendaciones)
-    - [Recomendaciones](../end-of-report/97-conclusions.md#recomendaciones)
-    - [Video About-the-Team](../end-of-report/97-conclusions.md#video-about-the-team)
+- [Conclusiones](../end-of-report/98-conclusions.md#conclusiones)
+    - [Conclusiones y recomendaciones](../end-of-report/98-conclusions.md#conclusiones-y-recomendaciones)
+    - [Recomendaciones](../end-of-report/98-conclusions.md#recomendaciones)
+    - [Video About-the-Team](../end-of-report/98-conclusions.md#video-about-the-team)
 
-- [Bibliografía](../end-of-report/98-bibliography.md#bibliografía)
+- [Bibliografía](../end-of-report/99-bibliography.md#bibliografía)
 
-- [Anexos](../end-of-report/99-annexes.md#anexos)
+- [Anexos](../annexes/annex-c-about-the-team-and-product-videos.md#anexos)

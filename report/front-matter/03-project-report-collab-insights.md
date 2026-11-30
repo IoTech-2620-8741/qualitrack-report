@@ -4,8 +4,6 @@
 
 **Link del repositorio del Informe:** [https://github.com/IoTech-2620-8741/qualitrack-report](https://github.com/IoTech-2620-8741/qualitrack-report)
 
----
-
 ### Reporte de colaboración de la entrega del AV1
 
 Durante esta primera etapa de elaboración del informe, el equipo IoTech centró sus esfuerzos en la construcción progresiva del documento del proyecto QualiTrack, abarcando la definición del problema, la investigación con usuarios (análisis de competidores, entrevistas y needfinding), el diseño de la solución (Big Picture Event Storming, Ubiquitous Language, User Stories, Impact Mapping y Product Backlog) y la documentación de la arquitectura (Domain-Driven Design a nivel estratégico y táctico, incluyendo el Context Mapping y la definición de los Bounded Contexts).
@@ -27,6 +25,8 @@ Fabrizio asumió la responsabilidad de elaborar y mantener actualizado el Produc
 **Dyron Huapaya Galindo**
 
 Dyron tuvo a su cargo la organización y estructuración del reporte del proyecto, manteniendo al día el contenido, el historial de versiones y las distintas secciones documentales. A la par, guió el desarrollo del Design-Level EventStorming, incorporando Domain Events, Commands, Policies, Actors y Read Models, y aportó en el User Journey Mapping y el User Task Matrix durante el Needfinding.
+
+<div style="page-break-after: always;"></div>
 
 **Henry Jaredt Montes Ramos**
 
@@ -62,8 +62,6 @@ del equipo.
 
 <div style="page-break-after: always;"></div>
 
----
-
 ### Reporte de colaboración de la entrega del TB1
 
 Durante esta segunda etapa de elaboración del informe, el equio IoTech centro su tiempo en realizar las correcciones en las secciones anteriores y en realizar los avances del capitulo 5 y 6. Estos avances incluyen la guia de estilos para desarrollo UX y UI, reportes de la arquitectura de información de Qualitrack, diseños del Landing Page y Web Application, diseño de nuestros nodos/dispositivos IoT, convenciones para el desarrollo de software y reporte del primer sprint realizado junto con los reportes de avances y reportes de despliegue del producto.
@@ -85,6 +83,8 @@ Fabrizio actualizó el Product Backlog y su evidencia en Jira, corrigiendo la pr
 **Dyron Huapaya Galindo**
 
 Dyron mantuvo la estructura y el historial de versiones del reporte, integró los capítulos y los ajustes de formato para el PDF, y actualizó la sección de conclusiones, recomendaciones y bibliografía. Además, incorporó los Domain Message Flows con Domain Storytelling, completó el Design-Level EventStorming con sus Commands, Policies, Actors y Read Models, y corrigió los User Journey Maps del Needfinding. En los Capítulos V y VI, estructuró las secciones de UX/UI, IoT Device Design y arquitectura de información, y documentó paso a paso el despliegue del backend con su base de datos y del frontend del Sprint 1 en Azure.
+
+<div style="page-break-after: always;"></div>
 
 **Henry Jaredt Montes Ramos**
 
@@ -121,8 +121,6 @@ El siguiente gráfico muestra la ramificación del repositorio durante la fase T
 *Figura: Network Graph del repositorio qualitrack-report durante el TB1.*
 
 <div style="page-break-after: always;"></div>
-
----
 
 ### Reporte de colaboración de la entrega del AV2
 
@@ -180,7 +178,7 @@ El siguiente gráfico muestra la ramificación del repositorio durante la fase A
 
 *Figura: Network Graph del repositorio qualitrack-report durante el AV2.*
 
----
+<div style="page-break-after: always;"></div>
 
 ### Reporte de colaboración de la entrega del TB2
 
@@ -223,5 +221,3 @@ Franco actualizó en la sección Validation Interviews los resúmenes de las ent
 **Adrian Alonso Quiroz Caceres**
 
 Adrian numeró y tituló en formato APA las figuras y tablas de todo el informe, con un script que mantiene su numeración en orden, reformateó la lista de referencias y las citas de DIGEMID, y evitó que las figuras y tablas del Capítulo II se corten entre páginas.
-
----

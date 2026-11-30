@@ -7,6 +7,13 @@
   img, tr { page-break-inside: avoid; break-inside: avoid; }
   thead { display: table-header-group; }
   .cover table { margin-left: auto !important; margin-right: auto !important; }
+
+  @page {
+    @bottom-right {
+      content: counter(page);
+      font-size: 10pt;
+    }
+  }
 </style>
 
 <div class="cover">

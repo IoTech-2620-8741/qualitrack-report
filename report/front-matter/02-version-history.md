@@ -10,6 +10,9 @@
 | 0.1.5 | 12/09/2026 | Huapaya Galindo, Dyron | Se desarrollaron el User Task Matrix y los User Journey Maps para representar las tareas, necesidades, dificultades y comportamiento actual de los usuarios identificados durante el Needfinding. |
 | 0.1.6 | 13/09/2026 | Montes Ramos, Henry Jaredt | Se actualizó el Startup Profile de IoTech, incorporando la descripción de la startup, identidad visual, información de los integrantes y mejoras en la presentación inicial del proyecto y del proceso Lean UX. |
 | 0.1.7 | 13/09/2026 | Cutiri Agüero, Fabrizio Alexander | Se organizó y actualizó el Product Backlog de QualiTrack, revisando la priorización y estimación de las historias e incorporando la evidencia correspondiente del backlog gestionado mediante Jira. |
+
+| Version | Date | Author | Description |
+|---|---|---|---|
 | 0.1.8 | 14/09/2026 | Baca Camargo, Vitaly Arturo | Se consolidó el análisis de entrevistas y se desarrolló el Big Picture EventStorming, identificando los principales procesos del dominio relacionados con monitoreo ambiental, materias primas, desviaciones, registros de calidad y producción. |
 | 0.2.0 | 14/09/2026 | Torres Apolinario, Giovany Smith | Se definió y amplió el Ubiquitous Language de QualiTrack, incorporando conceptos relacionados con monitoreo ambiental, trazabilidad, calidad y los procesos identificados durante el EventStorming. |
 | 0.2.1 | 16/09/2026 | Torres Apolinario, Giovany Smith | Se desarrollaron los Bounded Context Canvases y el Context Mapping de los nueve Bounded Contexts de QualiTrack. Se analizaron alternativas de organización y se documentaron relaciones Upstream/Downstream y patrones Customer/Supplier y Anti-Corruption Layer. |
@@ -46,6 +49,9 @@
 | 2.1.5 | 13/11/2026 | Lopez Roman, Franco Mauricio | Se agregaron las preguntas de las entrevistas de validación para el personal operativo. |
 | 2.1.6 | 14/11/2026 | Ruiz Madrid, Billy Jake | Se desarrolló el Sprint 2 de la sección Landing Page, Services & Applications Implementation, con el Sprint Backlog del QT Sprint 2 de Jira, las evidencias de desarrollo de los cinco repositorios, de pruebas, de ejecución, de documentación de servicios y de despliegue, y los analíticos de colaboración del equipo. |
 | 2.1.7 | 14/11/2026 | Baca Camargo, Vitaly Arturo | Se desarrolló la sección Video About-the-Product con la presentación del video de QualiTrack y su evidencia. |
+
+| Version | Date | Author | Description |
+|---|---|---|---|
 | 2.1.8 | 14/11/2026 | Huapaya Galindo, Dyron | Se documentó en el Software Deployment Evidence del Sprint 2 el despliegue de la Mobile Application paso a paso: el registro de la app Android en Firebase, Firebase App Distribution con el grupo qa-testers, la cuenta de servicio en Google Cloud, los secrets de GitHub, el workflow Build APK and distribute y el release 1.0.0 con GitFlow. También se actualizaron la tabla de contenidos del Capítulo VI y el historial de versiones. |
 | 2.1.9 | 15/11/2026 | Ruiz Madrid, Billy Jake | Se actualizaron la sección IoT Device Design y la guía de estilos con los dispositivos tal como se construyeron: el LED RGB del Monitor de Ambiente, el DHT22 a 3V3 y el comportamiento del Monitor de Contenedor, con sus circuitos, flujos e infografías. |
 | 2.1.10 | 15/11/2026 | Ruiz Madrid, Billy Jake | Se completó el Sprint 2 con las Embedded Applications y el trabajo hasta el 15 de noviembre en las evidencias de desarrollo, pruebas, ejecución (incluido el Cloud REST API en Swagger UI), documentación de servicios y despliegue, y los analíticos de colaboración quedaron con los Contributors y el Network graph de cada repositorio. |
