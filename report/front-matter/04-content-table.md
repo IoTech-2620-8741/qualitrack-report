@@ -181,6 +181,7 @@
         - [6.2.3. Sprint 3](docs/chapter-vi.md#623-sprint-3)
             - [6.2.3.1. Sprint Planning 3](docs/chapter-vi.md#6231-sprint-planning-3)
             - [6.2.3.2. Aspect Leaders and Collaborators](docs/chapter-vi.md#6232-aspect-leaders-and-collaborators)
+            - [6.2.3.3. Sprint Backlog 3](docs/chapter-vi.md#6233-sprint-backlog-3)
             - [6.2.3.4. Development Evidence for Sprint Review](docs/chapter-vi.md#6234-development-evidence-for-sprint-review)
     - [6.3. Validation Interviews](docs/chapter-vi.md#63-validation-interviews)
         - [6.3.1. Diseño de Entrevista](docs/chapter-vi.md#631-diseño-de-entrevista)

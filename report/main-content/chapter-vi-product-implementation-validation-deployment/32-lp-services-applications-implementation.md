@@ -5318,6 +5318,137 @@ Donde:
 - **L (Leader):** responsable principal del aspecto.
 - **C (Collaborator):** miembro de apoyo en la implementación.
 
+#### 6.2.3.3. Sprint Backlog 3
+
+El objetivo del Sprint 3 es llevar QualiTrack a su versión final: completar las funciones de los dispositivos, reemplazar la configuración manual del Edge por un dashboard para los técnicos de la estación, mostrar en la Web Application y la Mobile Application el estado de las cerraduras, la luminosidad de los ambientes y la recurrencia de las alertas, y cerrar las historias que quedaban en el Product Backlog. Para ello el equipo seleccionó 36 historias con 86 Story Points en el sprint QT Sprint 3 de Jira: las 20 historias que quedaban en el Product Backlog (50 Story Points) y 16 historias nuevas para las funciones del sprint (36 Story Points). Por tipo, son 15 Technical Stories del Cloud REST API (34 Story Points), 9 del Edge API (23 Story Points), 4 Maker Stories de las Embedded Applications (11 Story Points), 7 User Stories de la Web Application y la Mobile Application (15 Story Points) y 1 Spike Story (3 Story Points).
+
+Atendiendo la observación del AV2, cada historia se descompuso en tareas de 4 a 8 horas según el producto donde se implementa: las Technical Stories del Cloud REST API en el modelo y el servicio de aplicación, el endpoint documentado en OpenAPI y sus pruebas; las del Edge API en la lógica del Edge Service y su prueba con nodos o Cloud simulados; las Maker Stories en el circuito en Wokwi, el firmware con las clases del framework y sus pruebas; las User Stories en la vista o pantalla, sus traducciones y sus pruebas; y la Spike Story en la investigación, la prueba de concepto y el registro de la decisión. Cada tarea quedó asignada según la matriz de liderazgo y colaboración, y su estado se siguió en el tablero de Jira con las columnas Tareas por hacer, En curso, En revisión y Finalizada.
+
+<div align="center">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/jira-sprint-3-board.jpg" alt="Sprint 3 en Jira" width="100%">
+  <p><em>Figura: Historias del Sprint 3 en Jira. Esta vista evidencia el sprint QT Sprint 3 del proyecto QualiTrack con sus 36 historias y 86 Story Points, organizadas por épica, con su estado y sus Story Points: el encabezado del sprint suma 81 Story Points finalizados, ninguno en curso y 5 por hacer, los de las dos historias de notificaciones push.</em></p>
+</div>
+
+**Enlace público al tablero:** [QT Sprint 3 - Jira](https://iotech-qualitrack.atlassian.net/jira/software/projects/QT/boards/1/backlog)
+
+En total el sprint comprende 86 tareas y 460 horas estimadas. Al cierre del sprint, el 30 de noviembre de 2026, 34 historias (81 Story Points) se encuentran finalizadas en Jira, por lo que sus 81 tareas figuran en Done. Las historias TS85 y US87 de notificaciones push (5 Story Points) quedaron pendientes, con sus 5 tareas en To-do, porque el Cloud REST API y la Mobile Application aún no integran Firebase Cloud Messaging.
+
+<table>
+<tr>
+<th colspan="8">Sprint # Sprint 3</th>
+</tr>
+<tr>
+<th colspan="2">User Story</th>
+<th colspan="6">Work-Item / Task</th>
+</tr>
+<tr>
+<th>Id</th>
+<th>Title</th>
+<th>Id</th>
+<th>Title</th>
+<th>Description</th>
+<th>Estimation (Hours)</th>
+<th>Assigned To</th>
+<th>Status (To-do / In-Process / To-Review / Done)</th>
+</tr>
+<tr><td colspan="8"><strong>Edge API: Tracking &amp; Telemetry</strong></td></tr>
+<tr><td rowspan="2">TS60</td><td rowspan="2">Conservar registros pendientes en Edge</td><td>QT-46</td><td>Persistencia de pendientes en SQLite</td><td>Estado PENDING, SYNCED o REJECTED de cada lectura y acción en SQLite con Peewee.</td><td>6</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+<tr><td>QT-47</td><td>Pruebas de conservación</td><td>Las lecturas pendientes sobreviven al reinicio del contenedor en el volumen qualitrack-data.</td><td>4</td><td>Montes Ramos, Henry Jaredt</td><td>Done</td></tr>
+<tr><td rowspan="3">TS61</td><td rowspan="3">Sincronizar telemetría ambiental pendiente con Cloud</td><td>QT-48</td><td>Envío de lecturas ambientales</td><td>Ciclo de sincronización que envía la calidad de aire, la luminosidad y el movimiento pendientes al Edge Gateway de Cloud.</td><td>6</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+<tr><td>QT-49</td><td>Respuestas de Cloud</td><td>Marcar como SYNCED lo aceptado y como REJECTED lo rechazado con 400, y reintentar ante fallas de red.</td><td>5</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+<tr><td>QT-50</td><td>Pruebas con Cloud simulado</td><td>Escenarios de aceptación, rechazo, duplicado y Cloud no disponible.</td><td>5</td><td>Montes Ramos, Henry Jaredt</td><td>Done</td></tr>
+<tr><td rowspan="3">TS62</td><td rowspan="3">Sincronizar telemetría de contenedores pendiente con Cloud</td><td>QT-51</td><td>Envío de lecturas de contenedores</td><td>Temperatura, humedad, luminosidad y etiquetas RFID pendientes enviadas al dispositivo IoT de Cloud.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-52</td><td>Lotes y reintentos</td><td>Envío en lotes cortos y reintento de los pendientes en el siguiente ciclo.</td><td>5</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-53</td><td>Pruebas con Cloud simulado</td><td>Lecturas aceptadas, rechazadas y repetidas de un monitor de contenedor.</td><td>5</td><td>Montes Ramos, Henry Jaredt</td><td>Done</td></tr>
+<tr><td rowspan="3">TS63</td><td rowspan="3">Sincronizar eventos de actuación pendientes con Cloud</td><td>QT-54</td><td>Envío de acciones</td><td>Acciones de ventilación, enfriamiento y servo con su causa y resultado enviadas a Cloud.</td><td>6</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+<tr><td>QT-55</td><td>Trazabilidad de la causa</td><td>Métrica y estado que causaron cada acción, y acciones del servo sin causa cuando las abre una tarjeta.</td><td>5</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+<tr><td>QT-56</td><td>Pruebas de sincronización</td><td>Acciones EXECUTED y FAILED aceptadas por Cloud y conservadas si Cloud no responde.</td><td>4</td><td>Cutiri Agüero, Fabrizio Alexander</td><td>Done</td></tr>
+<tr><td rowspan="3">TS64</td><td rowspan="3">Sincronizar configuraciones de Cloud hacia Edge</td><td>QT-57</td><td>Lectura de dispositivos y perfiles</td><td>Lectura de los dispositivos IoT asignados al Edge Gateway y de sus perfiles ambientales.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-58</td><td>Copia local de la configuración</td><td>Copia en SQLite de los perfiles para entregarlos a los nodos sin Internet.</td><td>5</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-59</td><td>Pruebas de configuración</td><td>Perfil nuevo, perfil sin cambios y Cloud no disponible.</td><td>4</td><td>Montes Ramos, Henry Jaredt</td><td>Done</td></tr>
+<tr><td rowspan="2">TS107</td><td rowspan="2">Recibir la luminosidad del dispositivo ambiental en Edge</td><td>QT-60</td><td>Validación de la luminosidad</td><td>Campo luminosity del dispositivo ambiental como número de 0 o más, con 400 si es negativo.</td><td>5</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td>QT-61</td><td>Sincronización y pruebas</td><td>Envío de la métrica LUMINOSITY a Cloud y pruebas de lectura válida e inválida.</td><td>5</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td rowspan="3">TS108</td><td rowspan="3">Vincular el Edge con su Edge Gateway desde un dashboard</td><td>QT-62</td><td>Vinculación y sesiones</td><td>Página de vinculación e inicio de sesión con DEVICE ID y API KEY, validados con Cloud antes de guardarlos.</td><td>8</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td>QT-63</td><td>Desvinculación ante 401</td><td>El Edge se desvincula y cierra las sesiones cuando Cloud rechaza su API KEY.</td><td>6</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td>QT-64</td><td>HTTPS con Caddy y revisión</td><td>Servicio caddy en el puerto 443, ADR-0019 y ADR-0021, capas anticorrupción del dashboard y pruebas.</td><td>8</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td rowspan="2">TS109</td><td rowspan="2">Registrar los nodos desde el dashboard del Edge</td><td>QT-65</td><td>Lista de nodos asignados</td><td>Nodos que Cloud asigna al Edge con su tipo, estado y registro local (ADR-0020).</td><td>6</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td>QT-66</td><td>Registro y API key única</td><td>Registro de un nodo asignado con su API key mostrada una sola vez, y pruebas del rechazo de nodos no asignados.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td rowspan="2">TS110</td><td rowspan="2">Documentar el Edge API con OpenAPI</td><td>QT-67</td><td>Migración a flask-openapi3</td><td>Rutas del Edge API con sus modelos, respuestas y visores Swagger UI y ReDoc.</td><td>8</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td>QT-68</td><td>Revisión del contrato</td><td>Errores de registro y contrato OpenAPI restaurados después de la migración, con pruebas.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td colspan="8"><strong>Cloud REST API: Tracking &amp; Telemetry</strong></td></tr>
+<tr><td rowspan="2">TS103</td><td rowspan="2">Recibir la luminosidad del dispositivo ambiental mediante la API</td><td>QT-69</td><td>Métrica por tipo de dispositivo</td><td>LUMINOSITY aceptada para el dispositivo ambiental y el monitor de contenedor en MonitoredMetric.</td><td>6</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td>QT-70</td><td>Evaluación y pruebas</td><td>Umbrales de luminosidad en el perfil del ambiente y pruebas de lectura, duplicado y alerta.</td><td>6</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td colspan="8"><strong>Cloud REST API: Equipment Management</strong></td></tr>
+<tr><td rowspan="2">TS104</td><td rowspan="2">Regenerar la API key de un Edge Gateway mediante la API</td><td>QT-71</td><td>Endpoint de rotación</td><td>POST /api-key/rotations que devuelve la nueva clave una sola vez y anula la anterior, con 409 sin clave previa.</td><td>6</td><td>Guzmán Cabrejos, Yaku Mateo</td><td>Done</td></tr>
+<tr><td>QT-72</td><td>Rechazo con motivo y pruebas</td><td>403 EDGE_GATEWAY_NOT_ALLOWED con el motivo para un Gateway no operativo o no ubicado, y pruebas.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td colspan="8"><strong>Cloud REST API: Payments &amp; Subscriptions</strong></td></tr>
+<tr><td rowspan="2">TS106</td><td rowspan="2">Limitar los dispositivos IoT según el plan mediante la API</td><td>QT-73</td><td>Límite del plan activo</td><td>Fachada de Subscription con el límite de dispositivos IoT y su lectura desde la ACL de Equipment.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-74</td><td>Rechazo y pruebas</td><td>409 al superar el límite, sin contar equipos de proceso ni Edge Gateways, con pruebas por plan.</td><td>5</td><td>Montes Ramos, Henry Jaredt</td><td>Done</td></tr>
+<tr><td colspan="8"><strong>Cloud REST API: Compliance &amp; Alerting</strong></td></tr>
+<tr><td rowspan="3">TS85</td><td rowspan="3">Enviar notificaciones push de alertas</td><td>QT-75</td><td>Integración con Firebase Cloud Messaging</td><td>Credenciales del proyecto de Firebase y servicio de envío en Compliance &amp; Alerting.</td><td>6</td><td>Torres Apolinario, Giovany Smith</td><td>To-do</td></tr>
+<tr><td>QT-76</td><td>Registro de dispositivos móviles</td><td>Endpoint para guardar y retirar el token de cada dispositivo del usuario.</td><td>6</td><td>Huapaya Galindo, Dyron</td><td>To-do</td></tr>
+<tr><td>QT-77</td><td>Envío según preferencias y pruebas</td><td>Notificación de las alertas que cumplen las preferencias del usuario, con pruebas.</td><td>6</td><td>Torres Apolinario, Giovany Smith</td><td>To-do</td></tr>
+<tr><td rowspan="3">TS86</td><td rowspan="3">Enviar correos de alertas críticas</td><td>QT-78</td><td>Servicio de correo</td><td>Envío con Resend y SMTP como alternativa para las alertas críticas.</td><td>6</td><td>Torres Apolinario, Giovany Smith</td><td>Done</td></tr>
+<tr><td>QT-79</td><td>Endpoint de envío</td><td>POST /email-notifications con 403, 404, 409 y 502 según el caso.</td><td>5</td><td>Torres Apolinario, Giovany Smith</td><td>Done</td></tr>
+<tr><td>QT-80</td><td>Pruebas</td><td>Alerta crítica, alerta resuelta, alerta ajena y proveedor que rechaza el envío.</td><td>4</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td rowspan="2">TS89</td><td rowspan="2">Consultar y leer avisos mediante la API</td><td>QT-81</td><td>Consulta de avisos</td><td>Avisos del usuario del más reciente al más antiguo y cantidad sin leer.</td><td>5</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td>QT-82</td><td>Lectura de avisos y pruebas</td><td>Marcar como leído un aviso o todos, con 400 y 404 según el caso.</td><td>5</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td rowspan="2">TS90</td><td rowspan="2">Configurar preferencias de notificación mediante la API</td><td>QT-83</td><td>Preferencias del usuario</td><td>Consulta y actualización de los canales y severidades que recibe cada usuario.</td><td>5</td><td>Torres Apolinario, Giovany Smith</td><td>Done</td></tr>
+<tr><td>QT-84</td><td>Pruebas de preferencias</td><td>Preferencias por defecto, actualización válida y valores inválidos.</td><td>4</td><td>Torres Apolinario, Giovany Smith</td><td>Done</td></tr>
+<tr><td rowspan="2">TS105</td><td rowspan="2">Registrar la recurrencia de una alerta</td><td>QT-85</td><td>Evento de recurrencia</td><td>DEVIATION_ALERT_RECURRED y aviso ALERT_RECURRED cuando una alerta abierta se desvía otra vez.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-86</td><td>Último valor y pruebas</td><td>Campo lastRecordedValue en los recursos de la alerta y pruebas de recurrencia.</td><td>5</td><td>Torres Apolinario, Giovany Smith</td><td>Done</td></tr>
+<tr><td colspan="8"><strong>Cloud REST API: Reporting &amp; Audit</strong></td></tr>
+<tr><td rowspan="3">TS93</td><td rowspan="3">Calcular indicadores de desviaciones</td><td>QT-87</td><td>Tiempo dentro de rango</td><td>Cálculo ponderado por el tiempo entre lecturas evaluadas.</td><td>6</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td>QT-88</td><td>Cantidad de desviaciones</td><td>Conteo de desviaciones por variable y severidad en el periodo.</td><td>5</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td>QT-89</td><td>Pruebas de indicadores</td><td>Periodos sin lecturas, con lecturas en rango y con desviaciones.</td><td>4</td><td>Cutiri Agüero, Fabrizio Alexander</td><td>Done</td></tr>
+<tr><td rowspan="3">TS94</td><td rowspan="3">Generar reporte ambiental con datos persistidos</td><td>QT-90</td><td>Consulta de datos del ambiente</td><td>Mediciones, desviaciones, alertas y actuaciones del periodo desde sus contextos.</td><td>6</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td>QT-91</td><td>Documento del reporte</td><td>Reporte ambiental con sus indicadores y su huella.</td><td>5</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td>QT-92</td><td>Pruebas del reporte</td><td>Reporte con datos y sin datos en el periodo.</td><td>4</td><td>Cutiri Agüero, Fabrizio Alexander</td><td>Done</td></tr>
+<tr><td rowspan="3">TS95</td><td rowspan="3">Generar reporte de trazabilidad de lote</td><td>QT-93</td><td>Relaciones del lote</td><td>Materias primas, equipos, personal y contenedores del lote desde Product Batch.</td><td>6</td><td>Lopez Roman, Franco Mauricio</td><td>Done</td></tr>
+<tr><td>QT-94</td><td>Documento de trazabilidad</td><td>Reporte con la línea de tiempo del lote.</td><td>5</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td>QT-95</td><td>Pruebas de trazabilidad</td><td>Lote liberado, lote rechazado y lote inexistente.</td><td>4</td><td>Lopez Roman, Franco Mauricio</td><td>Done</td></tr>
+<tr><td rowspan="2">TS96</td><td rowspan="2">Generar reporte de inventario</td><td>QT-96</td><td>Datos de inventario</td><td>Stock de materias primas y lotes de todo el laboratorio o de un ambiente.</td><td>5</td><td>Cutiri Agüero, Fabrizio Alexander</td><td>Done</td></tr>
+<tr><td>QT-97</td><td>Documento y pruebas</td><td>Reporte de inventario con sus pruebas.</td><td>5</td><td>Cutiri Agüero, Fabrizio Alexander</td><td>Done</td></tr>
+<tr><td rowspan="2">TS97</td><td rowspan="2">Generar reporte de mantenimiento</td><td>QT-98</td><td>Intervenciones de los equipos</td><td>Mantenimientos registrados por equipo en el periodo.</td><td>5</td><td>Guzmán Cabrejos, Yaku Mateo</td><td>Done</td></tr>
+<tr><td>QT-99</td><td>Documento y pruebas</td><td>Reporte de mantenimiento con sus pruebas.</td><td>5</td><td>Guzmán Cabrejos, Yaku Mateo</td><td>Done</td></tr>
+<tr><td rowspan="2">TS98</td><td rowspan="2">Exportar reportes en formato PDF</td><td>QT-100</td><td>Escritor de PDF</td><td>ReportDocumentWriter que genera el PDF de cada tipo de reporte.</td><td>6</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td>QT-101</td><td>Descarga y pruebas</td><td>Contenido del reporte en /reports/{reportId}/content con sus pruebas.</td><td>4</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td rowspan="1">TS99</td><td rowspan="1">Consultar reportes generados mediante la API</td><td>QT-102</td><td>Lista y detalle de reportes</td><td>Reportes del laboratorio con su tipo, periodo, autor y huella, con 403 y 404.</td><td>5</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td colspan="8"><strong>Web Application</strong></td></tr>
+<tr><td rowspan="2">US109</td><td rowspan="2">Configurar y consultar la luminosidad de un ambiente</td><td>QT-103</td><td>Catálogo de métricas por dispositivo</td><td>LUMINOSITY para el dispositivo ambiental y el monitor de contenedor, con su prueba.</td><td>5</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-104</td><td>Perfil, monitoreo e historial</td><td>Umbrales de luminosidad del ambiente, lectura en su tarjeta y gráfico en el historial.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td rowspan="3">US110</td><td rowspan="3">Saber si un contenedor está abierto o cerrado</td><td>QT-105</td><td>Estado de la cerradura</td><td>Modelo ContainerLock con los movimientos SERVO_OPEN y SERVO_CLOSE de los últimos 7 días.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-106</td><td>Tarjeta y resumen</td><td>Estado abierto, cerrado o desconocido en cada contenedor y resumen sobre ellos, en inglés y español.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-107</td><td>Actualización y pruebas</td><td>Lectura cada 30 segundos con la pestaña visible y pruebas unitarias.</td><td>5</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+<tr><td rowspan="2">US111</td><td rowspan="2">Regenerar la API key de un Edge Gateway</td><td>QT-108</td><td>Regeneración con confirmación</td><td>Acción de regenerar en el detalle del Edge Gateway, solo para el responsable de calidad.</td><td>5</td><td>Guzmán Cabrejos, Yaku Mateo</td><td>Done</td></tr>
+<tr><td>QT-109</td><td>Diálogo de la nueva clave</td><td>Diálogo que muestra la clave una sola vez y explica cómo vincular el Edge en su dashboard.</td><td>5</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td rowspan="2">US112</td><td rowspan="2">Conocer la recurrencia de una alerta</td><td>QT-110</td><td>Recurrencia en la Web Application</td><td>Aviso ALERT_RECURRED y última desviación en el detalle de la alerta.</td><td>5</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-111</td><td>Recurrencia en la Mobile Application</td><td>Aviso de recurrencia, última desviación y filtro de alertas por luminosidad.</td><td>5</td><td>Lopez Roman, Franco Mauricio</td><td>Done</td></tr>
+<tr><td colspan="8"><strong>Mobile Application</strong></td></tr>
+<tr><td rowspan="2">US87</td><td rowspan="2">Recibir una notificación push por una desviación</td><td>QT-112</td><td>Registro del token del dispositivo</td><td>Firebase Messaging en la aplicación Flutter y envío del token al iniciar sesión.</td><td>6</td><td>Huapaya Galindo, Dyron</td><td>To-do</td></tr>
+<tr><td>QT-113</td><td>Recepción de la notificación</td><td>Notificación de la alerta en primer y segundo plano que abre su detalle.</td><td>6</td><td>Lopez Roman, Franco Mauricio</td><td>To-do</td></tr>
+<tr><td rowspan="2">US88</td><td rowspan="2">Recibir un correo ante una desviación crítica</td><td>QT-114</td><td>Plantilla del correo</td><td>Correo con la variable, el valor, el ambiente y el enlace a la alerta.</td><td>5</td><td>Torres Apolinario, Giovany Smith</td><td>Done</td></tr>
+<tr><td>QT-115</td><td>Preferencia de correo</td><td>Activar o desactivar el correo de alertas críticas desde las preferencias.</td><td>4</td><td>Torres Apolinario, Giovany Smith</td><td>Done</td></tr>
+<tr><td rowspan="2">US113</td><td rowspan="2">Recuperar la contraseña desde la aplicación móvil</td><td>QT-116</td><td>Solicitud del código</td><td>Pantalla de recuperación desde el inicio de sesión que pide el usuario o el correo.</td><td>5</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td>QT-117</td><td>Restablecimiento y pruebas</td><td>Código y nueva contraseña con los mensajes de error, en inglés y español, y pruebas.</td><td>5</td><td>Huapaya Galindo, Dyron</td><td>Done</td></tr>
+<tr><td colspan="8"><strong>Embedded Applications</strong></td></tr>
+<tr><td rowspan="3">MS16</td><td rowspan="3">Mantener el control local sin Internet</td><td>QT-118</td><td>Evaluación local del perfil</td><td>Los nodos siguen evaluando su último perfil sin Edge ni Cloud.</td><td>6</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+<tr><td>QT-119</td><td>Actuación sin conexión</td><td>LED, buzzer, ventilador y servo responden aunque falle el envío al Edge.</td><td>5</td><td>Cutiri Agüero, Fabrizio Alexander</td><td>Done</td></tr>
+<tr><td>QT-120</td><td>Pruebas en Wokwi</td><td>Simulación con el Edge detenido y recuperación al volver la conexión.</td><td>4</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+<tr><td rowspan="2">MS17</td><td rowspan="2">Medir la luminosidad del ambiente</td><td>QT-121</td><td>Sensor BH1750</td><td>Chip de Wokwi y lectura con DigitalLightIntensitySensor del framework 1.3.0.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-122</td><td>Promedio y envío</td><td>Promedio de 10 muestras enviado con la calidad de aire, fallo del sensor y pruebas de host.</td><td>5</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td rowspan="3">MS18</td><td rowspan="3">Activar la alarma de intrusión en la oscuridad</td><td>QT-123</td><td>Vigilancia en la oscuridad</td><td>PIR armado solo por debajo de 50 lux y movimiento enviado al Edge.</td><td>5</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-124</td><td>Sirena y LED</td><td>Sirena de bomberos de 600 a 1500 Hz y LED rojo parpadeando mientras haya movimiento.</td><td>6</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td>QT-125</td><td>Pruebas y guía de estilo</td><td>Pruebas de host de la alarma y actualización de la guía de estilo del dispositivo.</td><td>5</td><td>Cutiri Agüero, Fabrizio Alexander</td><td>Done</td></tr>
+<tr><td rowspan="3">MS19</td><td rowspan="3">Abrir el contenedor con una tarjeta RFID autorizada</td><td>QT-126</td><td>Lector RFID y servo en Wokwi</td><td>Lector RC522 y servo SG90 con las clases del framework.</td><td>6</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td>QT-127</td><td>Apertura y cierre</td><td>Tarjeta autorizada que abre y cierra, cierre a los 2 minutos y acciones SERVO_OPEN y SERVO_CLOSE.</td><td>6</td><td>Baca Camargo, Vitaly Arturo</td><td>Done</td></tr>
+<tr><td>QT-128</td><td>Acceso denegado y revisión</td><td>LED rojo y buzzer ante una tarjeta desconocida, pantalla de acceso y revisión del firmware.</td><td>5</td><td>Ruiz Madrid, Billy Jake</td><td>Done</td></tr>
+<tr><td colspan="8"><strong>Spike Stories</strong></td></tr>
+<tr><td rowspan="3">SP08</td><td rowspan="3">Evaluación de persistencia offline y sincronización Edge-Cloud</td><td>QT-129</td><td>Investigar alternativas</td><td>Comparar el almacenamiento temporal en SQLite y la sincronización posterior.</td><td>4</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+<tr><td>QT-130</td><td>Prueba de concepto</td><td>Lecturas guardadas con Cloud detenido y sincronizadas sin duplicados al volver.</td><td>6</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+<tr><td>QT-131</td><td>Documentar la decisión</td><td>Decisión registrada en los ADR de sincronización del Edge Service.</td><td>4</td><td>Quiroz Caceres, Adrian Alonso</td><td>Done</td></tr>
+</table>
+
 #### 6.2.3.4. Development Evidence for Sprint Review
 
 En este sprint el equipo completó las funciones de los dispositivos y las conectó de punta a punta: el Monitor de Ambiente mide la luz de la sala y activa una alarma de intrusión, el Monitor de Contenedor abre su cerradura solo con una tarjeta RFID autorizada, el Edge Service se vincula con su Edge Gateway y registra sus nodos desde un dashboard servido por HTTPS, y el Cloud REST API, la Web Application y la Mobile Application muestran la luminosidad de los ambientes, el estado de las cerraduras y la recurrencia de las alertas.
