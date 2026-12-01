@@ -4999,7 +4999,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
 <p class="apa-title">Contribuidores del repositorio de la Web Application en GitHub Insights durante el Sprint 3</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-web-app.jpg" alt="GitHub Contributors - Web Application" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-web-app.jpg" alt="GitHub Contributors - Web Application" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
@@ -5019,7 +5019,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
 <p class="apa-title">Contribuidores del repositorio del Cloud REST API en GitHub Insights durante el Sprint 3</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-platform.jpg" alt="GitHub Contributors - Cloud REST API (Backend)" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-platform.jpg" alt="GitHub Contributors - Cloud REST API (Backend)" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
@@ -5039,7 +5039,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
 <p class="apa-title">Contribuidores del repositorio de la Mobile Application en GitHub Insights durante el Sprint 3</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-mobile-application.jpg" alt="GitHub Contributors - Mobile Application" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-mobile-application.jpg" alt="GitHub Contributors - Mobile Application" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
@@ -5059,7 +5059,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
 <p class="apa-title">Contribuidores del repositorio del Edge Service en GitHub Insights durante el Sprint 3</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-edge-service.jpg" alt="GitHub Contributors - Edge API (Edge Service)" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-edge-service.jpg" alt="GitHub Contributors - Edge API (Edge Service)" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
@@ -5079,7 +5079,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
 <p class="apa-title">Contribuidores del repositorio de la Embedded Application del Monitor de Ambiente en GitHub Insights durante el Sprint 3</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-environment-monitor.jpg" alt="GitHub Contributors - Embedded Application (Environment Monitor)" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-environment-monitor.jpg" alt="GitHub Contributors - Embedded Application (Environment Monitor)" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes que los realizaron.</p>
@@ -5099,7 +5099,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
 <p class="apa-title">Contribuidores del repositorio de la Embedded Application del Monitor de Contenedor en GitHub Insights durante el Sprint 3</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-container-monitor-1.jpg" alt="GitHub Contributors - Embedded Application (Container Monitor)" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-container-monitor-1.jpg" alt="GitHub Contributors - Embedded Application (Container Monitor)" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los commits por semana integrados en main desde la semana del 15 hasta el 30 de noviembre de 2026 y los integrantes con más commits.</p>
@@ -5108,7 +5108,7 @@ Las siguientes capturas muestran, para cada repositorio con cambios en el sprint
 <p class="apa-title">Contribuidores del repositorio de la Embedded Application del Monitor de Contenedor en GitHub Insights durante el Sprint 3 (continuación)</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-container-monitor-2.jpg" alt="GitHub Contributors - Embedded Application (Container Monitor) (continuación)" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-3/team-collaboration-insights/insights-contributors-embedded-container-monitor-2.jpg" alt="GitHub Contributors - Embedded Application (Container Monitor) (continuación)" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los demás integrantes con sus commits integrados en main.</p>
