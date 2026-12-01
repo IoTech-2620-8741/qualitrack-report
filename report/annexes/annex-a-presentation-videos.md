@@ -3,7 +3,7 @@
 ## Anexo A: Videos de Exposiciones
 
 <p>
-  Registro de las exposiciones realizadas hasta el hito AV1.
+  Registro de las exposiciones realizadas hasta el hito TB2.
 </p>
 
 <p class="apa-label">Tabla 160</p>
@@ -70,6 +70,25 @@
       <td>
         <a href="https://shorturl.at/fCfe6">
           [https://shorturl.at/fCfe6]
+        </a>
+      </td>
+    </tr>
+  </tbody>
+<tbody>
+    <tr>
+      <td rowspan="2"><strong>Video de Exposición TB2</strong></td>
+      <td>YouTube</td>
+      <td>
+        <a href="https://shorturl.at/krugi">
+          [https://shorturl.at/krugi]
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>Microsoft Stream</td>
+      <td>
+        <a href="https://shorturl.at/96SsG">
+          [https://shorturl.at/96SsG]
         </a>
       </td>
     </tr>
