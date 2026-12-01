@@ -3,7 +3,7 @@
 ## Anexo A: Videos de Exposiciones
 
 <p>
-  Registro de las exposiciones realizadas hasta el hito AV1.
+  Registro de las exposiciones realizadas hasta el hito TB2.
 </p>
 
 <p class="apa-label">Tabla 160</p>
