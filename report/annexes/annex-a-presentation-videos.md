@@ -74,4 +74,23 @@
       </td>
     </tr>
   </tbody>
+<tbody>
+    <tr>
+      <td rowspan="2"><strong>Video de Exposición TB2</strong></td>
+      <td>YouTube</td>
+      <td>
+        <a href="https://shorturl.at/krugi">
+          [https://shorturl.at/krugi]
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>Microsoft Stream</td>
+      <td>
+        <a href="https://shorturl.at/96SsG">
+          [https://shorturl.at/96SsG]
+        </a>
+      </td>
+    </tr>
+  </tbody>
 </table>

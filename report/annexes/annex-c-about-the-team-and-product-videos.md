@@ -17,11 +17,20 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>Video About-the-Team</strong></td>
+      <td><strong>Video About-the-Team - Sprint 2</strong></td>
       <td>YouTube</td>
       <td>
         <a href="https://shorturl.at/vze0n">
           https://shorturl.at/vze0n
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Video About-the-Team - Sprint 3</strong></td>
+      <td>YouTube</td>
+      <td>
+        <a href="https://shorturl.at/E4dB7">
+          https://shorturl.at/E4dB7
         </a>
       </td>
     </tr>
