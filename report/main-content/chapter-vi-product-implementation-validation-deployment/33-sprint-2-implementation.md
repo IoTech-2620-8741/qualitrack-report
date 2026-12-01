@@ -15052,7 +15052,7 @@ La primera versión de la Mobile Application se ejecutó en Android conectada al
 <p class="apa-title">Inicio, alertas y telemetría en la Mobile Application</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-2/execution-evidence/mobile-home-alerts-telemetry.jpg" alt="Mobile Application - Home, alerts and telemetry" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-2/execution-evidence/mobile-home-alerts-telemetry.jpg" alt="Mobile Application - Home, alerts and telemetry" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta vista evidencia el resumen del laboratorio con las alertas abiertas, los dispositivos que requieren revisión, los lotes por liberar y los materiales bajo el mínimo; la lista de alertas de cumplimiento con su estado de atención; y el estado de conexión y las lecturas de un dispositivo.</p>
@@ -15061,7 +15061,7 @@ La primera versión de la Mobile Application se ejecutó en Android conectada al
 <p class="apa-title">Lotes de producción e inventario en la Mobile Application</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-2/execution-evidence/mobile-batches-inventory.jpg" alt="Mobile Application - Batches and inventory" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-2/execution-evidence/mobile-batches-inventory.jpg" alt="Mobile Application - Batches and inventory" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta vista evidencia la lista de lotes con su estado, el detalle de un lote con su ciclo y las acciones de liberación o rechazo del responsable de calidad, y el inventario de materias primas con su stock utilizable, físico y mínimo.</p>
@@ -16888,14 +16888,14 @@ En este sprint se publicó la primera versión estable de la Mobile Application,
 <p class="apa-label">Figura 486</p>
 <p class="apa-title">Step 1-1 - Selección de la plataforma Android en Firebase</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-1-1.jpg" alt="Step 1-1 - Selección de la plataforma Android en Firebase" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-1-1.jpg" alt="Step 1-1 - Selección de la plataforma Android en Firebase" width="65%"></p>
 
 2) Ingresamos el nombre del paquete `com.iotech.qualitrack_mobile`, que es el `applicationId` de la aplicación Flutter, y el alias **QualiTrack**, y le damos a **Registrar app**. La aplicación queda registrada en **Tus apps**. Copiamos su **ID de la app** (`1:107206539121:android:...`), que el workflow usa para indicar a qué aplicación se sube cada versión:
 
 <p class="apa-label">Figura 487</p>
 <p class="apa-title">Step 1-2 - App Android registrada y su ID</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-1-2.jpg" alt="Step 1-2 - App Android registrada y su ID" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-1-2.jpg" alt="Step 1-2 - App Android registrada y su ID" width="65%"></p>
 
 **Paso 2: Activación de Firebase App Distribution y grupo de testers:**
 
@@ -16904,28 +16904,28 @@ En este sprint se publicó la primera versión estable de la Mobile Application,
 <p class="apa-label">Figura 488</p>
 <p class="apa-title">Step 2-1 - Verificadores y grupos de App Distribution</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-2-1.jpg" alt="Step 2-1 - Verificadores y grupos de App Distribution" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-2-1.jpg" alt="Step 2-1 - Verificadores y grupos de App Distribution" width="65%"></p>
 
 2) Le damos a **Agregar grupo** y escribimos el nombre **qa-testers**, que es el grupo al que el workflow envía cada versión:
 
 <p class="apa-label">Figura 489</p>
 <p class="apa-title">Step 2-2 - Creación del grupo qa-testers</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-2-2.jpg" alt="Step 2-2 - Creación del grupo qa-testers" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-2-2.jpg" alt="Step 2-2 - Creación del grupo qa-testers" width="65%"></p>
 
 3) El grupo queda creado con el alias `qa-testers`:
 
 <p class="apa-label">Figura 490</p>
 <p class="apa-title">Step 2-3 - Grupo qa-testers creado</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-2-3.jpg" alt="Step 2-3 - Grupo qa-testers creado" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-2-3.jpg" alt="Step 2-3 - Grupo qa-testers creado" width="65%"></p>
 
 4) Con el grupo seleccionado, le damos a **Agregar verificador** e ingresamos uno por uno los correos de los integrantes del equipo, hasta tener los 10 testers del grupo:
 
 <p class="apa-label">Figura 491</p>
 <p class="apa-title">Step 2-4 - Grupo qa-testers con 10 testers</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-2-4.jpg" alt="Step 2-4 - Grupo qa-testers con 10 testers" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-2-4.jpg" alt="Step 2-4 - Grupo qa-testers con 10 testers" width="65%"></p>
 
 **Paso 3: Cuenta de servicio en Google Cloud:**
 
@@ -16934,7 +16934,7 @@ En este sprint se publicó la primera versión estable de la Mobile Application,
 <p class="apa-label">Figura 492</p>
 <p class="apa-title">Step 3-1 - Cuenta de servicio con el rol de App Distribution</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-3-1.jpg" alt="Step 3-1 - Cuenta de servicio con el rol de App Distribution" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-3-1.jpg" alt="Step 3-1 - Cuenta de servicio con el rol de App Distribution" width="65%"></p>
 
 2) En **Cuentas de servicio** → `github-app-distribution` → **Claves**, creamos una clave en formato JSON. Esta clave es una credencial, por lo que no se muestra en el informe: se guarda solo como secret de GitHub en el siguiente paso.
 
@@ -16950,7 +16950,7 @@ gh secret set FIREBASE_SERVICE_ACCOUNT < clave.json
 <p class="apa-label">Figura 493</p>
 <p class="apa-title">Step 4-1 - Secrets del repositorio</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-4-1.jpg" alt="Step 4-1 - Secrets del repositorio" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-4-1.jpg" alt="Step 4-1 - Secrets del repositorio" width="65%"></p>
 
 2) En la pestaña **Variables** creamos `API_BASE_URL` con la URL del Cloud REST API desplegado en Azure Container Apps, que se inyecta en el APK al compilarlo:
 
@@ -16961,7 +16961,7 @@ gh variable set API_BASE_URL --body "<URL del Cloud REST API>"
 <p class="apa-label">Figura 494</p>
 <p class="apa-title">Step 4-2 - Variable API_BASE_URL del repositorio</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-4-2.jpg" alt="Step 4-2 - Variable API_BASE_URL del repositorio" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-4-2.jpg" alt="Step 4-2 - Variable API_BASE_URL del repositorio" width="65%"></p>
 
 **Paso 5: Workflow de compilación y distribución:**
 
@@ -16970,7 +16970,7 @@ gh variable set API_BASE_URL --body "<URL del Cloud REST API>"
 <p class="apa-label">Figura 495</p>
 <p class="apa-title">Step 5-1 - Archivo del workflow Build APK and distribute</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-5-1.jpg" alt="Step 5-1 - Archivo del workflow Build APK and distribute" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-5-1.jpg" alt="Step 5-1 - Archivo del workflow Build APK and distribute" width="70%"></p>
 
 2) El workflow se integró a `develop` mediante el pull request #34 (`feature/apk-distribution`):
 
@@ -17062,7 +17062,7 @@ git push origin v1.0.0
 <p class="apa-label">Figura 506</p>
 <p class="apa-title">Step 7-1 - Versión 1.0.0 en Firebase App Distribution</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-7-1.jpg" alt="Step 7-1 - Versión 1.0.0 en Firebase App Distribution" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-2/deployment-evidence/mobile/sprint-2-mobile-deployment-step-7-1.jpg" alt="Step 7-1 - Versión 1.0.0 en Firebase App Distribution" width="65%"></p>
 
 2) El run #55 del workflow **Build APK and distribute**, disparado por la etiqueta `v1.0.0`, terminó correctamente en 5 minutos y 57 segundos, con todos sus pasos aprobados, incluidos **Build release APK** y **Distribute to testers**:
 
@@ -17092,7 +17092,7 @@ Durante el Sprint 2 el equipo mantuvo GitFlow y Conventional Commits, y reforzó
 <p class="apa-title">Contribuidores del repositorio de la Landing Page en GitHub Insights (continuación)</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-contributors-website-2.jpg" alt="GitHub Contributors - Landing Page (continuación)" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-contributors-website-2.jpg" alt="GitHub Contributors - Landing Page (continuación)" width="70%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los demás integrantes con sus commits integrados en main.</p>
@@ -17121,7 +17121,7 @@ Durante el Sprint 2 el equipo mantuvo GitFlow y Conventional Commits, y reforzó
 <p class="apa-title">Contribuidores del repositorio de la Web Application en GitHub Insights (continuación)</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-contributors-web-app-2.jpg" alt="GitHub Contributors - Web Application (continuación)" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-contributors-web-app-2.jpg" alt="GitHub Contributors - Web Application (continuación)" width="70%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los demás integrantes con sus commits integrados en main.</p>
@@ -17150,7 +17150,7 @@ Durante el Sprint 2 el equipo mantuvo GitFlow y Conventional Commits, y reforzó
 <p class="apa-title">Contribuidores del repositorio de el Cloud REST API en GitHub Insights (continuación)</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-contributors-platform-2.jpg" alt="GitHub Contributors - Cloud REST API (continuación)" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-contributors-platform-2.jpg" alt="GitHub Contributors - Cloud REST API (continuación)" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los demás integrantes con sus commits integrados en main.</p>
@@ -17179,7 +17179,7 @@ Durante el Sprint 2 el equipo mantuvo GitFlow y Conventional Commits, y reforzó
 <p class="apa-title">Contribuidores del repositorio de la Mobile Application en GitHub Insights (continuación)</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-contributors-mobile-application-2.jpg" alt="GitHub Contributors - Mobile Application (continuación)" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-contributors-mobile-application-2.jpg" alt="GitHub Contributors - Mobile Application (continuación)" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los demás integrantes con sus commits integrados en main.</p>
@@ -17208,7 +17208,7 @@ Durante el Sprint 2 el equipo mantuvo GitFlow y Conventional Commits, y reforzó
 <p class="apa-title">Contribuidores del repositorio de el Edge Service en GitHub Insights (continuación)</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-contributors-edge-service-2.jpg" alt="GitHub Contributors - Edge Service (continuación)" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-2/team-collaboration-insights/insights-contributors-edge-service-2.jpg" alt="GitHub Contributors - Edge Service (continuación)" width="70%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los demás integrantes con sus commits integrados en main.</p>

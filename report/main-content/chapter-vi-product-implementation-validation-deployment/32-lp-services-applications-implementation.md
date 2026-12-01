@@ -3750,7 +3750,7 @@ principales con datos reales del laboratorio de demostración SENKA LAB, en ingl
 <p class="apa-title">Sección Home</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-home.png" alt="Landing Page - Home" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-home.png" alt="Landing Page - Home" width="65%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta pantalla valida la comunicación inicial de la propuesta de valor, The Future of Pharmaceutical Quality Management, y presenta en tarjetas lo que ofrece QualiTrack: monitoreo IoT en tiempo real, cumplimiento BPM automatizado y registros de auditoría inmutables.</p>
@@ -3768,7 +3768,7 @@ principales con datos reales del laboratorio de demostración SENKA LAB, en ingl
 <p class="apa-title">Sección Benefits</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-benefits.png" alt="Landing Page - Benefits" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-benefits.png" alt="Landing Page - Benefits" width="80%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta vista presenta las ventajas de QualiTrack para la manufactura farmacéutica, como la reducción del tiempo de preparación de auditorías de DIGEMID y la eliminación de errores humanos en los registros críticos.</p>
@@ -3777,7 +3777,7 @@ principales con datos reales del laboratorio de demostración SENKA LAB, en ingl
 <p class="apa-title">Sección About Us</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-about.png" alt="Landing Page - About Us" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-about.png" alt="Landing Page - About Us" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia presenta la visión de QualiTrack de digitalizar la supervisión de los procesos de manufactura y el cumplimiento de las Buenas Prácticas de Manufactura exigidas por DIGEMID, sus pilares (integración IoT, trazabilidad inmutable y cumplimiento regulatorio) y los perfiles de los integrantes del equipo de IoTech.</p>
@@ -3786,7 +3786,7 @@ principales con datos reales del laboratorio de demostración SENKA LAB, en ingl
 <p class="apa-title">Sección Plans</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-plans.png" alt="Landing Page - Plans" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-plans.png" alt="Landing Page - Plans" width="95%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta vista permite comparar los planes Standard Lab y Enterprise con su precio, periodicidad y características, alternando entre la modalidad mensual y anual.</p>
@@ -3813,7 +3813,7 @@ principales con datos reales del laboratorio de demostración SENKA LAB, en ingl
 <p class="apa-title">Páginas de Términos de Servicio y Política de Privacidad</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-legal.png" alt="Landing Page - Terms of Service and Privacy Policy" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-legal.png" alt="Landing Page - Terms of Service and Privacy Policy" width="65%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta vista evidencia la información legal que el visitante puede consultar antes de contratar el servicio.</p>
@@ -3822,7 +3822,7 @@ principales con datos reales del laboratorio de demostración SENKA LAB, en ingl
 <p class="apa-title">Landing Page en español en un dispositivo móvil</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-es-mobile.png" alt="Landing Page - Spanish and mobile view" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/landing-es-mobile.png" alt="Landing Page - Spanish and mobile view" width="75%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia valida el cambio de idioma entre inglés y español y la adaptación del diseño a pantallas pequeñas en la portada, la sección de servicios y los planes.</p>
@@ -3922,7 +3922,7 @@ principales con datos reales del laboratorio de demostración SENKA LAB, en ingl
 <p class="apa-title">Detalle de una materia prima</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/web-inventory-detail.jpg" alt="Web Application - Raw material detail" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/web-inventory-detail.jpg" alt="Web Application - Raw material detail" width="80%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra sus lotes recibidos con estado y vencimiento, su contenedor, el historial de movimientos y los lotes de producto que la consumieron.</p>
@@ -3942,7 +3942,7 @@ principales con datos reales del laboratorio de demostración SENKA LAB, en ingl
 <p class="apa-title">Detalle de un equipo</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/web-equipment-detail.jpg" alt="Web Application - Equipment detail" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/web-equipment-detail.jpg" alt="Web Application - Equipment detail" width="80%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia reúne sus datos generales, la reubicación entre ambientes, el registro de cambios de su estado operativo y su historial de mantenimiento con el técnico responsable.</p>
@@ -4000,7 +4000,7 @@ principales con datos reales del laboratorio de demostración SENKA LAB, en ingl
 <p class="apa-title">Detalle de un lote en proceso</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/web-batch-detail.jpg" alt="Web Application - Batch detail" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-1/execution%20evidence/web-batch-detail.jpg" alt="Web Application - Batch detail" width="80%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta pantalla muestra el registro de consumos de materia prima desde un lote liberado de un ambiente, que descuenta el stock del inventario, y el historial de consumos del lote.</p>
@@ -5144,7 +5144,7 @@ Interacción con la documentación usando datos de muestra:
 <p class="apa-title">Consulta de mediciones de telemetría de un ambiente en Swagger UI</p>
 
 <div align="center">
-  <img src="../../assets/img/main-content/chapter-vi/sprint-1/services-documentation-evidence/swagger-ui-telemetry.png" alt="Swagger UI - Telemetry Measurements" width="100%">
+  <img src="../../assets/img/main-content/chapter-vi/sprint-1/services-documentation-evidence/swagger-ui-telemetry.png" alt="Swagger UI - Telemetry Measurements" width="85%">
 </div>
 
 <p class="apa-note"><em>Nota.</em> Esta evidencia muestra los parámetros del laboratorio, el ambiente, el periodo y la métrica, y las respuestas documentadas con el estado de cada lectura y los errores posibles.</p>
@@ -5368,7 +5368,7 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 366</p>
 <p class="apa-title">Previous Step 2 - Contraseña de aplicación generada</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-previous-step-2.png" alt="Previous Step 2 - Contraseña de aplicación generada" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-previous-step-2.png" alt="Previous Step 2 - Contraseña de aplicación generada" width="45%"></p>
 
 **Paso 1: Registro de proveedores en Azure:**
 
@@ -5377,14 +5377,14 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 367</p>
 <p class="apa-title">Step 1-1 - Búsqueda en el portal de Azure</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-1-1.png" alt="Step 1-1 - Búsqueda en el portal de Azure" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-1-1.png" alt="Step 1-1 - Búsqueda en el portal de Azure" width="40%"></p>
 
 2) Seleccionamos la suscripción que tenemos:
 
 <p class="apa-label">Figura 368</p>
 <p class="apa-title">Step 1-2 - Selección de la suscripción</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-1-2.png" alt="Step 1-2 - Selección de la suscripción" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-1-2.png" alt="Step 1-2 - Selección de la suscripción" width="80%"></p>
 
 3) Vamos a Configuración y después Proveedores de Recursos:
 
@@ -5408,59 +5408,59 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 371</p>
 <p class="apa-title">Step 2-1 - Búsqueda de grupos de recursos</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-1.png" alt="Step 2-1 - Búsqueda de grupos de recursos" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-1.png" alt="Step 2-1 - Búsqueda de grupos de recursos" width="40%"></p>
 
 2) Le damos a Crear grupo de recursos:
 
 <p class="apa-label">Figura 372</p>
 <p class="apa-title">Step 2-2 - Creación del grupo de recursos</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-2.png" alt="Step 2-2 - Creación del grupo de recursos" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-2.png" alt="Step 2-2 - Creación del grupo de recursos" width="55%"></p>
 
 3) Ingresamos el nombre y la región del grupo de recursos a crear:
 
 <p class="apa-label">Figura 373</p>
 <p class="apa-title">Step 2-3 - Nombre y región del grupo de recursos</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-3.png" alt="Step 2-3 - Nombre y región del grupo de recursos" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-3.png" alt="Step 2-3 - Nombre y región del grupo de recursos" width="65%"></p>
 
 4) Le damos a crear grupo de recursos:
 
 <p class="apa-label">Figura 374</p>
 <p class="apa-title">Paso 2: Creación de grupo de recursos, identidad en GitHub y permisos</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-4-part-1.png" alt="Step 2-4 - Confirmación de creación del grupo" width="100%"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-4-part-2.png" alt="Step 2-4 - Confirmación de creación del grupo" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-4-part-1.png" alt="Step 2-4 - Confirmación de creación del grupo" width="45%"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-4-part-2.png" alt="Step 2-4 - Confirmación de creación del grupo" width="45%"></p>
 
 <p class="apa-label">Figura 375</p>
 <p class="apa-title">Step 2-5 - Grupo de recursos creado</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-5.png" alt="Step 2-5 - Grupo de recursos creado" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-5.png" alt="Step 2-5 - Grupo de recursos creado" width="25%"></p>
 
 5) Ahora, vamos a **Identidades administradas**:
 
 <p class="apa-label">Figura 376</p>
 <p class="apa-title">Step 2-6 - Acceso a identidades administradas</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-6.png" alt="Step 2-6 - Acceso a identidades administradas" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-6.png" alt="Step 2-6 - Acceso a identidades administradas" width="40%"></p>
 
 6) Le damos a crear, seleccionamos nuestro grupo, el nombre y la región para la identidad:
 
 <p class="apa-label">Figura 377</p>
 <p class="apa-title">Step 2-7 - Datos de la identidad administrada</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-7.png" alt="Step 2-7 - Datos de la identidad administrada" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-7.png" alt="Step 2-7 - Datos de la identidad administrada" width="25%"></p>
 
 <p class="apa-label">Figura 378</p>
 <p class="apa-title">Step 2-8 - Datos de la identidad administrada (región)</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-8.png" alt="Step 2-8 - Datos de la identidad administrada (región)" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-8.png" alt="Step 2-8 - Datos de la identidad administrada (región)" width="60%"></p>
 
 7) Creamos la identidad administrada:
 
 <p class="apa-label">Figura 379</p>
 <p class="apa-title">Step 2-9 - Creación de la identidad administrada</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-9.png" alt="Step 2-9 - Creación de la identidad administrada" width="90%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-9.png" alt="Step 2-9 - Creación de la identidad administrada" width="50%"></p>
 
 8) Dentro de la identidad, vamos a Configuración y después Credenciales federadas:
 
@@ -5474,7 +5474,7 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 381</p>
 <p class="apa-title">Step 2-11 - Credencial para GitHub Actions</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-11.png" alt="Step 2-11 - Credencial para GitHub Actions" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-11.png" alt="Step 2-11 - Credencial para GitHub Actions" width="75%"></p>
 
 10) Volvemos a grupos de recursos, entramos a Control de Acceso (IAM) y agregamos una asignación de roles con rol de
     **Colaborador**, en miembros, seleccionamos la credencial dentro de la identidad administrada:
@@ -5482,7 +5482,7 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 382</p>
 <p class="apa-title">Step 2-12 - Asignación de rol Colaborador en IAM</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-12.png" alt="Step 2-12 - Asignación de rol Colaborador en IAM" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-2-12.png" alt="Step 2-12 - Asignación de rol Colaborador en IAM" width="70%"></p>
 
 <p class="apa-label">Figura 383</p>
 <p class="apa-title">Step 2-13 - Selección de la identidad como miembro</p>
@@ -5497,22 +5497,22 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 384</p>
 <p class="apa-title">Step 3-1 - Búsqueda de Container registries</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-3-1.png" alt="Step 3-1 - Búsqueda de Container registries" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-3-1.png" alt="Step 3-1 - Búsqueda de Container registries" width="40%"></p>
 
 <p class="apa-label">Figura 385</p>
 <p class="apa-title">Step 3-2 - Botón Crear en Container registries</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-3-2.png" alt="Step 3-2 - Botón Crear en Container registries" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-3-2.png" alt="Step 3-2 - Botón Crear en Container registries" width="35%"></p>
 
 <p class="apa-label">Figura 386</p>
 <p class="apa-title">Step 3-3 - Datos básicos del registro de contenedor</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-3-3.png" alt="Step 3-3 - Datos básicos del registro de contenedor" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-3-3.png" alt="Step 3-3 - Datos básicos del registro de contenedor" width="65%"></p>
 
 <p class="apa-label">Figura 387</p>
 <p class="apa-title">Paso 3: Registro de imagen de contenedor</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-3-4-part-1.png" alt="Step 3-4 - Revisión y validación del registro de contenedor" width="100%"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-3-4-part-2.png" alt="Step 3-4 - Revisión y validación del registro de contenedor" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-3-4-part-1.png" alt="Step 3-4 - Revisión y validación del registro de contenedor" width="40%"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-3-4-part-2.png" alt="Step 3-4 - Revisión y validación del registro de contenedor" width="40%"></p>
 
 **Paso 4: Creación de la base de datos MySQL**
 
@@ -5521,14 +5521,14 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 388</p>
 <p class="apa-title">Step 4-1 - Búsqueda de Azure Database for MySQL</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-1.png" alt="Step 4-1 - Búsqueda de Azure Database for MySQL" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-1.png" alt="Step 4-1 - Búsqueda de Azure Database for MySQL" width="40%"></p>
 
 2) Le damos a Crear y seleccionamos la opción **Servidor flexible**:
 
 <p class="apa-label">Figura 389</p>
 <p class="apa-title">Step 4-2 - Opción Servidor flexible</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-2.png" alt="Step 4-2 - Opción Servidor flexible" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-2.png" alt="Step 4-2 - Opción Servidor flexible" width="75%"></p>
 
 3) En Datos básicos, seleccionamos nuestro grupo de recursos **iotech-qualitrack-rg**, ingresamos el nombre
    **iotech-qualitrack-mysql**, la región **Chile Central** y la versión **8.4**:
@@ -5536,7 +5536,7 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 390</p>
 <p class="apa-title">iotech-qualitrack-mysql, la región Chile Central y la versión 8.4</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-3.png" alt="Step 4-3 - Datos básicos del servidor flexible" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-3.png" alt="Step 4-3 - Datos básicos del servidor flexible" width="60%"></p>
 
 4) En Carga de trabajo, seleccionamos **Desarrollo o aficionado** y verificamos que quede el tamaño **Burstable B1ms**
    con **20 GiB** de almacenamiento. Además, dejamos desactivada la opción de Alta disponibilidad:
@@ -5544,7 +5544,7 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 391</p>
 <p class="apa-title">Step 4-4 - Proceso, almacenamiento y alta disponibilidad</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-4.png" alt="Step 4-4 - Proceso, almacenamiento y alta disponibilidad" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-4.png" alt="Step 4-4 - Proceso, almacenamiento y alta disponibilidad" width="85%"></p>
 
 5) En Autenticación, seleccionamos únicamente **MySQL**, ingresamos el usuario **iotechadmin** y una contraseña segura.
    Es importante guardar esta contraseña, ya que no se puede recuperar después:
@@ -5552,7 +5552,7 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 392</p>
 <p class="apa-title">Step 4-5 - Autenticación del servidor</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-5.png" alt="Step 4-5 - Autenticación del servidor" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-5.png" alt="Step 4-5 - Autenticación del servidor" width="60%"></p>
 
 6) En la pestaña Redes, seleccionamos como método de conectividad **Acceso público** y marcamos la opción **Permitir
    acceso público desde cualquier servicio de Azure dentro de Azure a este servidor**, lo que permitirá que nuestra
@@ -5562,7 +5562,7 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 393</p>
 <p class="apa-title">Step 4-6 - Configuración de redes</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-6.png" alt="Step 4-6 - Configuración de redes" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-6.png" alt="Step 4-6 - Configuración de redes" width="60%"></p>
 
 7) Le damos a Revisar y crear, verificamos que la validación sea superada y creamos el servidor. Este proceso puede
    tardar varios minutos:
@@ -5570,7 +5570,7 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 394</p>
 <p class="apa-title">Step 4-7 - Revisión de la configuración del servidor</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-7.png" alt="Step 4-7 - Revisión de la configuración del servidor" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-7.png" alt="Step 4-7 - Revisión de la configuración del servidor" width="90%"></p>
 
 <p class="apa-label">Figura 395</p>
 <p class="apa-title">Step 4-8 - Implementación completada</p>
@@ -5582,14 +5582,14 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 396</p>
 <p class="apa-title">Step 4-9 - Lista de bases de datos del servidor</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-9.png" alt="Step 4-9 - Lista de bases de datos del servidor" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-9.png" alt="Step 4-9 - Lista de bases de datos del servidor" width="75%"></p>
 
 9) Ingresamos el nombre de la base de datos **iotech_qualitrack** y la guardamos:
 
 <p class="apa-label">Figura 397</p>
 <p class="apa-title">Step 4-10 - Creación de la base de datos iotech_qualitrack</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-10.png" alt="Step 4-10 - Creación de la base de datos iotech_qualitrack" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-4-10.png" alt="Step 4-10 - Creación de la base de datos iotech_qualitrack" width="45%"></p>
 
 10) Finalmente, en **Información general**, copiamos el nombre del servidor, que termina en
     **.mysql.database.azure.com**, ya que lo usaremos más adelante para la configuración del back-end:
@@ -5609,19 +5609,19 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 399</p>
 <p class="apa-title">Step 5-1 - Variables de grupo de recursos y región</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-5-1.png" alt="Step 5-1 - Variables de grupo de recursos y región" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-5-1.png" alt="Step 5-1 - Variables de grupo de recursos y región" width="30%"></p>
 
 * Creamos el entorno para la aplicación de contenedores en el grupo de recursos y región:
 
 <p class="apa-label">Figura 400</p>
 <p class="apa-title">Step 5-2 - Creación del entorno de Container Apps</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-5-2.png" alt="Step 5-2 - Creación del entorno de Container Apps" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-5-2.png" alt="Step 5-2 - Creación del entorno de Container Apps" width="60%"></p>
 
 <p class="apa-label">Figura 401</p>
 <p class="apa-title">Step 5-3 - Entorno de Container Apps creado</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-5-3.png" alt="Step 5-3 - Entorno de Container Apps creado" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-5-3.png" alt="Step 5-3 - Entorno de Container Apps creado" width="70%"></p>
 
 * Creamos la aplicación de contenedores dentro del entorno creado:
 
@@ -5639,21 +5639,21 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 403</p>
 <p class="apa-title">Step 6-1 - Obtención del ID de la identidad de la aplicación</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-6-1.png" alt="Step 6-1 - Obtención del ID de la identidad de la aplicación" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-6-1.png" alt="Step 6-1 - Obtención del ID de la identidad de la aplicación" width="85%"></p>
 
 * Asigna permisos para descargar imágenes de contenedores en el ACR:
 
 <p class="apa-label">Figura 404</p>
 <p class="apa-title">Step 6-2 - Asignación del rol AcrPull en el registro de contenedores</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-6-2.png" alt="Step 6-2 - Asignación del rol AcrPull en el registro de contenedores" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-6-2.png" alt="Step 6-2 - Asignación del rol AcrPull en el registro de contenedores" width="45%"></p>
 
 * Configura la identidad administrada por el sistema de la aplicación de contenedor:
 
 <p class="apa-label">Figura 405</p>
 <p class="apa-title">Step 6-3 - Configuración de la identidad del sistema en el registro</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-6-3.png" alt="Step 6-3 - Configuración de la identidad del sistema en el registro" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-6-3.png" alt="Step 6-3 - Configuración de la identidad del sistema en el registro" width="45%"></p>
 
 2) Para los secretos, ingresamos desde la aplicación de contenedor a seguridad, secretos y agregamos los secretos que
    necesitamos:
@@ -5668,7 +5668,7 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 407</p>
 <p class="apa-title">Step 6-5 - Configuración de la entrada en el puerto 8080</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-6-5.png" alt="Step 6-5 - Configuración de la entrada en el puerto 8080" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-6-5.png" alt="Step 6-5 - Configuración de la entrada en el puerto 8080" width="95%"></p>
 
 4) Ingresaremos las variables de entorno para la aplicación, en este caso, haremos referencia a los secretos para
    algunas variables de entorno:
@@ -5676,7 +5676,7 @@ Previo a iniciar los pasos:
 <p class="apa-label">Figura 408</p>
 <p class="apa-title">Step 6-6 - Variables de entorno de la aplicación</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-6-6.png" alt="Step 6-6 - Variables de entorno de la aplicación" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-6-6.png" alt="Step 6-6 - Variables de entorno de la aplicación" width="85%"></p>
 
 **Paso 7: Ingreso de secretos en el repositorio**
 
@@ -5699,7 +5699,7 @@ az account show --query "{tenant:tenantId, subscription:id}" -o table
 <p class="apa-label">Figura 410</p>
 <p class="apa-title">Step 7-2 - Secretos de repositorio para la conexión a Azure</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-7-2.png" alt="Step 7-2 - Secretos de repositorio para la conexión a Azure" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-7-2.png" alt="Step 7-2 - Secretos de repositorio para la conexión a Azure" width="75%"></p>
 
 **Paso 8: Creación de rama en repositorio para CI-CD junto a Azure**
 
@@ -5708,7 +5708,7 @@ az account show --query "{tenant:tenantId, subscription:id}" -o table
 <p class="apa-label">Figura 411</p>
 <p class="apa-title">Step 8-1 - Creación de la rama feature/ci-cd-azure</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-8-1.png" alt="Step 8-1 - Creación de la rama feature/ci-cd-azure" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-8-1.png" alt="Step 8-1 - Creación de la rama feature/ci-cd-azure" width="30%"></p>
 
 2) Creamos los archivos deploy.yml y ci.yml dentro de .github/workflows
 
@@ -5720,14 +5720,14 @@ az account show --query "{tenant:tenantId, subscription:id}" -o table
 <p class="apa-label">Figura 413</p>
 <p class="apa-title">Step 8-3 - Workflow ci.yml</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-8-3.png" alt="Step 8-3 - Workflow ci.yml" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-8-3.png" alt="Step 8-3 - Workflow ci.yml" width="90%"></p>
 
 3) Hacemos push a la rama feature, creamos un PR, esperamos que el test de CI termine y hacemos merge:
 
 <p class="apa-label">Figura 414</p>
 <p class="apa-title">Step 8-4 - Pull request fusionado con el CI aprobado</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-8-4.png" alt="Step 8-4 - Pull request fusionado con el CI aprobado" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-8-4.png" alt="Step 8-4 - Pull request fusionado con el CI aprobado" width="75%"></p>
 
 * Para que funcionen correctamente los workflows creados, deben restringir los merge sin previa creación de un PR.
 
@@ -5738,7 +5738,7 @@ az account show --query "{tenant:tenantId, subscription:id}" -o table
 <p class="apa-label">Figura 415</p>
 <p class="apa-title">Step 9-1 - Creación y push de la rama release/v1.0.0</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-9-1.png" alt="Step 9-1 - Creación y push de la rama release/v1.0.0" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-9-1.png" alt="Step 9-1 - Creación y push de la rama release/v1.0.0" width="60%"></p>
 
 2) Creamos nuestro PR hacia main:
 
@@ -5754,12 +5754,12 @@ az account show --query "{tenant:tenantId, subscription:id}" -o table
 <p class="apa-label">Figura 417</p>
 <p class="apa-title">Step 9-3 - Verificaciones del pull request en curso</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-9-3.png" alt="Step 9-3 - Verificaciones del pull request en curso" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-9-3.png" alt="Step 9-3 - Verificaciones del pull request en curso" width="75%"></p>
 
 <p class="apa-label">Figura 418</p>
 <p class="apa-title">Step 9-4 - Verificaciones del pull request aprobadas</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-9-4.png" alt="Step 9-4 - Verificaciones del pull request aprobadas" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-9-4.png" alt="Step 9-4 - Verificaciones del pull request aprobadas" width="75%"></p>
 
 4) Después de aceptar y realizar el merge a main, esperamos a que termine el workflow de despliegue hacia Azure
    Container Apps que hemos creado:
@@ -5826,7 +5826,7 @@ az account show --query "{tenant:tenantId, subscription:id}" -o table
 <p class="apa-label">Figura 427</p>
 <p class="apa-title">Step 10-8 - Variable SPRING_JPA_HIBERNATE_DDL_AUTO a eliminar</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-10-8.png" alt="Step 10-8 - Variable SPRING_JPA_HIBERNATE_DDL_AUTO a eliminar" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-backend-db-deployment-step-10-8.png" alt="Step 10-8 - Variable SPRING_JPA_HIBERNATE_DDL_AUTO a eliminar" width="90%"></p>
 
 **Despliegue de la aplicación web**
 
@@ -5883,7 +5883,7 @@ npx firebase-tools init hosting
 <p class="apa-label">Figura 433</p>
 <p class="apa-title">Frontend Step 2-1 - Instalación de firebase-tools en el login</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-2-1.png" alt="Frontend Step 2-1 - Instalación de firebase-tools en el login" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-2-1.png" alt="Frontend Step 2-1 - Instalación de firebase-tools en el login" width="45%"></p>
 
 2) Se crean 2 archivos: .firebaserc y firebase.json:
 
@@ -5897,19 +5897,19 @@ npx firebase-tools init hosting
 <p class="apa-label">Figura 435</p>
 <p class="apa-title">Frontend Step 2-3 - Inicialización de hosting con GitHub</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-2-3.png" alt="Frontend Step 2-3 - Inicialización de hosting con GitHub" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-2-3.png" alt="Frontend Step 2-3 - Inicialización de hosting con GitHub" width="50%"></p>
 
 <p class="apa-label">Figura 436</p>
 <p class="apa-title">Frontend Step 2-4 - Inicialización de hosting con GitHub completada</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-2-4.png" alt="Frontend Step 2-4 - Inicialización de hosting con GitHub completada" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-2-4.png" alt="Frontend Step 2-4 - Inicialización de hosting con GitHub completada" width="30%"></p>
 
 4) Hacemos push a la rama feature y realizamos un PR a develop para el release.
 
 <p class="apa-label">Figura 437</p>
 <p class="apa-title">Frontend Step 2-4 - Pull request hacia develop con el workflow de despliegue</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-2-5.png" alt="Frontend Step 2-4 - Pull request hacia develop con el workflow de despliegue" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-2-5.png" alt="Frontend Step 2-4 - Pull request hacia develop con el workflow de despliegue" width="70%"></p>
 
 **Paso 3: Release y despliegue a Firebase**
 
@@ -5918,12 +5918,12 @@ npx firebase-tools init hosting
 <p class="apa-label">Figura 438</p>
 <p class="apa-title">Frontend Step 3-1 - Creación de la rama release/v1.0.0</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-3-1.png" alt="Frontend Step 3-1 - Creación de la rama release/v1.0.0" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-3-1.png" alt="Frontend Step 3-1 - Creación de la rama release/v1.0.0" width="35%"></p>
 
 <p class="apa-label">Figura 439</p>
 <p class="apa-title">Frontend Step 3-2 - Pull request del release hacia main</p>
 
-<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-3-2.png" alt="Frontend Step 3-2 - Pull request del release hacia main" width="100%"></p>
+<p align="center"><img src="../../assets/img/main-content/chapter-vi/sprint-1/deployment-evidence/sprint-1-frontend-deployment-step-3-2.png" alt="Frontend Step 3-2 - Pull request del release hacia main" width="75%"></p>
 
 2) Esperamos a que el despliegue configurado en workflows termine:
 
